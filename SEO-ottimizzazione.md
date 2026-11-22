@@ -469,3 +469,14 @@ La pagina è programmata per il 9 novembre 2026 alle 07:00, ora italiana. La bui
 di produzione e gli 85 test del sito sono passati. Un build con l’orologio Hugo
 impostato dopo il rilascio ha confermato l’URL canonico, un solo H1, i due player,
 il JSON-LD e il collegamento al file SRT.
+
+## Episodio 85 — 22 novembre 2026
+
+Aggiunte la pagina di «11 app gratuite per Mac che ti fanno risparmiare soldi»
+e la trascrizione SRT del montaggio finale. Note e sinossi rendono consultabili
+i riferimenti e gli esempi di ciascuna app. Il front matter collega l’episodio
+Spreaker e la diretta YouTube.
+
+La pagina è programmata per il 23 novembre 2026 alle 07:00, ora italiana.
+Una build con l’orologio Hugo dopo l’uscita ha verificato l’URL canonico,
+un solo H1, i player, il JSON-LD, l’SRT e la presenza nella sitemap.

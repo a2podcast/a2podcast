@@ -1,0 +1,1679 @@
+1
+00:00:01,840 --> 00:00:03,520
+A2 podcast.
+
+2
+00:00:03,520 --> 00:00:07,040
+Scopri come ottenere il massimo dalla tua tecnologia Apple.
+
+3
+00:00:07,040 --> 00:00:14,560
+Due professionisti, Filippo e Roberto, te lo spiegano con argomenti monotematici ed ospiti che raccontano il loro flusso di lavoro.
+
+4
+00:00:16,640 --> 00:00:25,440
+Benvenuti all'episodio 85 di A2, in cui puoi scoprire come ottenere il massimo dalla tua tecnologia Apple.
+
+5
+00:00:25,440 --> 00:00:30,240
+Io sono Roberto Marin e sono il tuo ospite assieme all'amico Filippo Strozzi.
+
+6
+00:00:30,240 --> 00:00:33,040
+Di cosa parliamo in questo episodio, caro il mio Filippi?
+
+7
+00:00:33,040 --> 00:00:54,480
+Allora, oggi parliamo di un argomento che sicuramente ti piacerà, perché sono 10, 10-11, mettiamola così, applicazioni per Mac per risparmiare soldi, ovvero sono applicazioni che, diciamo, esistono anche in qualche maniera in forma commerciale, queste invece sono dei surrogati sostituti, diciamo.
+
+8
+00:00:55,120 --> 00:01:06,080
+Presumibilmente, devo averlo segnato nella mappa mentale quando ho fatto un po' di controlli, la maggior parte di queste applicazioni nascono grazie all'intelligenza artificiale.
+
+9
+00:01:06,400 --> 00:01:18,320
+Tra l'altro, potremmo effettivamente fare una piccolissima parentesi che possiamo fare perché effettivamente è una cosa da tenere presente.
+
+10
+00:01:18,320 --> 00:01:36,000
+In pratica, tutta la suite Adobe, con vicissitudini di vario genere, è stata in estrema sintesi reverse engineered, con applicazioni similari, non hanno tutte le funzionalità della suite Adobe, ma open source e sostanzialmente vibe-coded.
+
+11
+00:01:36,000 --> 00:01:42,960
+Quindi comunque generate anche grazie e soprattutto all'ausilio dell'intelligenza artificiale.
+
+12
+00:01:43,120 --> 00:01:47,360
+Questo è interessantissimo perché non c'è solo la suite Adobe.
+
+13
+00:01:47,360 --> 00:01:56,480
+Abbiamo visto Office, tanto per cambiare un po' e farci due risate, poi anche AutoCAD e addirittura un software di BIM authoring.
+
+14
+00:01:56,480 --> 00:02:16,120
+Quindi, questo signore che sta facendo questo tipo di sviluppo e chiama tutto quello che è in suo nuovo possesso, come XCraft, e X scegliete l'applicazione che vi serve è molto interessante perché in effetti cambia un po' il paradigma dello sviluppo software.
+
+15
+00:02:16,280 --> 00:02:19,320
+Ci sono dei lati positivi, ci sono dei lati negativi.
+
+16
+00:02:19,320 --> 00:02:44,520
+Lato positivo è sicuramente vedere questo sviluppo software open source che riprende vita, che sfrutta le stesse intelligenze artificiali per creare del nuovo, o meglio, del nuovo del software che non è stato in realtà clonato, come spesso viene detto, ma in realtà è una specie di tecnica di reverse engineering che permette appunto di ottenere un'applicazione dal funzionamento molto simile, però programmato in modo diverso.
+
+17
+00:02:44,600 --> 00:02:50,600
+In questo caso si cambia anche il tipo di linguaggio di programmazione, che si usa se non sbaglio, il Rust.
+
+18
+00:02:50,600 --> 00:03:00,440
+Tendenzialmente il grosso viene fatto in Rust perché teoricamente è moderno e dovrebbe aiutare la velocità di funzionamento, mettiamolo in questi temi.
+
+19
+00:03:00,440 --> 00:03:04,680
+Non solo la velocità, ma anche l'occupazione dello spazio, da quello che mi dicono.
+
+20
+00:03:04,680 --> 00:03:09,800
+Ed è interessante perché, prima di tutto, è una base su cui poter lavorare.
+
+21
+00:03:09,800 --> 00:03:16,120
+Perché, se più si va avanti, con diciamo, l'uso e quindi cercare di capire come funziona.
+
+22
+00:03:16,120 --> 00:03:19,480
+Qualche cosa non è proprio perfetta, ma ci sta anche.
+
+23
+00:03:19,480 --> 00:03:23,800
+Nel senso, sono lì applicazioni apposta per essere usate e provate.
+
+24
+00:03:23,960 --> 00:03:34,280
+Io vi consiglio di farlo perché può essere utile, perché spesso e soventi delle suite usiamo magari tra il 10-20%, tutto il resto, non lo utilizziamo mai.
+
+25
+00:03:34,280 --> 00:03:38,360
+E se va bene, con quel 10-20% ve la cavate anche a costo zero.
+
+26
+00:03:38,360 --> 00:03:54,080
+Il lato negativo è che voi avete un software open source e se ci sono qualche tipo di problema nella vostra pipeline di workflow o nel momento in cui state lavorando, non sapete neanche a chi chiedere, perché ovviamente non c'è supporto e quindi può creare qualche problema nel lavoro.
+
+27
+00:03:54,080 --> 00:04:06,880
+Però devi chiedere all'intelligenza artificiale esatto, devi essere così esperto da utilizzare l'intelligenza artificiale che ti permette, a posto il codice open source creato da un'intelligenza artificiale.
+
+28
+00:04:06,880 --> 00:04:14,000
+Davvero io sapete come la penso, sono abbastanza pirata, come ho già spiegato anche nel mio podcast.
+
+29
+00:04:14,000 --> 00:04:33,760
+Nel senso che tendo sempre a, diciamo, a parteggiare per le minoranze, in questo caso, le minoranze siamo noi utenti rispetto alle major software house, sicuramente incomincerei a preoccuparmi, fosse in loro, perché non sarà il primo tentativo, ma non sarà neanche l'ultimo.
+
+30
+00:04:33,760 --> 00:04:52,960
+E soprattutto con l'intelligenza artificiale è quasi un cane che si morde la coda, perché in effetti questi software vengono copiati dalle stesse intelligenza artificiale, che è stata addestrata, sì, su tutta la conoscenza presa in giro per la rete senza chiedere, diciamo, permesso, o violando tutte le varie aspetti di copyright.
+
+31
+00:04:53,200 --> 00:05:02,080
+E in questo caso viene riversata contro le stesse major, che credono magari le intelligenze artificiali, e quindi diventa abbastanza interessante.
+
+32
+00:05:02,080 --> 00:05:07,680
+Io ho messo sui popcorn e vorrei anche approfondire, vedere come va a svilupparsi questa cosa.
+
+33
+00:05:07,680 --> 00:05:16,560
+Anche perché immagino che ci sia una bella fila di avvocati davanti al portone di questo signore che si è messo a sviluppare queste cose e ne vedremo delle belle.
+
+34
+00:05:16,560 --> 00:05:18,240
+Secondo me, non è finita qua.
+
+35
+00:05:18,400 --> 00:05:45,720
+Allora guarda, te la dico velocemente senza aver approfondito troppo, quindi, non prendetelo per parere d'avvocato, ma da quello che ho capito io, c'è poco da fare, nel senso che a meno che non abbiano, non siano riusciti quelli di Adobe, sostanzialmente a avere i brevetti legati all'interfaccia grafica, roba che complicata tendenzialmente.
+
+36
+00:05:45,720 --> 00:05:48,840
+Sostanzialmente da quello che l'ho capita io.
+
+37
+00:05:48,840 --> 00:06:05,880
+Appunto, se io faccio lo software che ha le stesse funzionalità, diciamo, ma il codice sottostante è diverso dall'altro software, non puoi dirmi di aver rubato, non so se mi spiego.
+
+38
+00:06:05,880 --> 00:06:19,080
+E quindi, nella sostanza possono fare tutte le cause che vogliono, ma in più tra l'altro il software open source e così via, basta fare il fork e ognuno può farne quello che vuole come ti vanno in questi termini.
+
+39
+00:06:19,080 --> 00:06:23,400
+Quindi, una volta che i buoi sono scappati, c'è poco da fare.
+
+40
+00:06:23,400 --> 00:06:28,120
+Quindi, questa puntata, sì, sì, no, ti sei inteso benissimo.
+
+41
+00:06:28,120 --> 00:07:05,880
+Quindi, questa puntata è doppiamente divertente: uno, per questa questione che si sta propagando e continua ad evolversi, soprattutto immagino quelli che sono di là dalla parte di Adobe Autodesk e compagnia cantante che un po' friggono, e sicuramente si danneranno per questo danno che avranno, perché magari le grosse ditte non utilizzeranno questo lato open source, ma immagino che qualche professionista si stia fregando le mani in questo momento così magari si evita di lasciare magari tra i 200-3.000 euro di licenza le software house e riesce a lavorare comunque.
+
+42
+00:07:05,880 --> 00:07:07,400
+Molto interessante questo.
+
+43
+00:07:07,400 --> 00:07:19,760
+E riallacciandoci a questo nuovo verbo di open source, parliamo appunto di questa puntata che nasce da un video, un video che il grandissimo Filippo Strozzi mi ha girato e mi è piaciuto molto.
+
+44
+00:07:19,920 --> 00:07:26,640
+Si chiama Open Source Is Beating Paid Mac Apps di Snazzy Labs.
+
+45
+00:07:26,960 --> 00:07:31,760
+Vi lasciamo il link all'interno dell'episodio, andatelo vedere perché è molto interessante.
+
+46
+00:07:31,760 --> 00:07:40,800
+Noi cerchiamo di fare un sunto, ma soprattutto, visto che siamo sul nostro podcast A2 dedicati ai professionisti, diamo il nostro punto di vista.
+
+47
+00:07:41,120 --> 00:07:44,880
+Le applicazioni, se non ricordo male, sono una decina.
+
+48
+00:07:44,880 --> 00:07:48,880
+Sì, esatto, erano nel video sono 10.
+
+49
+00:07:48,880 --> 00:07:53,440
+Di fatto, io sono aggiunta a una mezza e quindi siamo a 11.
+
+50
+00:07:53,440 --> 00:08:03,120
+Giustamente perché alza sempre l'asticella per rendere le cose più interessanti e soprattutto più frizzanti, come piace a noi di A2.
+
+51
+00:08:03,120 --> 00:08:05,120
+Allora, dunque, da dove partiamo, Filippo?
+
+52
+00:08:05,200 --> 00:08:09,440
+Qual è la prima app che hai provato o hai visto o ci vuoi raccontare?
+
+53
+00:08:09,440 --> 00:08:31,520
+Devo dire la prima app che non ho provato perché poi ammetto per le mie esigenze basilari, diciamo che sia l'applicazione di Mac nativa che non mi ricordo più qualcosa, forse una roba del genere, che effettivamente fa il suo mestiere.
+
+54
+00:08:31,520 --> 00:08:38,160
+E l'altra applicazione che io ormai è gratuita, ce l'ho sui miei acquisti dell'App Store.
+
+55
+00:08:38,160 --> 00:09:01,800
+Diciamo per Mac è The Unarchiver, credo che sia, che effettivamente, per le rarissime volte in cui devo andare a prendere in mano dei file o robe strane, diciamo, la utilizzano, ma appunto la scarico è un'utility di piccole dimensioni quindi non è un grosso problema.
+
+56
+00:09:02,040 --> 00:09:40,520
+L'applicazione di cui parliamo oggi, però, è MacPacker, che effettivamente è un gestore di archivi gratuito e open source sostanzialmente che gestisce in pratica una quarantina di formati pacchetti di compressione, mettiamoli in questi termini, e rispetto a tutta una serie di applicazioni come quelle che ho citato, cioè quella per la nativa Mac, diciamo, e The Unarchiver, il grosso vantaggio di questa applicazione, secondo me, rispetto ad altre, è che praticamente puoi entrare dentro l'archivio senza aprirlo, chiamiamo così senza scompattare tutto l'archivio.
+
+57
+00:09:40,520 --> 00:09:54,200
+E poi eventualmente estrapolare i file uno a uno o quelli che ti interessano, poi addirittura incorporare nell'archivio senza andarlo ad aprire e ricompattare degli altri file.
+
+58
+00:09:54,200 --> 00:10:01,240
+Quindi dipende molto dall'utilizzo, cioè se si utilizzano molto gli archivi compressi sostanzialmente.
+
+59
+00:10:01,240 --> 00:10:13,800
+Io devo dire la verità: prevalentemente faccio gli zip, diciamo, semplicemente perché non so se ci sono molti file, diventa molto più comodo avere uno zip e inviare lo zip completo piuttosto che una decina di file.
+
+60
+00:10:13,800 --> 00:10:15,000
+Non so se mi spiego.
+
+61
+00:10:15,000 --> 00:10:26,200
+Però, abitualmente, se no, devo dire la verità, non li uso particolarmente, quindi non l'ho testata, ma capisco che effettivamente per chi invece deve comprimere o comprimere, non ha molto spazio.
+
+62
+00:10:26,200 --> 00:10:29,160
+Ecco, questo è un altro discorso molto interessante.
+
+63
+00:10:29,480 --> 00:10:37,200
+Mentre stiamo parlando, diciamo conoscendo i limiti di spazio del disco di Roberto.
+
+64
+00:10:37,200 --> 00:10:43,440
+Questa applicazione ti potrebbe servire, ma ci sarebbe da vedere nel concreto poi come funziona.
+
+65
+00:10:43,240 --> 00:11:04,000
+Tuttavia, però tecnicamente tu ti potresti tenere un file zip sull'hard disk sostanzialmente e utilizzarlo come cartella così di lavoro: nel senso, potendo vedere e lavorare i file all'interno, può diventare forse comodo e risparmiare qualcosa.
+
+66
+00:11:04,000 --> 00:11:16,800
+Tuttavia, anche qui lo zip o hai sostanzialmente dei file binari che riescono a essere compressi bene, o per esempio, se hai dentro delle immagini, lo zip non è che fai i miracoli.
+
+67
+00:11:16,800 --> 00:11:18,080
+Non so se mi spiego.
+
+68
+00:11:18,240 --> 00:11:21,280
+Quindi poi non è che recuperi molto spazio.
+
+69
+00:11:21,600 --> 00:11:28,480
+Devono essere anche file che ti permettono di riuscire a comprimere lo spazio che occupa.
+
+70
+00:11:28,480 --> 00:11:41,520
+Certo, tra le altre cose, questa è un'applicazione che non utilizzo, ma la cosa interessante, secondo me, è che vale la pena dargli, diciamo, una prova, una possibilità è la possibilità di usare Quick Look.
+
+71
+00:11:41,600 --> 00:11:51,200
+Questo è interessante perché se voi fate un file zippato, che ho provato appena adesso di una cartella, provato a usare Quick Look e ovviamente questo non funziona.
+
+72
+00:11:51,200 --> 00:11:54,240
+Invece, con questo applicativo ti fa vedere che è uno ZIP.
+
+73
+00:11:54,560 --> 00:12:06,560
+Esatto, fa vedere che è uno bello, molto utile, ma diciamo che questa qui funziona molto meglio sotto questo punto di vista, nella speranza, adesso non so che sistema stai lavorando tu, Filippo.
+
+74
+00:12:06,560 --> 00:12:16,480
+Come aggiornamento, sei già su Golden Gate: sul Mac Studio sì, sull’iMac ovviamente per motivi concreti, cioè che non può essere più aggiornato.
+
+75
+00:12:16,480 --> 00:12:28,200
+Potrai arrivare forse a Tahoe, perché teoricamente la Mac è Intel, c'è una patch per arrivare a Tahoe, ma da Tahoe in poi sono con le gambe tagliate, come si suol dire, certo, certo.
+
+76
+00:12:28,560 --> 00:12:32,520
+E adesso sono, credo, sono su, sono su Sequoia.
+
+77
+00:12:29,680 --> 00:12:33,080
+Ok, perfetto.
+
+78
+00:12:33,240 --> 00:12:38,120
+È come si era solo per sapere se per caso era cambiato qualcosa nel nuovo sistema operativo.
+
+79
+00:12:38,760 --> 00:12:43,080
+No, no, non ho provato, ma non credo che ci siano.
+
+80
+00:12:43,080 --> 00:12:47,080
+Dalle mie reminiscenze, non ci sono novità sugli zip, intendo?
+
+81
+00:12:47,080 --> 00:12:48,520
+Sì, sì, ok, perfetto.
+
+82
+00:12:48,520 --> 00:13:06,440
+Quindi diciamo che è consigliata sotto questo punto di vista, soprattutto per chi utilizza file zippati, io ne utilizzo relativamente quando devo spedirli in giro essenzialmente oppure quando devo archiviare, ma diciamo che questa funzionalità di Quick Look mi piace molto.
+
+83
+00:13:06,440 --> 00:13:12,040
+Invece, passando alla seconda applicazione, questa è interessante.
+
+84
+00:13:12,040 --> 00:13:16,440
+Tanto fate come me, andate a vedere il sito perché è particolare.
+
+85
+00:13:16,440 --> 00:13:19,560
+È particolare perché cosa fa questo sito?
+
+86
+00:13:19,560 --> 00:13:25,800
+Ricrea un desktop di macOS in modo tale che capite al volo come funziona l'applicativo.
+
+87
+00:13:25,800 --> 00:13:34,840
+Secondo me, è una genialata, fossero tutte fatte così, ci risolveremo un sacco di problemi prima di installare le cose, e cosa fa?
+
+88
+00:13:34,840 --> 00:13:41,080
+Praticamente interviene su quello che è, diciamo, il notch.
+
+89
+00:13:41,320 --> 00:13:47,960
+Diciamo il nome: prima esatto, non l'ho detto, si chiama Vorssaint.
+
+90
+00:13:47,960 --> 00:13:50,920
+Penso che si chiami così, si dica così, si pronuncia così.
+
+91
+00:13:50,920 --> 00:13:54,680
+Comunque anche di questo troverete il link all'interno dell'episodio.
+
+92
+00:13:54,680 --> 00:14:01,240
+Dicevo, è molto interessante perché, appunto, nel momento in cui andate nel sito, questa va a lavorare sul notch.
+
+93
+00:14:01,400 --> 00:14:08,280
+Se voi cliccate sul notch, si aprono tutta una serie di cose interessanti, tutta una serie di possibilità di utilizzo del notch.
+
+94
+00:14:08,440 --> 00:14:14,360
+Io ammetto, da parte mia, che avevo provato qualche tempo fa un applicativo simile, ma non mi aveva soddisfatto.
+
+95
+00:14:14,360 --> 00:14:28,720
+Ma più che altro perché col setup che ho io in questo momento, io il notch praticamente non lo vedo, forse perché ho lo sfondo del desktop che punta il nero verso l'alto e quindi è difficile da vedere se proprio non è in controluce.
+
+96
+00:14:28,720 --> 00:14:37,760
+Quindi, praticamente non lo vedo mai, però vederlo qua da come è fatto in questo sito internet, mi ha messo veramente un po' di golosità.
+
+97
+00:14:37,760 --> 00:14:38,880
+Cosa permette di fare?
+
+98
+00:14:38,880 --> 00:14:50,080
+Intanto, quello che avevo provato io era abbastanza semplice, riuscivi a vedere la musica, il volume della musica e pochi altri dettagli tipo il meteo e via discorrendo.
+
+99
+00:14:50,080 --> 00:14:54,480
+Invece, questa mi sembra decisamente molto più ampia e molto più interessante.
+
+100
+00:14:54,480 --> 00:15:03,040
+Praticamente permette all'interno di una singola app di vedere il monitor di sistema, la cronologia degli appunti, che questo è interessantissimo.
+
+101
+00:15:03,280 --> 00:15:09,200
+E ovviamente entrare in una serie di possibilità che sono tutte da esplorare.
+
+102
+00:15:09,200 --> 00:15:19,680
+Per esempio, la Camera Mirror può essere interessante, soprattutto nel mio caso, quando faccio i video, ho notato che ho proprio delle difficoltà a vedermi ripreso, questa qui sarà una cosa che probabilmente utilizzerò.
+
+103
+00:15:19,680 --> 00:15:31,520
+Un'altra cosa: c'è il calendario, ci sono le notifiche, una serie di cose interessanti, tra cui ovviamente non puoi che mancare, gli AI Agents, tutto da provare e testare.
+
+104
+00:15:31,520 --> 00:15:36,400
+Io dico che soltanto per questo sito internet per me ha vinto tutto.
+
+105
+00:15:36,720 --> 00:15:46,400
+Mi sa che la installerò e voglio vedere come funziona, si installa con brew install e poi puoi anche scaricare l'applicazione l'applicazione.
+
+106
+00:15:46,400 --> 00:15:47,840
+Che ovviamente è interessante.
+
+107
+00:15:47,840 --> 00:15:52,920
+Anche perché anche lì, invece di mettere, diciamo, un link all'interno di un sito.
+
+108
+00:15:52,920 --> 00:15:53,840
+Cosa fa?
+
+109
+00:15:53,920 --> 00:16:06,520
+Utilizza le diciamo le icone delle app sul Dock per far scaricare il file eseguibile oppure rimandare a GitHub oppure a X dove c'è il suo account.
+
+110
+00:16:06,760 --> 00:16:08,600
+Davvero molto bello questo sito.
+
+111
+00:16:08,920 --> 00:16:17,720
+Sposo questa idea, è veramente a me è piaciuta molto perché dà subito l'idea di cosa fa, come funziona e che aspetto grafico ha.
+
+112
+00:16:17,720 --> 00:16:23,960
+È davvero ti invito ad andare a vedere questo sito e vedere come ti trovi anche con questo applicativo.
+
+113
+00:16:23,960 --> 00:16:40,040
+Io lo scaricherò: una cosa da tenere presente, perché diciamo sì, nasce anche per dare maggiore capacità alla notch, creare una sorta di Dynamic Island.
+
+114
+00:16:40,040 --> 00:17:08,040
+Ma sostanzialmente è strano come nome, esatto, è un contenitore di n cose, e anzi, il consiglio che do è quello proprio di approfondirlo in maniera varia ed eventuale, perché, non so, ha la possibilità, per esempio, di mantenere attivo lo schermo per n ore per sempre, io uso un'applicazione che si chiama Amphetamine, per esempio, per fare questa cosa qua.
+
+115
+00:17:08,040 --> 00:17:09,240
+Sì, anch'io.
+
+116
+00:17:09,400 --> 00:17:14,120
+Le opzioni per modificare l'audio delle singole applicazioni, che è molto comodo.
+
+117
+00:17:14,120 --> 00:17:29,240
+Quindi, è una specie di mixer poi ha tutto il reparto sul sistema, quindi temperatura del Mac, CPU, GPU, utilizzo della memoria e così via.
+
+118
+00:17:29,560 --> 00:17:39,480
+Ha all'interno, anche l'anteprima della banda internet che stai usando di upload e download con le singole applicazioni.
+
+119
+00:17:39,480 --> 00:17:41,320
+Sì, che nel mio caso è zero.
+
+120
+00:17:41,320 --> 00:17:48,640
+Quindi, praticamente come non utilizzarlo, come non averla, questa spazio sui dischi, insomma, il calendario, anche.
+
+121
+00:17:49,440 --> 00:18:26,320
+Sì, c'è un po' di tutto e di fatto è personalizzabile tra altre cose, un'altra cosa carina, che abbastanza di nicchia, ma che io uso, o meglio, che ho trovato molto utile, è che se si ha installato delle applicazioni con Homebrew, praticamente ti fa vedere quali applicazioni sono installate e se ci sono degli aggiornamenti e ti dà la possibilità di aggiornare direttamente senza lanciare il comando, diciamo di partenza sua, per cui effettivamente è un'applicazione molto interessante.
+
+122
+00:18:26,640 --> 00:18:30,560
+Di fatto è un pot-pourri di cose.
+
+123
+00:18:30,560 --> 00:18:34,800
+Poi, ovviamente si interfaccia anche con la Dynamic Island se ce l'hai.
+
+124
+00:18:34,800 --> 00:18:41,280
+Io, per esempio, adesso sto guardando i Mac fissi, diciamo che quindi il notch non ce l'hanno.
+
+125
+00:18:41,280 --> 00:18:48,080
+Ma è un'applicazione che, essendo open source e così via, ti può risolvere tanti tanti problemi.
+
+126
+00:18:48,160 --> 00:18:51,360
+Addirittura, per esempio, non so, ci sono gli snippet.
+
+127
+00:18:51,360 --> 00:19:04,960
+Quindi, il discorso text expander, diciamo che con questa singola applicazione che installi, vai a sostituire N applicazioni in pratica, che spesso volentieri hanno applicazioni dedicate a quella cosa o a quell'altra cosa.
+
+128
+00:19:04,960 --> 00:19:06,320
+Non so se mi spiego.
+
+129
+00:19:06,480 --> 00:19:09,680
+Quindi questo può diventare molto comodo e più è gratuito.
+
+130
+00:19:10,080 --> 00:19:11,040
+Assolutamente sì.
+
+131
+00:19:11,040 --> 00:19:18,000
+Come vi dicevo, a me è piaciuto molto e la installerò perché rispetto all'altra, mi sembra un po' più funzionale decisamente.
+
+132
+00:19:18,000 --> 00:19:30,000
+E poi, come vi dicevo, il nostro grandissimo Filippo, in effetti, ve ne togliete di applicazioni che avete all'interno del vostro Mac che magari avete pagato, magari starete anche un po' friggendo.
+
+133
+00:19:30,280 --> 00:19:44,040
+Tuttavia è interessante sicuramente da dargli una provata, la prossima invece è Textream, che è un teleprompter, che io ho usato tempo fa quando ho iniziato a fare i video, avevo bisogno di essere tutto scriptato.
+
+134
+00:19:44,040 --> 00:19:48,920
+Adesso torno a andare a braccio come vado a braccio al solito, quindi mi faccio una simpatica scaletta.
+
+135
+00:19:48,920 --> 00:20:01,160
+Quindi questo non lo uso più, ma fosse stato, diciamo, prodotto rilasciato quando avevo iniziato, l'avrei sicuramente utilizzato perché inizia davvero utilissimo.
+
+136
+00:20:01,160 --> 00:20:05,480
+Io adesso non so tu, Filippo usi ancora il teleprompter, come ti regoli?
+
+137
+00:20:05,480 --> 00:20:12,280
+Allora, di fatto, io ho proprio il teleprompter fisico, quello da pro, quello da pro è quello di Elgato sostanzialmente.
+
+138
+00:20:12,280 --> 00:20:15,560
+E quindi io praticamente ho lo schermo che si ribalta, io vedo lo schermo.
+
+139
+00:20:15,560 --> 00:20:23,000
+È comodo perché rispetto a una soluzione del genere, ovviamente costa dei soldi ed è un hardware specifico.
+
+140
+00:20:23,000 --> 00:20:29,160
+Il vantaggio grosso è che io ho la webcam dietro dietro allo specchio del teleprompter sostanzialmente.
+
+141
+00:20:29,160 --> 00:20:33,080
+E quindi guardo in camera, mettiamola così e quant'altro.
+
+142
+00:20:33,160 --> 00:20:38,760
+Questa applicazione nella sostanza è pensata, diciamo tendenzialmente per i portatili.
+
+143
+00:20:39,000 --> 00:20:47,400
+Quindi, sostanzialmente il prompter, diciamo, è giusto sotto la telecamera del Mac nel portatile per intenderci.
+
+144
+00:20:47,640 --> 00:20:53,400
+E quindi il vantaggio è che appunto tu leggi il testo mentre stai parlando.
+
+145
+00:20:53,400 --> 00:21:12,360
+La cosa carina: non ho controllato, però, se funziona anche in italiano, è che al sistema, per cui, mentre tu parli, parlando va avanti, cioè, se tu stai dicendo la prima frase, la prima frase, alla fine hai finita di dire si scompare.
+
+146
+00:21:13,480 --> 00:21:17,520
+Intanto riesce a leggere, quindi si muove in base a come tu parli.
+
+147
+00:21:17,760 --> 00:21:23,360
+Sicuramente funziona in inglese, non sono così convinto che funzioni anche in italiano, l'interfaccia è in italiano.
+
+148
+00:21:23,520 --> 00:21:35,600
+Interessante anche perché ha tre possibilità per quanto riguarda il prompting, nel senso, stavo leggendo che ha il tracking della parola, cioè quando la pronunci questo te l'evidenza va avanti.
+
+149
+00:21:35,600 --> 00:21:38,800
+Oppure il classico di quello che io ero praticamente abituato.
+
+150
+00:21:38,800 --> 00:22:09,840
+Che praticamente questo va avanti e se riesce a stargli dietro bene, se no, questo continua ad andare avanti, scomodo, che in effetti mi ha creato un po' di problemi all'inizio perché bisogna diciamo calibrare la velocità di passaggio delle parole, e poi c'è un'interessante possibilità che lo spostamento delle parole che è simile a quello classico, ovvero scorrimento, si attiva utilizzando le parole, cioè capendo le parole che state pronunciando.
+
+151
+00:22:09,840 --> 00:22:24,240
+Quindi è interessante queste tre modalità che sarebbero da provare a vedere se in italiano funziona tutto quanto, ma probabilmente sì, se no, non penso che rilascerebbero un'interfaccia in italiano con il teleprompter che non funziona, è molto interessante.
+
+152
+00:22:24,320 --> 00:22:30,400
+Sai che sai che però queste sono quasi tutte applicazioni create con intelligenza artificiale.
+
+153
+00:22:30,400 --> 00:23:03,160
+Quindi è tutto da vedere, perché ovviamente, poi anche qui queste applicazioni sicuramente sono state testate nel mondo di lingua inglese, casomai invece hanno ancora dei, o possono ancora avere dei problemini invece con altre lingue, soprattutto l'italiano, che oggettivamente non è proprio la lingua più parlata nel mondo, mettiamoli in questi termini: esatto, anche perché diciamo che con l'intelligenza artificiale è abbastanza veloce e semplice fare un porting di una.
+
+154
+00:23:03,400 --> 00:23:13,160
+Diciamo che a questo punto possiamo pensare a Prefab che è un applicativo che trasforma una cartella di esempio in un modello di progetto con segnaposto.
+
+155
+00:23:13,320 --> 00:23:20,840
+Io qua ho visto un po' di che si tratta e sono rimasto un po' spiazzato.
+
+156
+00:23:20,840 --> 00:23:31,080
+Adesso chiedo invece al nostro Filippo di spiegarmi perché probabilmente mi sono perso qualcosa perché, come ho visto di quello che si trattava, ho saltato.
+
+157
+00:23:31,080 --> 00:23:32,120
+Di che si tratta?
+
+158
+00:23:32,120 --> 00:23:40,040
+Diciamo che è un sistema relativamente semplice per avere dei template di gestione delle cartelle.
+
+159
+00:23:40,360 --> 00:23:58,440
+Quindi, se, per esempio, perché io lo faccio, ma ho un comando rapido per farlo, ma perché non è particolarmente evoluto come sistema per ogni cliente, quindi per ogni cartella della pratica di un cliente, io ho tutta una serie di sottocartelle che sono sempre le stesse.
+
+160
+00:23:59,400 --> 00:24:08,200
+E che io praticamente genero con un servizio di macOS attualmente, si può fare anche con Comandi Rapidi e così via.
+
+161
+00:24:08,200 --> 00:24:09,960
+Questa è la versione relativamente semplice.
+
+162
+00:24:09,960 --> 00:24:18,360
+Ovviamente l'altro modo è quello di avere un template di cartelle e inserirlo e copio e incollarlo sostanzialmente.
+
+163
+00:24:18,920 --> 00:24:32,600
+Questo fa qualcosa di più perché nella sostanza puoi avere appunto non solo questo template di cartelle, ma secondo me puoi addirittura avere già dei file salvati.
+
+164
+00:24:32,600 --> 00:24:41,800
+Quindi dei template di file, per esempio, e i nomi delle sottocartelle o comunque della struttura sono componibili.
+
+165
+00:24:42,120 --> 00:24:50,800
+Per esempio, non so se vuoi avereci su una cartella specifica la data o il nome del cliente, per esempio, ma il nome del cliente cambia.
+
+166
+00:24:51,120 --> 00:25:03,920
+Ci sono tutta una serie di cose: sono automazioni a cartella è abbastanza intuitiva da quello che ho visto io, sia per Mac che per Windows, non è open source, è l'unica che non è open source, l'interfaccia in inglese in questo caso.
+
+167
+00:25:03,920 --> 00:25:08,640
+Tuttavia, da quello che ho visto è abbastanza semplice e funziona abbastanza bene.
+
+168
+00:25:08,640 --> 00:25:18,560
+Ecco, io invece non l'ho guardata per un semplice fatto, perché mi sono posto la domanda: ma fare una bella cartella come modello o di fare un bel copia e incolla era troppo facile.
+
+169
+00:25:18,560 --> 00:25:22,480
+E quindi mi sono fermato lì e continuo col mio metodo.
+
+170
+00:25:22,880 --> 00:25:27,840
+Se sono quelle quattro cartelle con lo stesso nome che si ripete sempre, è un discorso.
+
+171
+00:25:27,840 --> 00:25:33,920
+Se già hai delle esigenze un po' particolari, questo articolate esatto, esatto.
+
+172
+00:25:34,320 --> 00:25:35,680
+Comunque, vabbè, anche quella.
+
+173
+00:25:35,680 --> 00:25:36,640
+Io non l'ho provata.
+
+174
+00:25:36,640 --> 00:25:43,120
+Continuo col mio vecchio sistema da vecchio bacucco, copia incollo della mia cartella modello e vado avanti così.
+
+175
+00:25:43,920 --> 00:25:51,440
+Però ci perdo un quintale di tempo perché devi andare a cercare la cartella modello, aprire la cartella modello, copiare.
+
+176
+00:25:51,440 --> 00:25:56,000
+Io, per esempio, col servizio cosa faccio?
+
+177
+00:25:56,000 --> 00:26:09,280
+Seleziono la nuova cartella, tasto destro, nel menu dei servizi seleziono il menu e in automatico mi genera 8-10 cartelle sotto cartelle nella pratica.
+
+178
+00:26:09,280 --> 00:26:15,600
+È lo so, Maz, come sai, nel mondo dell'avvocatura è pieno di gente che litiga, e quindi ci sono bisogno di un sacco di cartelle.
+
+179
+00:26:15,600 --> 00:26:23,200
+Invece, nel mondo dell'architetto ci sono pochi progetti, quindi non è che ne hai tante da incollare come cartelle di modello.
+
+180
+00:26:23,200 --> 00:26:26,560
+Quindi quel mezzo secondo posso perderlo.
+
+181
+00:26:26,560 --> 00:26:33,240
+Dai, hai la cartella per la corrispondenza, la cartella per le proforme, la cartella per le fatture.
+
+182
+00:26:29,840 --> 00:26:36,440
+Alla fine poi di roba fai presto da avercene.
+
+183
+00:26:36,680 --> 00:26:39,800
+No, ma è una cartella madre con tutte quelle robe lì dentro.
+
+184
+00:26:39,800 --> 00:26:54,680
+Sì, nel senso che io un dettaglio, però, praticamente io utilizzo, chiamiamola cartella modello con all'interno tutte le varie cartelline che mi servono, come possono essere, per esempio, progetti consegnati, corrispondenze che sono tutte vuote.
+
+185
+00:26:54,680 --> 00:27:08,840
+Quindi, la posizione, quella che intendi tu è praticamente quella cartella modello, che io vado a cambiargli solo il nome in base al numero di progetto e metto il numero di progetti, poi metto dov'è e il cliente e così me la cavo.
+
+186
+00:27:08,920 --> 00:27:17,080
+Quindi, praticamente faccio così: faccio quella copia di quella cosa lì che ho all'interno della cartella lavori, quindi ce l'ho sempre lì, devo prendere, cliccare col destro, copia e incolla.
+
+187
+00:27:17,080 --> 00:27:19,560
+Quindi ci metto pochissimo a fare una nuova posizione.
+
+188
+00:27:19,560 --> 00:27:27,720
+Tuttavia, è soltanto un tipo diverso di strutturare le cose, ma secondo me, ognuno deve trovare un po' il suo.
+
+189
+00:27:27,720 --> 00:27:39,560
+Questo potrebbe essere interessante perché non vuole ottimizzare, cioè fare nessun tipo di magheggio o di lavori con Comandi Rapidi o scripting o via discorrendo, quello potrebbe essere interessante.
+
+190
+00:27:39,560 --> 00:27:53,560
+La prossima, invece è un applicativo che è dedicato alle immagini, ma non solo, perché parte anche di conversione di video e PDF, copiando direttamente negli appunti.
+
+191
+00:27:53,560 --> 00:27:56,680
+Questo è interessante perché è praticamente un'automatizzazione.
+
+192
+00:27:56,680 --> 00:28:05,160
+Sapete che qui su A2 siamo tutti quanti fan dell'automatizzazione dove si può, e questo potrebbe essere un interessante applicativo.
+
+193
+00:28:05,160 --> 00:28:37,440
+Sotto il mio punto di vista, devo dire che non l'ho utilizzato perché per le poche, diciamo, ottimizzazioni che faccio delle immagini, le faccio essenzialmente utilizzando un applicativo che adesso sto andando a cercare mentre sto perdendo un po' di tempo perché lo uso veramente poco, lo uso praticamente per il blog per inserire dentro le immagini e non lo trovo nemmeno più, pensate a quanto uso poco davvero un attimo di non mi viene in mente, ma dopo mi verrà sicuramente in mente.
+
+194
+00:28:37,440 --> 00:28:52,720
+Quindi passo invece ai PDF, che invece il PDF è veramente un problema per quanto riguarda l'ottimizzazione, perché nel nostro campo, almeno per il campo dell'architettura, i PDF, vengono utilizzati tantissimo, il problema è che sono anche enormi.
+
+195
+00:28:52,720 --> 00:29:07,440
+Sotto questo punto di vista, me la sono salvata con i servizi di macOS, praticamente cercando di fare una copia con la riduzione della dimensione direttamente all'interno di macOS.
+
+196
+00:29:07,680 --> 00:29:19,440
+E delle volte invece, proprio dove non ce la facevo proprio, mi andavo ad appoggiare a servizi come iLovePDF che ti permette di fare un po' di lavori sul PDF e tra cui c'è anche l'ottimizzazione.
+
+197
+00:29:19,440 --> 00:29:37,040
+Invece, mi è venuta in mente adesso l'applicazione che uso per l'immagine si chiama ImageOptim, che è un'applicazione molto semplice, basta fare un drag and drop e gli buttate dentro le immagini e questa ve la ottimizza diverso questa che invece fa un bel po' più di cose, tra cui anche i video per il video.
+
+198
+00:29:37,040 --> 00:29:49,640
+Ad esempio, io utilizzo sempre gratuitamente e diciamo non a pagamento, quindi non credo che sia open source, HandBrake, scusate, HandBrake, quello mi permette: no, no?
+
+199
+00:29:49,880 --> 00:29:52,880
+Questa è open source che non mi ricordavo male.
+
+200
+00:29:52,880 --> 00:30:05,880
+HandBrake su quello è interessante perché puoi anche avere dei profili spostati per l'ottimizzazione del video, e invece, questa fa tutta assieme invece di averne due o tre punti come faccio io, questo fa tutto quanto all'interno di un applicativo.
+
+201
+00:30:06,280 --> 00:30:16,200
+Tutto da testare, perché, anche qua le ottimizzazioni bisogna sperare che le faccia bene e soprattutto che siano compatibili e funzionino sotto tutti i punti di vista.
+
+202
+00:30:16,200 --> 00:30:33,960
+Io, ad esempio, ho visto che devo stare un po' attento per quanto riguarda l'ottimizzazione del file PDF con macOS, perché alcune volte mi rende addirittura molto ottimizzato, tanto che il testo non risulta chiaro, ma risulta leggermente come si può dire?
+
+203
+00:30:33,960 --> 00:30:36,760
+Non dico sgranato, ma un po' annebbiato.
+
+204
+00:30:36,920 --> 00:30:40,840
+Quindi sono sempre un po' attento, faccio sempre delle prove sotto questo punto di vista.
+
+205
+00:30:40,840 --> 00:30:46,600
+Invece, tu, il nostro buon Filippo, invece cosa combina di bello al posto dell'utilizzo di Clop?
+
+206
+00:30:46,680 --> 00:30:47,640
+Cosa utilizzi?
+
+207
+00:30:48,200 --> 00:30:56,280
+Attenzione perché Clop sono andato a vedere il progetto, e sostanzialmente lo sviluppatore si è un po' arrabbiato, mettiamola così.
+
+208
+00:30:56,600 --> 00:31:12,600
+Perché è, perché praticamente c'è scritto: Io ho copiato giusto il repository, non è più pubblico, sostanzialmente, perché sosteneva che li copiassero la roba e quindi.
+
+209
+00:31:12,920 --> 00:31:22,600
+Tuttavia, l'unica avvertenza di questo Clop è che adesso, pur essendo open source, cioè essendo stata open source, un modello freemium, poi a dire la verità.
+
+210
+00:31:22,600 --> 00:31:30,680
+Quindi, comunque c'è meno da una parte cerca di farcela pagare infastidito.
+
+211
+00:31:30,680 --> 00:31:46,640
+No, io per la gestione immagine, diciamo, per la cattura, poi immagini uso Shottr che è gratuito, ma sostanzialmente c'è una versione con qualche funzione in più per sostenere poi lo sviluppatore e quant'altro.
+
+212
+00:31:46,720 --> 00:31:57,280
+E devo dire la verità: alla fine di tutta la folla l'ho usato per tantissimo tempo gratuitamente, ma recentemente ho comprato la licenza che costa.
+
+213
+00:31:57,680 --> 00:32:08,560
+Fa alcune cose che sono alcune cose molto carine perché a partire dal screenshot e quant'altro, ti permette di anonimizzare quindi di fare blur sulle immagini.
+
+214
+00:32:08,880 --> 00:32:27,040
+Ha una funzione per cui se tu catturi un pezzo di testo, diciamo, ti fa direttamente l'OCR, un QR code a schermo sul Mac, te lo converte nel testo corrispondente, ha delle funzioni carine, devo dire la verità.
+
+215
+00:32:27,040 --> 00:32:33,920
+Alla fine io mi ci sono abituato e lo uso quindi già che c'ero, lo segnalo.
+
+216
+00:32:34,080 --> 00:32:51,520
+Invece, io segnalo il prezzo perché c'è appunto come dicevi, la versione free, poi c'è la versione Basic Tier che è per 12 dollari, e poi c'è il Friends Club che è per 30, l'hai preso poi alla fine a di Shottr tu dici prendo la versione base da 12 dollari.
+
+217
+00:32:51,520 --> 00:33:11,200
+Diciamo anche questo da provare, andate a vedere come vi trovate, un'interessante applicazione, ma mai interessante, come questa che ho scoperto, non mi ricordo più dove, ma che è saltata fuori per questa puntata e io ho fatto un bel sorriso perché questa è la tipica applicazione che ti leva un bel po' di problemi.
+
+218
+00:33:11,200 --> 00:33:16,680
+Si chiama per me si chiama Mole, invece, pronunciata giusta, si chiama?
+
+219
+00:33:16,720 --> 00:33:18,720
+Mole perché è talpa.
+
+220
+00:33:19,360 --> 00:33:20,720
+Esatto, si scrive Mole.
+
+221
+00:33:20,720 --> 00:33:24,960
+Io per ricordarmela, adesso vi spiego anche perché ho bisogno di ricordarmela.
+
+222
+00:33:24,960 --> 00:33:36,120
+L'ho associata al, diciamo, alla Mole Antonelliana, essendo torinese, conseguentemente per me lei diventa mole, anche se non è mole, è un'applicazione molto molto interessante.
+
+223
+00:33:36,280 --> 00:33:59,560
+Io l'ho ringraziata subito quando è arrivata sul mio computer, perché voi sapete, ma immagino che iniziate ad avere anche voi problemi come tutti quanti gli utenti Mac, che a volte capita che avete il disco completamente pieno e dovete solo ringraziare praticamente il sistema operativo che decide per conto suo di utilizzare tutto l'hard disk che avete.
+
+224
+00:33:59,560 --> 00:34:21,080
+Dunque, già visto che gli hard disk non sono proprio regalati in questo periodo, visto che anche Apple non è proprio una di quelle che ti regala l'hard disk all'interno del Mac dopo che lo paghi, conseguentemente, se qualcuno come me si trova con la versione base del proprio Mac, può darsi che si trovi decisamente molto spazio occupato dal sistema.
+
+225
+00:34:21,080 --> 00:34:37,160
+Io adesso volevo andare a vedere perché non ho più guardato com'è la situazione adesso del mio hard disk, perché è da un po' che non uso proprio sotto sforzo, e mi dice che in questo momento dei miei 245 GB, ne ho 30 disponibili.
+
+226
+00:34:37,160 --> 00:34:52,440
+Se io vado un attimo a vedere la situazione, tanto che sta qui a calcolare, c'è una simpatica, diciamo, categoria che è la più odiata, penso da quando è nata su macOS è arrivata, che si chiama dati di sistema.
+
+227
+00:34:52,440 --> 00:35:08,200
+Voi considerate che è ancora lì che sta macinando, cercando di calcolare da quando ho aperto l'applicativo impostazioni e mi dice che ho la bellezza di 60,60 GB di dati di sistema.
+
+228
+00:35:08,200 --> 00:35:14,280
+Che per quanto mi riguarda, non dico che è un'assurdità, ma è veramente una presa per i fondelli secondo il mio punto di vista.
+
+229
+00:35:14,280 --> 00:35:26,240
+Mole in questo caso viene in aiuto di noi poveri utenti Mac che per tirare via quei 60 GB non sappiamo neanche chi chiamare, non sappiamo neanche come fare, perché non c'è la possibilità fisicamente.
+
+230
+00:35:26,240 --> 00:35:32,240
+O un tasto, basterebbe che il Mac potesse mettere questo testo.
+
+231
+00:35:32,480 --> 00:35:41,280
+Parte c'è, ma è tutto da fare al terminale, perché il grosso abitualmente, poi dipende dalle situazioni, ovviamente.
+
+232
+00:35:41,600 --> 00:35:55,280
+Ma i dati di sistema sono alcune cose che non sono toccabili, mettiamola così, ma soprattutto sui Mac che non hanno Time Machine, ma anche su quelli che danno Time Machine perché è quello che mi ha lasciato basito.
+
+233
+00:35:55,760 --> 00:35:58,960
+Sono adesso istantanee di sistema.
+
+234
+00:35:58,960 --> 00:36:25,200
+Quindi, quando c'è lo spazio, sostanzialmente e non hai il disco per fare i backup, ti fa in pratica un backup sulla macchina, che, però, ovviamente rischia di occupare un sacco di spazio, e tra l'altro la gestione del sistema teoricamente dovrebbe quando è necessario, quando c'è bisogno di spazio sulla hard disk, dovrebbe andartelo a liberare.
+
+235
+00:36:25,200 --> 00:36:32,640
+Nella concretezza, a me non capita così e questo crea tutta una serie di problemi non indifferenti.
+
+236
+00:36:32,640 --> 00:36:41,840
+Diciamo che Mole ha varie funzionalità, mettiamole in questi termini: ha la funzione diciamo di cosiddetta pulizia, mettiamola così: clean.
+
+237
+00:36:41,840 --> 00:36:52,080
+Ah, ecco attenzione: una cosa fondamentale da sapere: in estrema sintesi esistono due versioni di Mole: una è a riga di comando e quella gratuita.
+
+238
+00:36:52,080 --> 00:36:59,440
+Se invece vuoi avere l'interfaccia grafica, l'interfaccia grafica, cioè per avere l'interfaccia grafica, devi acquistare l'applicazione.
+
+239
+00:36:59,440 --> 00:37:13,080
+Quindi, se uno un minimo avvezzo al Terminale, o addirittura lo fa fare dall'intelligenza artificiale, sostanzialmente basta aprire il Terminale, digitare il comando Mole appunto.
+
+240
+00:37:13,080 --> 00:37:27,560
+E si apre un'interfaccia molto minimale che ti dà la possibilità di fare pulizia del disco di installare di disinstallare applicazioni, di ottimizzare cache e servizi di analizzare il disco.
+
+241
+00:37:27,560 --> 00:37:34,040
+Che quindi ti fa vedere, diciamo, le cartelle che occupano più spazio sostanzialmente.
+
+242
+00:37:34,600 --> 00:37:48,600
+Poi c'è anche addirittura un sistema che ti monitora lo stato del sistema, quindi quanto sta consumando di elettricità il computer, quanto sta lavorando la CPU, GPU e così via.
+
+243
+00:37:48,760 --> 00:37:56,280
+È per questo motivo che bisogna ricordarsi perché appunto avendo la versione gratuita, puoi accederci praticamente solo col terminale.
+
+244
+00:37:56,440 --> 00:37:59,400
+Quindi bisogna ricordarsi di aprire il terminale e utilizzarlo.
+
+245
+00:37:59,400 --> 00:38:08,040
+Io la definisco una bomba perché non ho mai vista da nessun applicativo all'interno del Mac togliere così tanto spazio senza problemi.
+
+246
+00:38:08,040 --> 00:38:12,200
+E veramente vi aiuta tantissimo a me, ha aiutato tantissimo.
+
+247
+00:38:12,200 --> 00:38:16,280
+E ringrazio quel giorno che l'ho visto passare, ma soprattutto lo sviluppatore.
+
+248
+00:38:16,600 --> 00:38:28,040
+Detto questo, possiamo passare al macUSB che fa qualcosa di molto interessante soprattutto quando siete, diciamo, ai ferri corti con macOS.
+
+249
+00:38:28,040 --> 00:38:29,800
+A me è capitato solo una volta.
+
+250
+00:38:29,800 --> 00:38:36,680
+Quando ho dovuto vendere il Mac precedente a questo, i ferri corti vuol dire che praticamente state.
+
+251
+00:38:36,680 --> 00:38:45,680
+O lo state resettando, c'è il computer che non funziona più, in pratica, avete bisogno del sistema operativo, men che non si dica per riuscire a tornare operativi.
+
+252
+00:38:44,920 --> 00:38:51,680
+La cosa che mi aveva sorpreso è che quando ho fatto praticamente il reset del computer.
+
+253
+00:38:52,240 --> 00:39:05,920
+Questo ha pensato bene di partire, che va bene tutto quanto, ma richiedeva la versione o ultima installata o se andava a scaricare la versione di quando è nato il computer.
+
+254
+00:39:05,920 --> 00:39:10,480
+Quindi per me era un problema perché da lì a poche ore dovevo cercare di risolvere la questione.
+
+255
+00:39:10,720 --> 00:39:19,680
+Avrei risolto sicuramente la questione con questo applicativo che si chiama appunto macUSB e fa una cosa che diventa utile soprattutto quando si hanno questo tipo di problemi.
+
+256
+00:39:19,680 --> 00:39:28,160
+Crea chiavette avviabili dalle ISO di Linux e anche macOS macOS, scusate, ma soprattutto anche di Windows.
+
+257
+00:39:28,160 --> 00:39:32,640
+Anche questo è interessante perché mi è capitato appunto di armeggiare anche computer Windows.
+
+258
+00:39:32,640 --> 00:39:38,240
+Avere una ISO montato su una chiavetta, è veramente l'aiuto supremo che può arrivare in questi casi.
+
+259
+00:39:38,240 --> 00:39:46,080
+Perché io almeno ero ancora abituato ai vecchi sistemi dove bisogna ancora mettere il CD esattamente.
+
+260
+00:39:46,080 --> 00:39:52,080
+E poi, quando si è iniziato a passare questi sistemi virtuali del sistema operativo, mi sono trovato un po' sbilanciato.
+
+261
+00:39:52,080 --> 00:40:12,240
+Io continuo a ripetere che, a parte quando vendo il computer, non ho ancora avuto modo e la fortuna soprattutto di dover resettare un computer macOS, io ero fermo a Snow Leopard che mi è arrivato col CD, giusto per dirvi la situazione e di quanto sono arretrato.
+
+262
+00:40:12,640 --> 00:40:16,000
+Io invece che gioco con le beta e faccio di tutto di più.
+
+263
+00:40:16,240 --> 00:40:22,880
+Gli installer sono il mio pane quotidiano, ma comunque li ho utilizzati varie volte.
+
+264
+00:40:22,880 --> 00:40:39,480
+E sì, effettivamente, è abbastanza complicato, soprattutto per chi non è avvezzo, creare una chiavetta cosiddetta auto installante, chiamamola così, o comunque che ti permette poi di accedere al sistema per poi fare l'installazione.
+
+265
+00:40:39,480 --> 00:40:45,320
+Ci sono tutte le procedure abbastanza sgogolate che richiedono spesso volentieri il terminale quant'altro.
+
+266
+00:40:45,800 --> 00:40:48,440
+In questo modo è molto utile.
+
+267
+00:40:48,440 --> 00:41:03,400
+Altra considerazione da fare, visto che parlavamo di Mac Intel, ma una delle possibilità di ridare vita ai Mac Intel, diciamo, è quella di installare o provare a quantomeno a utilizzare Linux.
+
+268
+00:41:03,400 --> 00:41:09,160
+E appunto, Linux, tra le varie altre cose, può girare direttamente sulla chiavetta.
+
+269
+00:41:09,160 --> 00:41:27,640
+Ovviamente lanciata la chiavetta Linux non è super performante, ma se la chiavetta è decente, diciamo, vi permette quantomeno di testare senza dover installare Linux anche sul vostro Mac Intel e vedere se effettivamente funziona bene e vi ci trovate o meno.
+
+270
+00:41:27,640 --> 00:41:41,400
+In più appunto, se vivete in un mondo, diciamo, dove non avete solo Apple, ma anche altre tipologie di PC, avere la possibilità di installare Windows e così via e avere l'installer diventa molto comodo e utile.
+
+271
+00:41:41,400 --> 00:42:01,400
+Quindi sicuramente è una cosa non per tutti, io credo addirittura nelle mie scursus Linux e quant'altro di aver comprato apposta un'applicazione per fare queste chiavette USB perché era un casino, altrimenti mettiamola così.
+
+272
+00:42:01,800 --> 00:42:15,360
+Anche perché, per esempio, se vuoi installare Linux, cioè il Mac e vuoi installarlo su un pc e vuoi generare la chiavetta avviabile, sì, insomma, è complicato, mettiamola così, in questa maniera questa applicazione rende tutto più facile.
+
+273
+00:42:15,600 --> 00:42:23,120
+Sì, è vero, perché poi, soprattutto in quelle situazioni dove magari non sei proprio preparato, avere un aiuto di questo tipo è veramente la manna.
+
+274
+00:42:23,120 --> 00:42:32,400
+Perché magari in quel momento hai mille altri pensieri, tranne quello di rendere una chiavetta diciamo avviabile e questo ti risolve un problema.
+
+275
+00:42:32,640 --> 00:42:45,760
+Io voto favorevole e sicuramente me la scarico perché so già che mi capiterà prima o poi di avercela e vorrei averla con me, una chiavetta USB avviabile in caso di disaster recovery, diciamo così.
+
+276
+00:42:45,760 --> 00:42:56,960
+Invece, passando alla prossima applicazione, che anche questa l'ho saltata perché mi è sembrata un po', come si può dire, un po' superflua, chiamiamola così, però può diventare utile per qualcuno.
+
+277
+00:42:56,960 --> 00:43:04,960
+Si chiama Handy ed è un sistema di dettatura vocale gratuita e open source per Mac, Windows e Linux.
+
+278
+00:43:04,960 --> 00:43:11,920
+Magari probabilmente diventa più interessante forse per Windows e Linux, perché non so bene qual è la situazione.
+
+279
+00:43:11,920 --> 00:43:36,400
+Sul Mac io sono un po' perplesso perché in effetti c'è già la dettatura vocale di macOS e va alla grande per quanto mi riguarda, utilizzo sia quella che quella esistente su iOS e iPadOS va benissimo, mi trovo molto bene, forse anche perché ho cominciato a capire come parlo da anni che la uso, però ho fatto anche delle lunghe sessioni di dettatura ed è molto interessante.
+
+280
+00:43:36,400 --> 00:43:52,240
+Anche perché da un altro lato mi sembra abbastanza non dico banale e inutile, ma diciamo che sotto un certo punto di vista, per ottenere delle cose, forse diventa più facile usare Claude o Gemini con la dettatura vocale.
+
+281
+00:43:52,240 --> 00:44:14,280
+Io, ad esempio, mi è capitato proprio recentemente, continuo a usarlo quando mi capita, di usare Claude in auto, nel senso che parlotto con Claude, gli faccio fare cose così nel trasferimento in auto da un posto all'altro, mi trovo già le cose fatte e non ho neanche bisogno di stare lì a dettarle perché gli chiedo di fare delle cose, ci mette sicuramente meno lui a farle che io a dettarle.
+
+282
+00:44:14,280 --> 00:44:20,440
+Invece, questa applicazione funziona anche offline con modelli locali come Parakeet e Whisper.
+
+283
+00:44:20,760 --> 00:44:31,000
+So che Filippo non piace tanto l'interfaccia grafica, ma gli lascio parlare a lui sotto questo punto di vista, perché io proprio non l'ho nemmeno aperto, l'ho proprio saltato, ho fatto skip quando ho visto questo.
+
+284
+00:44:32,600 --> 00:44:33,800
+Abbiate pazienza.
+
+285
+00:44:34,360 --> 00:44:37,720
+Un discorso da fare è questo sostanzialmente.
+
+286
+00:44:37,720 --> 00:44:46,520
+Sicuramente, Apple ha già un suo sistema di riconoscimento vocale quindi di trasformazione da voce a testo.
+
+287
+00:44:46,520 --> 00:45:00,520
+Il sistema diciamo è migliorato, ma solo con i nuovissimi OS, cioè macOS 27, per intenderci, e quindi, comunque, ancora con i precedenti sistemi non è perfetto.
+
+288
+00:45:00,520 --> 00:45:06,200
+Poi, il riconoscimento vocale comunque non è mai perfetto, mettiamola in questi termini.
+
+289
+00:45:06,200 --> 00:45:20,200
+Il vantaggio grosso è che questa applicazione e tutte quelle che sono simili a queste, per l'altro, oltre alla dettatura vocale, diciamo, ti fa ne abbiamo poi parlato due puntate fa, ti fa anche la trascrizione.
+
+290
+00:45:20,520 --> 00:45:30,440
+Questi modelli sono modelli appunto molto performanti, soprattutto Parakeet, ti permette di avere un buon riconoscimento.
+
+291
+00:45:30,440 --> 00:45:40,360
+Con modelli non particolarmente pesanti, diciamo, e soluzioni alternative come MacWhisper e così via, sono invece a pagamento.
+
+292
+00:45:40,360 --> 00:45:43,520
+Quindi, la cosa interessante, secondo me, è questa.
+
+293
+00:45:43,520 --> 00:45:49,840
+Sì, a me l'interfaccia non piace, diciamo, è molto da, è poco Apple, mettiamola in questi termini.
+
+294
+00:45:50,080 --> 00:45:56,160
+Attualmente io mi passo tra MacWhisper e Flux, credo che si chiami.
+
+295
+00:45:56,160 --> 00:45:58,560
+Aspetta che vado a vedere per sicurezza.
+
+296
+00:45:58,720 --> 00:46:08,720
+Ce l'ho sul Mac Studio perché poi ah no, FluidVoice si chiama, che è sempre un'applicazione open source che fa più o meno le stesse cose.
+
+297
+00:46:08,720 --> 00:46:25,600
+Quindi bene o male, ormai sono tutti modelli open e quindi il vantaggio grosso è che ormai di fatto è un sistema per creare un'interfaccia interfaccia grafica per rendere più semplice l'utilizzo di questi sistemi che abitualmente sono appunto a riga di comando.
+
+298
+00:46:25,600 --> 00:46:50,320
+Invece, un'altra cosa interessante è che io non utilizzo, diciamo, la versione quella imperiale consigliata da tutti che Hazel, è un'applicazione molto interessante perché permette di fare un sacco di cose con le vostre cartelle, ma soprattutto ad attivare dei trigger, chiamiamoli così, all'interno delle vostre cartelle che sono state monitorate, e questo si cerca di fare praticamente la stessa cosa.
+
+299
+00:46:50,320 --> 00:47:00,400
+L'applicazione si chiama Forel ed è l'alternativa per macOS gratuita, quasi diciamo gratuita, gratuita a un certo punto.
+
+300
+00:47:00,640 --> 00:47:10,000
+Perché vi stavo leggendo adesso il sito che c'è anche la versione pro che immagino che sia a pagamento, funzioni in più, perché ne stavo parlando adesso.
+
+301
+00:47:10,000 --> 00:47:12,400
+Sì, esatto, però c'è delle cose in più.
+
+302
+00:47:12,560 --> 00:47:14,400
+Cosa ha la differenza?
+
+303
+00:47:14,400 --> 00:47:29,920
+Che la versione libera ha due cartelle che controlla e 300 processi per file per mese, quindi praticamente 10 attività, diciamo sui file al giorno, essenzialmente.
+
+304
+00:47:30,600 --> 00:47:44,680
+Compenso la versione costosa, chiamiamola così, è costosa, ma non so quanto costi, perché adesso sto cercando di capire quanto costa in diretta, sto cliccando sopra e di fatti, ci sto andando, ma anch'io ma ci sto andando.
+
+305
+00:47:46,280 --> 00:47:49,080
+15 15 euro.
+
+306
+00:47:50,120 --> 00:47:55,240
+Allora costa un po' meno di Hazel, a quel punto lì vale la pena usare Hazel più che altro.
+
+307
+00:47:55,240 --> 00:47:58,840
+Perché vabbè, io sviluppatore lo conosco, è una parola grossa.
+
+308
+00:47:58,840 --> 00:48:06,040
+Ho interagito con lo sviluppatore perché a un certo punto c'era un bug e lo ho aiutato, o meno.
+
+309
+00:48:06,040 --> 00:48:08,680
+Io avevo un bug, gliel'ho segnalato.
+
+310
+00:48:09,000 --> 00:48:11,960
+Abbiamo fatto il debug assieme sostanzialmente.
+
+311
+00:48:12,200 --> 00:48:14,280
+Un singolo sviluppatore, quello di Hazel.
+
+312
+00:48:14,280 --> 00:48:37,400
+Ne abbiamo parlato, peraltro nella puntata 56, A2 Podcast, per cui, dopo sì, li valutate, diciamo che secondo me questa applicazione è carina, se si vuole iniziare a approcciare, appunto, l'automazione delle cartelle e così via, senza spendere soldi sostanzialmente, che è utile.
+
+313
+00:48:37,400 --> 00:48:44,600
+Io, per esempio, una cosa che mi piacerebbe iniziare ad approcciare, perché non ho sempre sentito parlare tantissimo di questo Hazel, ma non l'ho mai provato.
+
+314
+00:48:44,600 --> 00:48:51,080
+E magari questo potrebbe essere una possibilità di vedere come funziona questo tipo di automatizzazione.
+
+315
+00:48:51,240 --> 00:48:56,200
+Come vedete, sono abbastanza casereccio nei miei lavori in ufficio.
+
+316
+00:48:56,200 --> 00:49:07,800
+Tuttavia, questa potrebbe essere interessante, sembra anche che comunque abbia un po' di possibilità da provare e vedere come funziona, sicuramente all'interno di un ufficio e vedere cosa può fare.
+
+317
+00:49:08,040 --> 00:49:24,960
+La prossima applicazione invece è MacTap che non conosco, e di fatti, perché non la conosco, allora è una applicazione, è un'applicazione abbastanza particolare, devo dire la verità: funziona solo sui portatili.
+
+318
+00:49:24,960 --> 00:49:30,560
+Premessa, e devono essere MacBook compatibili.
+
+319
+00:49:30,560 --> 00:49:49,280
+Ma nella sostanza, da quello che ho capito io, ci sono dei sensori sul Mac che ti permettono in pratica utilizzandoli, facendo tap sul Mac, sostanzialmente, quindi non il trackpad, intendo precisare, ma proprio la scocca del Mac in pratica.
+
+320
+00:49:49,360 --> 00:49:51,920
+Vengono rilevati questi tap.
+
+321
+00:49:51,920 --> 00:50:01,760
+E a questo punto, a fronte di uno, due o tre colpetti che si danno al Mac, il Mac può fare cose, quindi è un'automazione legata ai tap.
+
+322
+00:50:01,760 --> 00:50:07,600
+Come succede poi nell'iPhone, esatto, come sui iPhone esatto, esatto, l'idea è quella lì.
+
+323
+00:50:07,600 --> 00:50:11,600
+Sì, sul retro dell'iPhone, che puoi dare due o tre colpetti e si attiva qualcosa.
+
+324
+00:50:11,840 --> 00:50:35,600
+Diciamo che chi ne ha bisogno, credo che sappia di averne bisogno, o comunque può pensare di averne bisogno, abitualmente, diciamo, non so, può essere utile per fare tutta una serie di cose dove non si vuole essere beccati, anche, o dove alla fine non si ha le casomai le mani in parti impegnate, quant'altro.
+
+325
+00:50:35,760 --> 00:50:38,560
+Sistema particolare, devo dire la verità.
+
+326
+00:50:38,880 --> 00:51:02,840
+Diciamo, visto che abbiamo preso spunto da Snazzy Labs, che questa era l'applicazione, diciamo, che ero meno indeciso, si mette a o meno, e infatti, ne ho aggiunto un'altra, un'undicesima, di cui invece voglio parlare, perché è un'applicazione abbastanza verticale, ma credo sia da valutare, mettiamola in questi termini.
+
+327
+00:51:02,920 --> 00:51:13,800
+Allora, si chiama Davit e in estrema sintesi è una interfaccia nativa per macOS, quindi è stata sviluppata comunque in Swift, credo.
+
+328
+00:51:14,120 --> 00:51:17,480
+Che permette di utilizzare i container di Apple.
+
+329
+00:51:17,480 --> 00:51:19,080
+Cosa sono i container di Apple?
+
+330
+00:51:19,080 --> 00:51:30,040
+Sono usciti con macOS 2026 e nella sostanza i processori ARM rispetto ai processori Intel hanno maggiori difficoltà a gestire i container.
+
+331
+00:51:30,040 --> 00:51:35,240
+I container sono non delle macchine virtuali, ma sono delle piccole entità.
+
+332
+00:51:35,240 --> 00:51:47,160
+Diciamo il cui vantaggio più grosso è quello che permette sostanzialmente di creare delle micro macchine o dei microservizi sul tuo computer.
+
+333
+00:51:47,160 --> 00:52:07,160
+Per chi come me vive in questo mondo, ho vissuto perché adesso ho il mio server Proxmox con dei problemi e quindi non ho più tutto il mio sistema di macchine virtuali e soprattutto il mio sistema di gestione Docker di applicativi.
+
+334
+00:52:07,480 --> 00:52:18,440
+Ma esiste tutto un mondo di applicazioni web abitualmente che possono essere installate attraverso i container.
+
+335
+00:52:18,440 --> 00:52:30,600
+Quindi in estrema sintesi puoi avere n applicazioni, un'infinità ormai per fare svariate cose, quello più famoso, tra virgolette, è Stirling PDF.
+
+336
+00:52:30,600 --> 00:52:33,320
+Tu parlavi di iLovePDF, per esempio.
+
+337
+00:52:33,320 --> 00:52:36,240
+iLovePDF te lo fa ma online.
+
+338
+00:52:36,240 --> 00:52:38,680
+E quindi tu mandi il tuo PDF online.
+
+339
+00:52:38,680 --> 00:52:44,360
+Stirling PDF invece ti dà la possibilità di ottimizzare il PDF, di unire le pagine del PDF.
+
+340
+00:52:44,360 --> 00:52:46,160
+Vabbè, su Mac si fa senza problemi.
+
+341
+00:52:46,400 --> 00:52:53,680
+Di manipolare sostanzialmente i PDF, fare tantissime operazioni con i PDF direttamente da una pagina web.
+
+342
+00:52:53,680 --> 00:53:03,280
+È un'applicazione web, appunto, che puoi diciamo installare in un container Docker o addirittura in un container Apple.
+
+343
+00:53:03,280 --> 00:53:16,160
+Il vantaggio dei container Apple, ovviamente, è che mentre Docker su Apple Silicon ad oggi non è ottimizzato e quindi comunque fa fatica, comunque consuma più risorse sostanzialmente.
+
+344
+00:53:16,160 --> 00:53:28,320
+L'alternativa che io consiglio se non si vuole usare i container Apple si chiama OrbStack, che è la stessa cosa di Docker, ma fatta per Mac ARM.
+
+345
+00:53:28,640 --> 00:53:44,560
+Apple, appunto da due sistemi operativi, ha sviluppato questi container Apple, che però sono da gestire a riga di comando, sono abbastanza scomodi, ecco, diciamo, non sono per l'utente medio, ma neanche ma neanche un poco.
+
+346
+00:53:45,680 --> 00:53:50,160
+Davit sostanzialmente crea l'interfaccia grafica per fare queste cose qua.
+
+347
+00:53:50,160 --> 00:53:57,600
+E quindi, per esempio, con Davit puoi installarti Stirling PDF, ce ne sono veramente.
+
+348
+00:53:57,600 --> 00:54:12,160
+Dopo, anche per esempio, non so, vuoi avere un sito o vuoi provare WordPress in locale, diciamo, prima di pubblicarlo online, puoi avere WordPress sul tuo computer.
+
+349
+00:54:12,160 --> 00:54:26,480
+Un'altra cosa molto carina, che però richiede di attività è Immich, cioè una gestione delle immagini tipo Foto di iCloud, diciamo, ma tutto in locale.
+
+350
+00:54:26,640 --> 00:54:33,160
+Tutti questi servizi, diciamo, possono essere utilizzati attraverso i container.
+
+351
+00:54:33,400 --> 00:55:02,440
+Ce ne sono veramente tanti di container, e in questa maniera tra l'altro, il vantaggio grosso è che ogni singolo container crea una macchina virtuale, quindi i singoli sistemi sono anche separati, quindi anche più sicuro, mettiamola in questi termini, e nella sostanza rende più semplice la via di tutte queste operazioni che una volta che ti sei abituato, effettivamente fanno la differenza, come si suol dire, perché ti permette di avere poi tutta una serie di servizi di vario genere.
+
+352
+00:55:02,440 --> 00:55:15,320
+Per esempio, Open WebUI, che è un'interfaccia web per gestire via web Ollama piuttosto che altri provider di intelligenza artificiale, si può utilizzare.
+
+353
+00:55:15,320 --> 00:55:23,800
+Io lo utilizzavo con appunto Docker, ma in questa maniera si può utilizzare anche con i container Apple su macchine Apple.
+
+354
+00:55:23,800 --> 00:55:35,480
+Immagino che il processo di container, adesso che mi hai fatto pensare, potrebbe essere quello simile che è stato utilizzato da alcune applicazioni per riuscire ad emulare un sistema Windows senza installare Windows su Mac.
+
+355
+00:55:35,640 --> 00:55:48,680
+Ah, sì, sì, sì, dopo ovviamente deve avere anche un computer idoneo, mettiamola così, perché poi comunque non sono macchine virtuali, ma comunque utilizzano una bella fetta delle risorse.
+
+356
+00:55:48,680 --> 00:55:55,160
+Quindi è ovvio che un Mac, un portatile fa fatica a gestire, non so, 3-4 servizi in contemporanea.
+
+357
+00:55:55,320 --> 00:55:56,440
+Certo, sicuramente sì.
+
+358
+00:55:56,440 --> 00:56:14,720
+Io ho provato un sistema appunto per mettere all'interno di un container, li chiamano così, si chiama Whisky che è un fork di Wine, che purtroppo non è stato più portato avanti, che utilizzava addirittura le librerie Apple per provare i videogiochi Windows.
+
+359
+00:56:14,720 --> 00:56:17,680
+Quindi si appoggiava su quello, non è stato più sviluppato.
+
+360
+00:56:14,720 --> 00:56:20,800
+Purtroppo adesso devo andare a cercare dei nuovi sistemi.
+
+361
+00:56:21,200 --> 00:56:24,720
+Penso tipo Wine, potrebbe tornare a Wine a vedere qual è la situazione.
+
+362
+00:56:24,720 --> 00:56:26,800
+Se è andata avanti, se si è fermato o no.
+
+363
+00:56:26,800 --> 00:56:41,120
+Ma in ogni caso, diciamo che questi sono un po' più specialistici per chi deve utilizzare e costretto come me a utilizzare applicativi Windows perché non esistono nel nostro mondo di architetti per Mac maledizione, e allora intanto ti può tornare utile.
+
+364
+00:56:41,120 --> 00:56:42,880
+Questo qui potrebbe essere una cosa simile.
+
+365
+00:56:42,880 --> 00:56:51,760
+Ma per altri direi che a proposito di parlare di lavoro, non possiamo che parlare di Headjust che io non posso utilizzare.
+
+366
+00:56:51,760 --> 00:56:56,160
+Anche questo ho fatto un bello skip anche se sono tutte quelle cose che mi interessano.
+
+367
+00:56:56,160 --> 00:56:58,160
+Secondo te, perché ho fatto lo skip?
+
+368
+00:56:58,320 --> 00:57:03,680
+Perché non hai gli AirPods esattamente proprio per quel motivo lì.
+
+369
+00:57:03,680 --> 00:57:15,760
+Perché praticamente utilizza gli AirPods, una combinazione tra AirPods e webcam come calibrazione per cercare di capire se si mantengono la propria postura davanti al computer.
+
+370
+00:57:15,760 --> 00:57:20,640
+Ed è sicuramente interessante perché tutti ci rimaniamo un po' stortici.
+
+371
+00:57:20,960 --> 00:57:26,880
+Diciamo la colonna vertebrale un po' ne risente, non solo, soprattutto il collo nel mio caso.
+
+372
+00:57:27,120 --> 00:57:31,280
+Soprattutto utilizzando lenti bifocali come ho iniziato a mettere.
+
+373
+00:57:31,280 --> 00:57:34,560
+Quindi comincia a diventare un po' complicata la questione.
+
+374
+00:57:34,560 --> 00:57:37,760
+Ho dovuto riregolare praticamente tutto quanto in ufficio.
+
+375
+00:57:37,760 --> 00:57:47,520
+E un'applicazione del genere potrebbe veramente diventare interessante, ma chissà mai che magari Babbo Natale mi porti un giorno di questi degli AirPods possa fare anche io la stessa cosa.
+
+376
+00:57:47,840 --> 00:57:49,680
+Cosa da aggiungere?
+
+377
+00:57:49,680 --> 00:57:54,640
+Che è molto importante, secondo me, è che l'autore del video la definisce un po' instabile.
+
+378
+00:57:54,640 --> 00:57:57,160
+La cosa mi ha fatto un po' sorridere a te.
+
+379
+00:57:57,200 --> 00:58:00,920
+Sì, beh, vabbè, allora, devo dirti la verità, ecco questa applicazione.
+
+380
+00:57:59,840 --> 00:58:04,600
+Dal mio punto di vista, è abbastanza inutile.
+
+381
+00:58:04,680 --> 00:58:12,520
+Tuttavia, capisco: anche perché poi a me dà fastidio stare con gli AirPods davanti al computer, io preferisco avere le casse e così via.
+
+382
+00:58:12,520 --> 00:58:24,520
+Però capisco che abitualmente io lavoro comunque davanti a un desktop e non a un portatile, quindi anche la postura sul portatile è diversa da quella del desktop, mettiamola così.
+
+383
+00:58:24,680 --> 00:58:41,000
+Quindi, comunque anche qui, ovviamente, siccome necessita di una webcam posizionata davanti a te nella sostanza, diciamo, un po' arzigogolata come cosa, idea molto carina, diciamo, ma nella competazione: arzigogolata.
+
+384
+00:58:41,000 --> 00:58:55,560
+Poi, tra l'altro, sicuramente può aiutare chi non ha, diciamo, la scrivania basculante come il nostro Filippo, che è beato lui che ce l'ha, anche quella devo mettere all'interno dei diciamo delle richieste per Natale, chissà magari che arrivi.
+
+385
+00:58:55,560 --> 00:59:03,800
+Ma visto che siamo verso la fine della puntata, direi che ti faccio una domanda al volo: qual è quella di queste che ti è fatta più interessante?
+
+386
+00:59:04,520 --> 00:59:23,560
+Io quella che consiglio anche se poi per motivi di tempo, l'ho installata oggi pomeriggio per motivi contingenti, mettiamola così, Vorssaint che effettivamente, dal mio punto di vista, varie di queste funzioni ce le ho già e quindi mi serve relativamente.
+
+387
+00:59:23,560 --> 00:59:37,640
+Tuttavia, per esempio, anche solo avere la gestione dello schermo, avere un quadro degli hard disk e così via o delle risorse di rete è veramente comodo, è utile da avere sostanzialmente.
+
+388
+00:59:37,800 --> 00:59:40,680
+Quindi, secondo me, è un'applicazione comoda.
+
+389
+00:59:40,680 --> 00:59:49,680
+Per esempio, mi interessa relativamente per il discorso musica e quant'altro, ma casomai anche per avere audio differenziati.
+
+390
+00:59:49,920 --> 01:00:00,000
+Insomma, è un'applicazione carina e soprattutto alla fine, installando Vorssaint ti togli o comunque puoi evitare di installare.
+
+391
+01:00:00,000 --> 01:00:13,200
+Appunto, sui miei vari Mac a cui mi collego da remoto, per mille motivi, tengo lo schermo virtuale perché poi di fatto non c'è mai attaccato uno schermo, sempre acceso con Amphetamine.
+
+392
+01:00:13,200 --> 01:00:20,240
+In questa maniera sostanzialmente, avendo l'una, posso disinstallare l'altra.
+
+393
+01:00:20,240 --> 01:00:27,840
+Quindi ci sono tutta una serie di funzioni e poi veramente ha milioni di micro utility anche lì.
+
+394
+01:00:28,560 --> 01:00:35,040
+Gli snippet per il testo, sono sicuramente utili, io lo consiglio tantissimo e così via.
+
+395
+01:00:35,040 --> 01:00:38,320
+Insomma, per cui c'è veramente solo da scegliere.
+
+396
+01:00:40,080 --> 01:00:58,240
+L'unico difetto di questa applicazione, ma credo che il sito appunto sia carino proprio per quel motivo lì, è che devi imparare a conoscerla e imparare a capire quali sono gli strumenti che ti possono interessare, che ti possono essere utili perché non l'abbiamo detto, ma credo che ci sia anche tutta una parte legata alla gestione delle finestre.
+
+397
+01:00:58,240 --> 01:01:11,040
+È l'unico difetto grosso è quello che c'ha tanta roba, quindi casomai fai fatica a capire cosa può fare e cosa non può fare o cosa ti può essere utile, non so se mi spiego.
+
+398
+01:01:11,040 --> 01:01:12,880
+Certo, sono d'accordo.
+
+399
+01:01:12,880 --> 01:01:23,080
+Anche per me questa è stata molto interessante, ma se devo dare un vincitore per me è Mole perché Mole aiuta davvero a sopravvivere, non c'è poco da fare.
+
+400
+01:01:23,560 --> 01:01:32,840
+Ho aperto le impostazioni di Vorssaint, la parte, diciamo, ho attivato 11 funzioni su 77 previste.
+
+401
+01:01:33,000 --> 01:01:39,560
+Ti dico 77, mamma mia, tutte da esplorare, da vedere, assolutamente.
+
+402
+01:01:39,560 --> 01:01:43,400
+Quello che vi posso dire io è che, secondo me, sono tutte applicazioni interessantissime.
+
+403
+01:01:43,400 --> 01:01:45,960
+Le nostre preferenze te le ho date.
+
+404
+01:01:45,960 --> 01:01:54,440
+Quindi a questo punto non rimane che lasciare la parola e la scrittura a chi sta ascoltando, lasciate qualche commento qui sotto sul video.
+
+405
+01:01:54,520 --> 01:01:56,760
+Sapete dove trovarci in ogni caso.
+
+406
+01:01:56,760 --> 01:01:59,480
+E questa puntata sta andando a finire.
+
+407
+01:01:59,480 --> 01:02:09,000
+Quindi non rimane che ricordare dove potete trovare le note di episodio con tutti i link che abbiamo nominato delle applicazioni di cui vi abbiamo parlato.
+
+408
+01:02:09,000 --> 01:02:12,520
+Lo trovate in www.a2podcast.it.
+
+409
+01:02:12,920 --> 01:02:13,800
+Numero la puntata.
+
+410
+01:02:13,800 --> 01:02:16,360
+Il numero della puntata di questo caso è 85.
+
+411
+01:02:16,360 --> 01:02:20,520
+Quindi c'è solo da ricordarsi di andare a controllare.
+
+412
+01:02:20,520 --> 01:02:30,200
+Potete iscrivervi probabilmente quando arriverà un form sul sito, oppure, più semplicemente con una semplice mail all'indirizzo, scrivi@a2podcast.it.
+
+413
+01:02:30,200 --> 01:02:39,320
+Come sempre, oltre ai commenti sotto YouTube, potete lasciare delle bellissime recensioni su Apple Podcasts che ci aiuta davvero tanto a far crescere questo simpatico podcast.
+
+414
+01:02:39,320 --> 01:02:45,880
+Che ormai fa parte anche della grandissima famiglia di Runtime Radio si sta comportando molto bene.
+
+415
+01:02:45,880 --> 01:02:54,600
+Quindi iniziamo a ringraziare gli ascoltatori abituali e soprattutto diffondete il verbo, non solo con le recensioni, ma anche attraverso i vostri amici.
+
+416
+01:02:54,600 --> 01:02:57,320
+Ricordatevi anche di iscrivervi al canale YouTube.
+
+417
+01:02:57,480 --> 01:02:58,360
+Non costa niente.
+
+418
+01:02:58,360 --> 01:03:09,160
+Potete anche trovare delle notifiche quando iniziamo a fare le dirette, come abbiamo fatto in questo caso, oltre a trovarvi le versioni podcast in giro per i vostri lettori di podcast che utilizzate abitualmente.
+
+419
+01:03:09,160 --> 01:03:15,520
+Non ci rimane che dire che ci vedremo o ci sentiremo nella prossima puntata di A2 Podcast.
+
+420
+01:03:15,000 --> 01:03:16,640
+Alla prossima.
