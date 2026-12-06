@@ -1,0 +1,1535 @@
+1
+00:00:01,840 --> 00:00:03,520
+A2 Podcast.
+
+2
+00:00:03,520 --> 00:00:07,040
+Scopri come ottenere il massimo dalla tua tecnologia Apple.
+
+3
+00:00:07,040 --> 00:00:14,560
+Due professionisti, Filippo e Roberto, te lo spiegano con argomenti monotematici ed ospiti che raccontano il loro flusso di lavoro.
+
+4
+00:00:17,040 --> 00:00:24,320
+Benvenuti all'episodio 86 di A2 Podcast, in cui scoprire come ottenere il massimo dalla vostra tecnologia Apple.
+
+5
+00:00:24,320 --> 00:00:28,880
+Io sono Filippo Strozzi e sono il vostro ospite assieme all'amico Roberto Marin.
+
+6
+00:00:28,880 --> 00:00:31,200
+Di che cosa parliamo in questo episodio, Roberto?
+
+7
+00:00:31,200 --> 00:00:36,400
+Parliamo di un argomento che dovrà diventare sempre più importante.
+
+8
+00:00:36,400 --> 00:00:46,240
+Non solo nella casa di tutti, ma negli studi di tutti quanti, perché le cose si stanno muovendo non nella direzione giusta e bisogna iniziare a mettersi ai ripari.
+
+9
+00:00:46,240 --> 00:01:09,280
+Questa puntata cerca di dare una risposta a quella che può essere l'inferenza locale, così la chiamano quelli bravi, ma in realtà si tratta di modelli LLM in locale sui propri computer per utilizzare intelligenza artificiale senza che qualcuno ti praticamente ti burattini dall'alto per le cose che puoi o non puoi fare o quello che devi pagare.
+
+10
+00:01:09,760 --> 00:01:18,320
+Ancora si fa un po' fatica a capire i prezzi e soprattutto quello che si riesce a fare, perché poi ve lo spiegheremo in puntata.
+
+11
+00:01:18,320 --> 00:01:21,680
+In questa inizio puntata, invece dobbiamo fare un po' di follow-up.
+
+12
+00:01:21,680 --> 00:01:27,520
+Uno direttamente da Filippo per se stesso, e invece un altro per una recensione che ringraziamo.
+
+13
+00:01:27,520 --> 00:01:32,880
+Ricordiamo tutti quanti che potete fare le recensioni su Apple Podcasts, questa è di due anni fa.
+
+14
+00:01:32,880 --> 00:01:38,880
+Quindi, ragazzi miei, incominciate a mettervi sotto e a mettere delle belle recensioni.
+
+15
+00:01:38,880 --> 00:01:41,440
+Ovviamente 5 stelle, perché se no le buttiamo via?
+
+16
+00:01:41,440 --> 00:01:42,240
+Beh, non possiamo.
+
+17
+00:01:42,240 --> 00:02:00,520
+Però in ogni caso, apprezziamo ovviamente i commenti di qualsiasi tipo costruttivi, come quello che vi sto leggendo io qua, appunto di due anni fa, di Salomon Tou che dice: aperte virgolette, conduttori simpatici, argomenti interessanti, ma troppo troppo troppo prolissi.
+
+18
+00:02:00,520 --> 00:02:03,560
+Il tema del loro anno dovrebbe essere la sintesi.
+
+19
+00:02:03,560 --> 00:02:07,080
+Peccato perché questo fiume di parole mi allontanerà dal podcast.
+
+20
+00:02:07,400 --> 00:02:13,960
+E appunto, visto che ci siamo accorti di questa questione, infatti abbiamo un po' accorciato le puntate.
+
+21
+00:02:13,960 --> 00:02:21,960
+Come avete sentito, sono un po' più snelle, un po' più facili da ascoltare, un po' più facili da creare, registrare e soprattutto da editare.
+
+22
+00:02:22,200 --> 00:02:29,640
+Ricordo, il nostro grandissimo Filippo Strozzi sta facendo tutto il lavoro in background, compreso le scalette, tra altre cose gli argomenti.
+
+23
+00:02:29,800 --> 00:02:45,800
+Quindi accettiamo di buon grado questa critica costruttiva, stiamo mettendo appunto un po' di riparo riguardo a questa questione di andare un po' lunghi lunghi perché sono argomenti che ci piacciono, sono argomenti interessanti che spesso non si riesce a chiudere una puntata.
+
+24
+00:02:45,800 --> 00:03:08,280
+Ma quindi adesso che abbiamo un po' ridotto le puntate fino a un'ora di registrazione, soprattutto ci siamo anche detti che possiamo anche spezzettarle per più puntate, ragazzi miei, avete solito da mettervi le orecchie perché un'ora non mi sembra tanto da ascoltare, anzi, grazie alle nostre simpatiche e deliziose vocine, riuscirà a passarle molto molto velocemente.
+
+25
+00:03:08,280 --> 00:03:13,560
+Ora lascio il microfono all'altra vocina di A2 Podcast con il suo follow-up.
+
+26
+00:03:13,560 --> 00:03:15,560
+Allora, Filippo, di cosa ci vuoi raccontare?
+
+27
+00:03:15,640 --> 00:03:30,760
+Nella puntata scorsa, che però è stata registrata ormai quasi due mesi fa, o giù di lì, parlavamo di alcune applicazioni gratuite, tra cui una delle quali era Vorssaint, sperando di dirla correttamente.
+
+28
+00:03:30,760 --> 00:03:36,520
+Io progressivamente, secondo me, quando abbiamo registrato la puntata, forse l'avevo installato su un computer.
+
+29
+00:03:36,520 --> 00:03:37,440
+Basta.
+
+30
+00:03:37,520 --> 00:03:43,600
+Progressivamente sto passando, lo sto installando in quasi tutti, l'ho installato in quasi tutti i computer.
+
+31
+00:03:43,600 --> 00:03:56,160
+E devo dire la verità, è molto molto interessante a me ha risolto un problema soprattutto che era quello legato alle statistiche, chiamiamole così del Mac o dei Mac per precisione.
+
+32
+00:03:56,160 --> 00:04:09,920
+E quindi io ero abituato agli status bar una roba del genere che, però, ovviamente con gli Apple Silicon aveva dei problemi e tuttora comunque funzionicchia, ma ovviamente richiede Rosetta e così via.
+
+33
+00:04:09,920 --> 00:04:30,800
+Vorssaint, tra le varie svariate cose, può appunto darti tutte queste informazioni e segnalo una cosa che ho scoperto in questi giorni, ovvero la possibilità di configurare il monitoraggio non solo con l'icona, quindi soprattutto se sia uno schermo generoso, mettiamolo in questi termini, si possono avere tutta una serie di informazioni.
+
+34
+00:04:30,800 --> 00:04:43,280
+Io, per esempio, gestisco sia temperatura delle CPU, della GPU dell'utilizzo ovviamente delle varie cose, lo spazio su disco che spesso volentieri è messo veramente male.
+
+35
+00:04:43,280 --> 00:04:49,600
+Ma un'altra cosa che ho trovato molto utile, per esempio, è il consumo in watt del Mac.
+
+36
+00:04:49,840 --> 00:05:00,480
+Devo dire la verità: tra l'altro, come ho vari Mac che viaggiano H24, sapere il loro consumo quando sono in standby, chiamiamoli così, è utile.
+
+37
+00:05:00,480 --> 00:05:10,000
+Per esempio, il mio Mac mini M4 se non sto facendo nulla anche se sono collegato da remoto e così via, consuma circa 3 watt.
+
+38
+00:05:10,080 --> 00:05:28,680
+Mentre per esempio, adesso stiamo registrando quindi comunque un minimo di sforzo in più lo fa, ma il Mac Studio di base consuma dai 17 ai 20 watt, mentre va in modalità tranquilla, mettiamola così: quindi comunque macchine diverse, consumi diversi, gestioni diverse.
+
+39
+00:05:28,680 --> 00:05:36,200
+E in più appunto raccontavo secondo me in puntate scorse del problema della gestione dell'hard disk.
+
+40
+00:05:36,360 --> 00:05:49,240
+Ecco tra le varie opzioni che ci sono in Vorssaint, c'è anche quella di ricevere degli alert sostanzialmente per dirti: guarda, sei sotto una soglia critica che decidi tu.
+
+41
+00:05:49,240 --> 00:05:55,320
+Io l'ho fissata intorno ai 15% dello spazio libero sul disco sostanzialmente.
+
+42
+00:05:55,320 --> 00:05:58,360
+Proprio per avere maggiori informazioni.
+
+43
+00:05:58,600 --> 00:06:07,720
+Devo dire la verità: molto comoda, segnalo l'unica cosa un po' tecnica, diciamo, che se si va nelle impostazioni del monitoraggio, diciamo.
+
+44
+00:06:07,720 --> 00:06:17,880
+Io ti consiglio, perché effettivamente il vero problema di Vorssaint è che ci sono così tante opzioni e così tante cose dentro che si fa fatica capire come funziona.
+
+45
+00:06:17,880 --> 00:06:36,200
+Consiglio di fleggare, diciamo, nascondi l'icona dell'app mentre sono mostrate le metriche e separare le metriche, di modo che in pratica ogni metrica se ci clicchi sopra, ti viene fuori poi il menu contestuale con maggiori informazioni e invece a colpo d'occhio vedi subito tutto.
+
+46
+00:06:36,200 --> 00:06:48,040
+Appunto, una delle cose che mi dava più fastidio è che invece, quando cliccavi su una di queste icone, si apriva un po' tutto e non ti dava il dato specifico di quel momento specifico.
+
+47
+00:06:48,040 --> 00:06:52,600
+Invece, con questa opzione, diciamo la situazione, secondo me, molto più fruibile.
+
+48
+00:06:52,760 --> 00:06:57,560
+Devo dire la verità: questa applicazione open la sto trovando molto, molto molto comoda.
+
+49
+00:06:58,440 --> 00:07:00,680
+Invece vi racconto un'altra cosa: sempre su Vorssaint.
+
+50
+00:07:00,840 --> 00:07:13,760
+Io l'ho aperta un attimo il sito e vi dicevo che era fatto particolarmente bene, ma quello che non avevo agganciato e che fa veramente la schermata di quello che state facendo nel momento stesso.
+
+51
+00:07:13,760 --> 00:07:28,000
+Tant'è che ho fatto anch'io una prova, vedo che sta registrando, sta facendomi vedere che sto registrando, mi sta dando il minutaggio, ma la cosa incredibile, che mi sta dando anche quanto sto consumando in questo momento.
+
+52
+00:07:28,000 --> 00:07:34,640
+Che era una domanda che mi stavo facendo, e volevo appunto, darvi la diretta con il mio MacBook Air.
+
+53
+00:07:34,640 --> 00:07:51,280
+In questo momento ho collegato il microfono esterno, il cavo di rete e un paio di cuffie e siamo e sto registrando nel momento e sto registrando in questo momento 6,5 watt ed è veramente sta consumando nulla.
+
+54
+00:07:51,280 --> 00:07:59,600
+Incredibile, questa applicazione che si può anche utilizzare volendo dal web, veramente veramente favolosa.
+
+55
+00:07:59,600 --> 00:08:04,080
+Adesso sotto consiglio di Filippo, sicuramente la installerò anche io.
+
+56
+00:08:04,080 --> 00:08:07,040
+Spero che la installate anche voi perché sarà davvero divertente.
+
+57
+00:08:07,040 --> 00:08:14,000
+Ringrazio anche Filippo per aver fatto la scaletta della scorsa volta con delle veramente interessanti.
+
+58
+00:08:14,240 --> 00:08:23,200
+Come sentite, impariamo tra di noi con noi, con voi come mettere e utilizzare questo simpatico manker che abbiamo davanti agli occhi tutti i giorni.
+
+59
+00:08:23,200 --> 00:08:25,840
+Ma non abbiamo solo questo davanti gli occhi tutti i giorni.
+
+60
+00:08:25,840 --> 00:08:28,560
+C'è un altro compagno di squadra che si è aggiunto.
+
+61
+00:08:28,560 --> 00:08:31,680
+Questo compagno di squadra è niente meno che l'intelligenza artificiale.
+
+62
+00:08:31,680 --> 00:08:33,840
+Insomma, è qua per rimanerci.
+
+63
+00:08:33,840 --> 00:08:37,760
+Siamo passati da, diciamo, dal prompt delle chat.
+
+64
+00:08:37,760 --> 00:08:43,600
+Stiamo passando agli agenti poi ai connettori MCP e chissà il prossimo anno cosa ci attende.
+
+65
+00:08:43,600 --> 00:08:55,520
+Non lo sappiamo cosa ci attende, ma sicuramente abbiamo fatto una scoperta che sicuramente ci ha fatto cambiare un po' la visuale su quello che può essere l'intelligenza artificiale come tecnologia.
+
+66
+00:08:55,520 --> 00:09:05,160
+In realtà tutto nasce da qualcosa che ha fatto Filippo, ovvero ha tenuto a metà novembre, una relazione che adesso ci spiega di cosa ha trattato.
+
+67
+00:09:05,560 --> 00:09:13,160
+Diciamo che poi questa è la seconda e questa puntata nasce come terza riedizione del concetto.
+
+68
+00:09:13,160 --> 00:09:22,440
+Perché poi da tempo ormai gioco con intelligenza artificiale locale, in particolare large model testuali, diciamo.
+
+69
+00:09:22,440 --> 00:09:44,520
+Anche se ho testato, ma ho smesso, nel senso che l'hard disk del Mac Studio, ormai che è imballato di modelli e di altre cose, ha anche generazione di immagini, diciamo che però oggi non trattiamo, anzi, stiamo ragionando di trattarne in una futura puntata, giusto perché ne stiamo parlando.
+
+70
+00:09:44,760 --> 00:10:27,000
+Ovviamente la puntata di oggi sarà dedicata esclusivamente hardware Apple, perché effettivamente si possono utilizzare altre soluzioni, giusto per avere un'idea, si possono utilizzare appunto le schede grafiche NVIDIA e ovviamente è una soluzione, diciamo da PC gaming, mettiamola così, ma sono state anche create dei chip sostanzialmente molto simili, possibili, tra l'altro da AMD, che però ad oggi a livello di performance sono meno potenti dei Mac, poi bisogna vedere anche di quali Mac.
+
+71
+00:10:27,000 --> 00:10:34,840
+Ma devo dire la verità: ecco, se si vuole andare sul tra virgolette, prezzo, diciamo queste macchine costano un po' meno dei Mac.
+
+72
+00:10:34,840 --> 00:10:43,720
+Quindi, insomma, c'è da scegliere, ci sono tante tante cose da fare, ma noi oggi, ovviamente, ci fisseremo esclusivamente sull'hardware Apple.
+
+73
+00:10:43,800 --> 00:10:45,840
+E perché ci fissiamo sull'hardware Apple?
+
+74
+00:10:46,080 --> 00:11:00,960
+Perché sappiamo benissimo tutti quanti che c'è qualcuno tra di noi che potrebbe, anzi, lo farà, sicuramente perché ne avevamo già parlato all'epoca del keynote, ma che sicuramente sta mettendo le mani su un nuovo hardware.
+
+75
+00:11:01,360 --> 00:11:04,720
+Ovviamente, in seconda battuta faremo anche qualche test.
+
+76
+00:11:04,720 --> 00:11:06,400
+Gli chiederanno di fare qualche test.
+
+77
+00:11:06,400 --> 00:11:09,280
+Perché è nuovo, è interessante e costoso.
+
+78
+00:11:09,280 --> 00:11:15,680
+Ma soprattutto il nostro Filippo ci racconterà un sacco di cose, ma non in questa puntata, in una prossima puntata.
+
+79
+00:11:15,680 --> 00:11:18,240
+Perché prima dobbiamo parlare della scelta dell'hardware.
+
+80
+00:11:18,240 --> 00:11:20,000
+Allora, Filippo, da cosa partiamo?
+
+81
+00:11:20,160 --> 00:11:21,760
+Dal portatile o dal fisso?
+
+82
+00:11:21,760 --> 00:12:01,600
+Allora, anche lì dipende, nel senso che è ovvio che dal mio punto di vista, io sono fisso tutta la vita, nel senso che soprattutto per l'utilizzo dell'intelligenza artificiale e soprattutto per le richieste hardware e di raffreddamento, soprattutto dell'intelligenza del chip, ovviamente per fare queste cose, il discorso, secondo me, è che è ovvio che se il tuo unico computer, diciamo, e su questo tuo unico computer ci vuoi fare anche intelligenza artificiale, quindi te lo vuoi anche poter portare in giro mettiamolo in questi termini, allora il portatile diventa giocoforza, una necessità.
+
+83
+00:12:01,600 --> 00:12:12,000
+Come vedremo comunque anche i portatili di fascia alta Apple non sono carrozzati, diciamo, come i Mac Studio, che spoiler!
+
+84
+00:12:12,000 --> 00:12:23,120
+Ma sono ad oggi i Mac con più capacità di calcolo e non solo, e quindi il discorso va deciso, diciamo questo sistema.
+
+85
+00:12:23,120 --> 00:12:47,880
+Anche se lo segnalo, attenzione, perché da quello che ho visto io, da varie recensioni e così via, gli M5 scaldano molto di più delle altre classi di M, diciamo, e addirittura il Mac Studio M5 Ultra delle capacità di scaldare, delle capacità di calcolo da una parte molto elevate, ma dall'altra di scaldare già molto di più.
+
+86
+00:12:47,880 --> 00:12:55,880
+Ho visto un video appunto di confronto tra l'M3 Ultra e l'M5 Ultra e c'erano almeno una decina di gradi in più.
+
+87
+00:12:55,880 --> 00:13:00,760
+Quindi è ovvio che avere un sistema che dissipa il calore meglio fa la differenza.
+
+88
+00:13:00,760 --> 00:13:16,600
+Devo a livello solo aneddotico segnalare come un amico aveva perché ormai è morto il Mac, aveva un M5 Ultra da 256 GB e si è bruciato, porca miseria!
+
+89
+00:13:17,160 --> 00:13:23,240
+Poi può essere lui l'ha utilizzato molto, mettiamolo in questi termini.
+
+90
+00:13:23,240 --> 00:13:45,960
+Ci ha fatto anche training, insomma, ci ha fatto un sacco di roba quindi ci sta e potrebbe essere anche un chip difettoso, mettiamolo in questi termini per fortuna ha le porte, ma nella sostanza, il computer si è fritto, quindi c'è anche porca miseria da considerare queste cose.
+
+91
+00:13:46,120 --> 00:13:53,640
+Allora, diciamo nella sfortuna è stato fortunato perché praticamente non ci sono pezzi di ricambio per gli M3.
+
+92
+00:13:53,640 --> 00:13:55,000
+Apro qui una parentesi.
+
+93
+00:13:55,000 --> 00:14:12,600
+Siamo in un momento dove queste macchine sono super richieste, appunto gli M5 Ultra 256 GB, che erano i primi Mac, diciamo, diciamo, i più carrozzati, mettiamoli in questi termini, sono in consegna da 12 a 14 settimane.
+
+94
+00:14:12,600 --> 00:14:16,880
+Però comunque nella sfortuna deve aspettare questo tempo.
+
+95
+00:14:14,920 --> 00:14:21,120
+Ma nella sfortuna, siccome non ci sono pezzi di ricambio, per le M3, li danno un M5.
+
+96
+00:14:21,280 --> 00:14:41,440
+Ma quindi devo un po' buttare giù il mio Mac perché così quando lo hai il AppleCare quindi a questo punto devo mettere un po' di inferenza locale anch'io, lo brucio e quindi mi troverò poi un M5.
+
+97
+00:14:43,920 --> 00:14:55,840
+Attenzione: esatto, l'era che non è raffreddato, ecco su queste macchine, io ci starei molto attento a fare troppa inferenza locale, certamente.
+
+98
+00:14:55,840 --> 00:15:05,360
+No, dunque, c'è da dire che dal punto di vista tecnico aggiungo solo due cose, quello che ha detto Filippo, perché è importante fare una distinzione.
+
+99
+00:15:05,360 --> 00:15:16,880
+Che in realtà, diciamo, M1, M2, M3, M4 hanno un tipo di architettura interna che è diversa da quella dell'M5 e questo è anche dovuto al fatto che scaldi di più.
+
+100
+00:15:16,880 --> 00:15:26,640
+Questo è un diverso tipo di architettura e in effetti non sei l'unico che dice che scalda l'M5, perché in effetti l'M5 scalda di più, sicuramente.
+
+101
+00:15:26,640 --> 00:15:44,160
+Non so se sia solo questione di tipo di architettura interna o ci siano altri problemi generali, ma secondo me, da quello che ho visto io dei benchmark vari, ma ne parliamo più avanti, sicuramente comunque è un'ottima macchina per fare inferenza locale.
+
+102
+00:15:44,160 --> 00:16:00,120
+Certo è che bisogna tenere in considerazione che sicuramente io un portatile non lo userei per questo, ve lo dico proprio chiaramente, nonostante io sia un pro portatile, ma per fare questo tipo di lavori sicuramente un computer fisso è il migliore.
+
+103
+00:15:59,440 --> 00:16:01,320
+Il migliore perché?
+
+104
+00:15:59,840 --> 00:16:04,600
+Perché uno ha più capacità di raffreddamento.
+
+105
+00:16:04,840 --> 00:16:14,360
+Attaccato a una ventola, non dovete essere attaccato essenzialmente a una batteria, anche se quando lo attaccate, comunque salta l'alimentazione della batteria.
+
+106
+00:16:14,360 --> 00:16:21,400
+Tuttavia, a questo punto si perde anche un po' di un po' di capacità del portatile.
+
+107
+00:16:21,400 --> 00:16:23,960
+Il portatile è bello perché ve lo potete portare in giro.
+
+108
+00:16:23,960 --> 00:16:38,120
+È chiaro che se siete come me che tende a voler finire i lavori quando è in giro, tende a mettere il risparmio energetico per riuscire a finire il lavoro piuttosto che non finire la batteria, rimanere a piedi.
+
+109
+00:16:38,120 --> 00:16:44,600
+Quindi, nel momento in cui avete bisogno di intelligenza artificiale, sicuramente avete bisogno delle massime prestazioni, perché se no, è come non averla.
+
+110
+00:16:44,600 --> 00:16:51,000
+Ci ho messo del tempo a capire tutta la vicenda perché effettivamente è un immagino.
+
+111
+00:16:51,560 --> 00:16:55,160
+C'è da tenere presente tanti aspetti.
+
+112
+00:16:55,800 --> 00:17:13,640
+E lo segnalo: cioè nel senso, io cercherò ovviamente di renderla il più semplice possibile, ma appunto per forza di cose, per fare queste cose bisogna un po' addentrarsi in aspetti effettivamente abbastanza tecnologici e abbastanza di nicchia, diciamo così.
+
+113
+00:17:13,640 --> 00:17:25,080
+Per esempio, io rispetto a Roberto, i benchmark dei Mac tendenzialmente non li ho mai considerati molto, proprio perché poi a me di tutta questa potenza interessava fino a mezzogiorno.
+
+114
+00:17:25,080 --> 00:17:39,480
+Oggi se si vuole scegliere l'hardware idoneo per la spesa che si va a fare, perché, diciamolo chiaramente, comunque i Mac per fare intelligenza artificiale di un certo livello sono macchine costose.
+
+115
+00:17:39,480 --> 00:17:46,320
+È ovvio, ma non sono i Mac a dire la verità: è ovvio che bisogna entrare un po' nel gergo, mettiamola così.
+
+116
+00:17:44,920 --> 00:17:52,160
+Quindi cercherò di introdurvi nei minimi termini, diciamo, a questo gergo.
+
+117
+00:17:52,320 --> 00:18:08,960
+Allora, considerate due cose: l'intelligenza artificiale generativa funziona in due modalità, cioè quella che chiamerei di lettura, che in gergo tecnico è il prefill, il cosiddetto prefill, che funziona in base alla GPU, cioè la potenza di calcolo.
+
+118
+00:18:08,960 --> 00:18:20,720
+Nella sostanza, giusto proprio per raccontarla velocemente, tutto l'input che viene passato all'large language model deve essere convertito in vettori.
+
+119
+00:18:20,720 --> 00:18:36,480
+Per fare questa conversione in vettori ci vuole potenza di calcolo, è solo quella, e quindi la lettura e quindi la velocità con cui il modello ti risponderà, dipende ovviamente dalla potenza di calcolo delle GPU.
+
+120
+00:18:36,480 --> 00:18:41,360
+Perché è importante tenere conto della lettura.
+
+121
+00:18:41,360 --> 00:18:51,120
+Perché prima di poter scrivere anche solo un token, il large language model deve leggere il prompt e tutto quello che c'è connesso eventualmente.
+
+122
+00:18:51,120 --> 00:19:03,920
+Quindi è ovvio che a prescindere dalla potenza, diciamo, dalla velocità di scrittura, che è una cosa diversa, tutto si divide per token per second, cioè token diviso secondi sostanzialmente.
+
+123
+00:19:04,240 --> 00:19:16,000
+Il prefill è sempre necessario, salvo se i vari modelli non sono salvati, diciamo, cioè il cosiddetto prefill non è salvato in cache, quindi è già stato letto.
+
+124
+00:19:16,000 --> 00:19:23,120
+E quindi il vantaggio grosso è che la prima volta deve leggere, non so, 100 token e quindi ci mette n secondi.
+
+125
+00:19:23,120 --> 00:19:30,120
+Se rimane in cache quei 100 token, dovrà solo leggere la risposta e l'eventuale ulteriore prompt.
+
+126
+00:19:29,920 --> 00:19:34,920
+Quindi dalla prima risposta solitamente un modello è più veloce.
+
+127
+00:19:35,080 --> 00:19:39,560
+Mettiamolo in questi termini proprio perché si evita questa lettura.
+
+128
+00:19:39,560 --> 00:19:52,680
+È ovvio che, però, se nella seconda interazione, per esempio, gli do il PDF di Guerra e pace, anche lì dovendo leggersi tutto Guerra e pace, ci metterà del tempo.
+
+129
+00:19:53,880 --> 00:19:59,080
+E quindi è importante sapere come funziona tutto questo sistema proprio per quel motivo lì.
+
+130
+00:19:59,080 --> 00:20:05,720
+Perché ci sono due differenti misure per due differenti situazioni e due differenti necessità.
+
+131
+00:20:05,720 --> 00:20:12,520
+Ogni volta che tu gli dai più materiale, deve leggere questo materiale, deve convertirlo poi in vettore.
+
+132
+00:20:12,680 --> 00:20:15,400
+Quindi comunque ci sarà una fase di prefill.
+
+133
+00:20:15,880 --> 00:20:24,920
+Dopo aver letto tutta questa roba, ci sarà invece la fase cosiddetta di scrittura, quindi lettura e scrittura, in termine tecnico, è il decode.
+
+134
+00:20:25,560 --> 00:20:52,120
+In questo caso la cosa che invece ci interessa non è la potenza di calcolo, perché nella sostanza per scrivere non ha necessità di fare calcoli eccezionali, ma è la cosiddetta bandwidth, cioè la capacità di caricare in memoria proprio nella RAM, sostanzialmente, sia il modello sia tutti i parametri dei token che devono essere stati letti.
+
+135
+00:20:52,520 --> 00:21:16,080
+Quindi ogni volta per scrivere ogni singolo token, un large language model deve essere caricato integralmente in memoria, e quindi ovviamente poi la memoria condiziona la possibilità di caricare modelli perché un modello più è grosso, più ovviamente occupa memoria, e deve caricare i token del contesto cosiddetto, cioè della parte di prefill di lettura.
+
+136
+00:21:14,920 --> 00:21:16,560
+Appunto.
+
+137
+00:21:17,040 --> 00:21:21,840
+A questo punto genera il primo token e cosa fa?
+
+138
+00:21:21,840 --> 00:21:34,160
+Sostanzialmente ricarica il modello, ricarica tutto il contesto, ricarica l'ultimo token che ha generato e crea il secondo token e va avanti così all'imbecillità sostanzialmente.
+
+139
+00:21:34,160 --> 00:21:39,920
+Quindi è evidente che il passaggio di questo caricamento è il vero collo di bottiglia nella scrittura.
+
+140
+00:21:40,160 --> 00:22:18,240
+Quindi anche qui la bandwidth, che abitualmente si conta in gigabyte per secondo, quindi gigabyte per secondo, o in terabyte adesso perché le schede potenti e gli M Ultra sostanzialmente arrivano oltre al terabyte, fanno la differenza e fanno il collo il livello di scrittura di un Mac, ma anche di un qualsiasi altro tipo di hardware in questo caso è collegato al fatto che la dimensione del modello, sostanzialmente diviso la banda.
+
+141
+00:22:18,560 --> 00:22:40,000
+Nel senso che immaginiamo di avere un modello da 100, se la banda è 2, potrà scrivere al massimo, al massimo, arrivo: 50 token al secondo, perché nella sostanza è quello il collo di bottiglia.
+
+142
+00:22:40,000 --> 00:22:46,400
+Quindi a prescindere anche dopo dal modello, sostanzialmente, quello sarà sempre il collo di bottiglia di tutta la vicenda.
+
+143
+00:22:46,400 --> 00:22:54,240
+E ovviamente, a questo punto, abbiamo anche il contesto, cioè la RAM, sostanzialmente, che è la memoria del large language model.
+
+144
+00:22:54,240 --> 00:23:07,960
+Perché ricordiamocelo, oltre ai parametri che incidono sulla possibilità appunto di utilizzare un modello o quell'altro, lo vedremo più il modello è grosso, diciamo, più è intelligente, più richiede RAM.
+
+145
+00:23:08,920 --> 00:23:11,560
+Oltre a questa deve essere caricato il contesto.
+
+146
+00:23:11,560 --> 00:23:19,000
+E quindi anche qui, per esempio, io ho un Mac Studio da M1 da 32 GB di RAM.
+
+147
+00:23:19,000 --> 00:23:29,720
+Considerando che la RAM è unificata del Mac e quindi io riesco a darli fino a 27 GB, diciamo, da allocare alla GPU, mettiamola in questi termini.
+
+148
+00:23:30,040 --> 00:23:49,560
+Tuttavia, se io ho un modello da 32 da 22 GB, ok, che quindi ci sta nella mia RAM, devo stare anche attento perché se voglio avere un contesto grosso, dovrò avere anche lo spazio, gli ulteriori spazi per gestire il contesto.
+
+149
+00:23:49,720 --> 00:24:12,600
+Quindi sì, diventa tutto un processo abbastanza complicato, mettiamolo in questi termini, per valutare cosa e come funziona, perché appunto, casomai, con un contesto da 1000 token, il modello da 20 GB gira senza problemi, ma se inizia a avere dei contesti più grossi, il modello gira decisamente peggio.
+
+150
+00:24:12,840 --> 00:24:14,760
+Direi che secondo me è abbastanza chiaro.
+
+151
+00:24:14,760 --> 00:24:19,800
+Io aggiungo solo qualche dettaglio, diciamo tecnico, ma neanche troppo.
+
+152
+00:24:19,800 --> 00:24:22,760
+Insomma, giusto per dare due numeri e capire di che si parla.
+
+153
+00:24:23,000 --> 00:24:42,600
+Come sapete, all'interno di Apple Silicon, oltre ad avere la CPU e la GPU, ovvero la CPU, sapete cos'è la GPU per quanto riguarda la grafica, c'è anche la NPU che è dedicata essenzialmente ai calcoli neurali, chiamiamoli così, che vanno molto bene per l'intelligenza artificiale.
+
+154
+00:24:42,600 --> 00:24:59,760
+Dunque, per quanto riguarda i chip Apple della serie M, è importante distinguere tra i TOPS, che sono i trilioni di operazioni al secondo, e i TFLOPS, chiamiamoli così, che è il calcolo in virgola mobile.
+
+155
+00:24:59,760 --> 00:25:04,720
+Questo è importante perché in base a questi due dati, riuscite anche a capire cosa riuscite a fare.
+
+156
+00:25:04,720 --> 00:25:20,320
+Cioè, nella pratica, sugli LLM locali, il numero di TOPS della NPU pesa molto meno della larghezza di banda della memoria unificata e della capacità di RAM, come ti ha appena spiegato il nostro amico Filippo Strozzi.
+
+157
+00:25:20,320 --> 00:25:29,120
+Quindi diventa importante la NPU quando si parla di inferenza continua a basso consumo, chiamiamola così.
+
+158
+00:25:29,120 --> 00:25:32,160
+Utilizzata, per esempio, la segmentazione.
+
+159
+00:25:32,160 --> 00:25:51,280
+Questo parlo di a livello di architettura per quanto riguarda il numero di punti, ma in realtà si possono fare anche in vari ambiti, come ad esempio, se non sbaglio, quella video, ma non solo anche per l'audio e anche per task mirati che consumano pochi watt e conseguentemente anche pochi token.
+
+160
+00:25:51,280 --> 00:25:58,240
+Questo dei token è sempre un aspetto spigoloso da riuscire a inquadrare correttamente.
+
+161
+00:25:58,240 --> 00:26:06,720
+Più che altro, perché abbiamo all'interno dell'inferenza locale, forse questo è molto più chiaro, molto più intuitivo.
+
+162
+00:26:06,720 --> 00:26:24,800
+Mentre nel momento in cui si parla di token con intelligenze artificiali che lavorano nel cloud, chiamiamole così, invece il conteggio non è proprio dei più chiari e probabilmente non si riesce neanche a fare un corretto paragone.
+
+163
+00:26:24,800 --> 00:26:40,200
+Ma visto che abbiamo parlato appena adesso di capacità hardware più o meno di cosa tenere d'occhio, bisogna fare un focus sui motori, chiamiamoli così, di inferenza che vanno da quelli agnostici e specializzati.
+
+164
+00:26:40,200 --> 00:27:06,040
+Ma anche qua, ovviamente, il campo è del nostro Filippo Strozzi, che ricordo per chi non lo sapesse, è uno dei primi, se non ricordo male, all'interno della mia bolla informatica, ha iniziato a utilizzare intelligenza artificiale in locale e quindi sicuramente lui ne sa molto di più di me, che io, ad esempio, non uso in locale, quindi anche per me è motivo di studio e paragone con quello che faccio normalmente.
+
+165
+00:27:06,040 --> 00:27:07,720
+A te la parola.
+
+166
+00:27:07,720 --> 00:27:27,720
+Piccola premessa: siccome io faccio l'avvocato, e siccome ovviamente per utilizzare per la mia professione questi sistemi, se voglio dare in pasto i documenti legati alla mia professione, ovviamente ho un grosso problema perché ho il segreto professionale e quant'altro.
+
+167
+00:27:27,720 --> 00:27:41,400
+Fin da subito, fin da quando mi sono reso conto che si poteva fare qualcosa con i large language model, mi sono dedicato prevalentemente all'utilizzo e al test di questi strumenti in locale.
+
+168
+00:27:41,400 --> 00:27:58,920
+Tant'è vero che dall'ottimo Matteo Scandolin ho comprato all'epoca, forse nel 2023, credo, il mio attuale Mac Studio M1 Max con 32 GB di RAM e lì e tuttora riesco a farci fare delle cose.
+
+169
+00:27:59,560 --> 00:28:10,040
+Tra l'altro sono rimasto stupefatto dal fatto che, comunque, ovviamente con capacità di inferenza abbastanza ridicole, devo dire la verità.
+
+170
+00:28:10,040 --> 00:28:20,160
+Ma su questo Mac, comunque si è riuscito a far girare dei modelli come DeepSeek V4 Flash o Qwen3.8-Flash-Next.
+
+171
+00:28:20,400 --> 00:28:33,920
+È ovvio che quindi ho giocato con svariati motori di inferenza, ce ne sono ormai tantissimi, e anche qui forse è uno dei punti più problematici della vicenda.
+
+172
+00:28:33,920 --> 00:28:45,200
+Cioè, io da sempre ho utilizzato Ollama, che di fatto è un sistema che dovrebbe renderti più semplice la vita per fare inferenza locale.
+
+173
+00:28:45,200 --> 00:29:05,280
+Molti amano LM Studio, Ollama è open source, ma adesso l'ho abbandonato perché poi, nella sostanza, ovviamente sono tutte start-up che fanno cose, in estrema sintesi, Ollama ormai è passato molto di più, diciamo, gestione di modelli locali alla vendita di inferenza online.
+
+174
+00:29:05,920 --> 00:29:14,960
+Quindi modelli open, ma venduti con le sue GPU, cioè caricati sui suoi sistemi e gestiti con la sua GPU.
+
+175
+00:29:15,280 --> 00:29:23,920
+Ovviamente sono americani, ovviamente ti dicono che ha c'è zero retention, ovviamente non c'è scritto niente da nessuna parte, ti devi fidare la loro parola.
+
+176
+00:29:23,920 --> 00:29:36,400
+Quindi a me questo abbastanza dà fastidio, LM Studio a me non è mai piaciuto, devo dire la verità, non è open source, quindi è closed source, ma attualmente lo si può utilizzare gratuitamente.
+
+177
+00:29:36,640 --> 00:29:51,720
+Anche qui a livello di interfaccia è un po' più semplice quindi se si deve iniziare, per esempio, rispetto ad Ollama, anche Ollama ha messo sull'interfaccia, chiamiamola così, web o comunque un'interfaccia dove puoi, non devi usare la riga di comando, ma nasce per la riga di comando.
+
+178
+00:29:51,680 --> 00:29:54,000
+LM Studio invece è il contrario.
+
+179
+00:29:54,040 --> 00:30:16,920
+E tra l'altro, tra le caratteristiche che sono abbastanza apprezzate di LM Studio, c'è il fatto che ti aiuta, per esempio, a scaricare i modelli, c'hai un elenco di modelli che puoi scaricare, li puoi andare a cercare su Hugging Face, e soprattutto ti dice se quel modello lì può o non può girare sul tuo hardware che effettivamente per chi ha le prime armi è molto comodo.
+
+180
+00:30:16,920 --> 00:30:22,840
+Io, però, personalmente, se si vuole andare in quella direzione lì, consiglio invece Unsloth.
+
+181
+00:30:22,840 --> 00:30:32,920
+Unsloth è un progetto recentissimo perché la versione desktop, diciamo, è stata fatta credo ad agosto di quest'anno, quindi c'è da poco.
+
+182
+00:30:32,920 --> 00:30:43,480
+Ma quelli di Unsloth, che sono più famosi per il fine-tuning e per l'ottimizzazione dei modelli locali, sostanzialmente ci hanno messo dentro di tutto di più.
+
+183
+00:30:43,800 --> 00:30:51,800
+Quindi, per esempio, Unsloth gestisce MCP, skill, KV cache, fa veramente tante cose.
+
+184
+00:30:51,800 --> 00:30:59,240
+Per cui il mio addirittura ti permette di utilizzare l'inferenza per fare inferenza ad immagini.
+
+185
+00:30:59,240 --> 00:31:06,360
+Personalmente, se sei nuovo, diciamo, io consiglio caldamente di andare verso Unsloth per ora.
+
+186
+00:31:06,360 --> 00:31:13,560
+Poi è ovvio che nel mondo dell'intelligenza artificiale, ogni 3x2 viene fuori qualcosa di diverso.
+
+187
+00:31:13,800 --> 00:31:20,440
+E quindi quello che ti raccontiamo oggi, probabilmente tra un anno forse non ce neanche più, addirittura.
+
+188
+00:31:20,920 --> 00:31:29,080
+Il rischio no, non è vero, però tendenzialmente Ollama c'è da almeno due anni, credo, due o tre anni, LM Studio uguale, per esempio, è recentissimo.
+
+189
+00:31:29,320 --> 00:31:58,400
+Buona parte di questi sistemi invece si basa sul cosiddetto llama.cpp, dipende come lo si legge, che invece è il modello, cioè, o meglio, è il capostipide di tutti, mettiamola in questi termini, Ollama, LM Studio e Unsloth di fatto utilizzano questo motore sotto la scocca, diciamo, e questo, però, funziona solo a righe di comando per caricarlo, devi dare dei parametri specifici a righe di comando e tutto il resto.
+
+190
+00:31:58,400 --> 00:32:04,720
+Quindi diciamo che è per utenti abbastanza smaliziati.
+
+191
+00:32:05,040 --> 00:32:13,200
+Tutti questi modelli, tutti questi sistemi, utilizzano prevalentemente modelli GGUF che è un formato di modello specifico.
+
+192
+00:32:13,200 --> 00:32:20,240
+Se invece si vuole esprimere di più dall'hardware Apple e quindi vale solo per l'hardware Apple.
+
+193
+00:32:20,240 --> 00:32:27,920
+Ci sono anche i cosiddetti modelli MLX che sono sostanzialmente ottimizzati modelli ottimizzati per Apple.
+
+194
+00:32:27,920 --> 00:32:38,160
+Bisogna scegliere, tra virgolette, sono scelte di campo, spesso e volentieri l'MLX è più performante, ma è più grezzo.
+
+195
+00:32:38,560 --> 00:32:56,560
+L'altra cosa che ce la tenere presente è che tutti questi sistemi, chiamiamoli così, sono agnostici, cioè non hanno performance eccezionali per il singolo modello, ma tendenzialmente puoi utilizzare, non so, i modelli di Google come i modelli di Alibaba, come i modelli di Mistral e così via.
+
+196
+00:32:56,560 --> 00:33:08,480
+Quindi puoi utilizzare più modelli, ma tendenzialmente il modello che utilizzerai non è al massimo della potenza perché non è specializzato.
+
+197
+00:33:08,480 --> 00:33:12,480
+Se andiamo invece su progetti specializzati ce ne sono svariati.
+
+198
+00:33:12,480 --> 00:33:25,120
+Tuttavia, fondamentalmente io ne suggerisco due: uno è DwarfStar di Salvatore Sanfilippo antirez, che è famosissimo nell'internet, è quello che ha creato Redis.
+
+199
+00:33:25,160 --> 00:33:38,840
+E sostanzialmente nasce per fare inferenza locale con DeepSeek V4 Flash che è un modello da 258 miliardi di parametri, quindi è un modello che inizia a essere abbastanza signorile.
+
+200
+00:33:38,840 --> 00:34:12,760
+Il vantaggio qual è che sostanzialmente su hardware Apple di un certo tipo, cioè tendenzialmente chip M Max con almeno 128 GB di RAM, è riuscito a fare girare un modello comunque di un certo tipo quantizzato fortemente perché è un Q2, vedremo dopo cosa significa a circa 44 token al secondo, che comunque non è malaccio, e che comunque vuol dire che hai un modello che riesce a fare cose, devo dire la verità: quest'estate io ho testato DeepSeek approfonditamente.
+
+201
+00:34:12,760 --> 00:34:23,640
+Diciamo sul mio Mac Studio M1 Max 32 GB, a prescindere che andava pianissimo, però le capacità di inferenza erano notevoli.
+
+202
+00:34:23,640 --> 00:34:30,440
+Io premetto tutti i test che faccio sono di scrittura, chiamiamola così non di codifica.
+
+203
+00:34:30,440 --> 00:34:38,680
+Ma tra l'altro DwarfStar nasce da un programmatore, quindi i risultati, comunque, secondo me, a livello di programmazione sono interessanti.
+
+204
+00:34:39,000 --> 00:34:43,240
+Un altro progetto che ho utilizzato e che mi ha dato soddisfazione.
+
+205
+00:34:43,560 --> 00:34:55,800
+Tra l'altro, sono arrivato intorno agli 8-10 token al secondo, è invece MoEspresso e che invece utilizza le librerie MLX è su Apple Silicon.
+
+206
+00:34:56,040 --> 00:35:03,320
+Qui sono riuscito a far girare il Qwen3.8-Flash-Next da 125 miliardi di parametri.
+
+207
+00:35:03,320 --> 00:35:24,960
+Su una macchina che è vecchia, perché non si può dire altrimenti, mettiamola così, mi ha lasciato veramente positivamente colpito perché non è velocissimo sul mio Mac, però comunque è un Mac che ormai credo sia uscito nel 2021, quindi comunque non è pensato originariamente per fare queste cose.
+
+208
+00:35:25,200 --> 00:35:26,160
+Mettiamola in questi tema.
+
+209
+00:35:26,320 --> 00:35:37,360
+È nato per quello, sicuramente è un'ottima macchina, la tua, nel senso che ha ancora qualcosa da dire al giorno d'oggi dopo gli anni che sono passati.
+
+210
+00:35:37,360 --> 00:35:53,840
+La cosa interessante, visto che mi sta venendo in mente che stavamo parlando di benchmark, è interessante che, ad esempio, Geekbench ha aggiunto appunto una linguetta che riguarda le capacità AI di un processore.
+
+211
+00:35:53,840 --> 00:36:13,600
+La cosa che mi ha lasciato un po' lì perplesso è il fatto che prende in esame soltanto processori che sono a bordo di iPad e iPhone, curiosamente, volendo, se uno volesse proprio fare i conti della serva, potrebbe anche vedere quello che riesce a fare il MacBook Neo.
+
+212
+00:36:13,600 --> 00:36:21,600
+Ad esempio, che ha in effetti a bordo un chip di classe A, chiamiamolo così, che sono quelli che vanno a finire sugli iPhone e gli iPad.
+
+213
+00:36:21,600 --> 00:36:27,840
+Sarebbe bello interessante vedere la situazione che si riesce a tirare solo con un MacBook Neo, cosa riesce a fare?
+
+214
+00:36:27,840 --> 00:36:34,400
+Piccola nota di colore tenete d'occhio il MacBook Neo, perché mi sa che la prossima versione ci darà delle sorprese.
+
+215
+00:36:34,400 --> 00:36:46,720
+Ma detto questo, ritornando invece a bomba su quello che può essere il nostro lavoro per quanto riguarda, io parlo per il mio di lavoro, ma l'estendo a tutti gli architetti o perlomeno ai grafici.
+
+216
+00:36:46,720 --> 00:37:07,240
+Sicuramente gli esperimenti che ha fatto sia Salvatore Sanfilippo che il nostro Filippo Strozzi li metto assieme anche se a lui non piace, perché più che altro si sente un po' indietro rispetto a Salvatore Sanfilippo, il nostro Filippo Strozzi, ma in realtà ce ne sa abbastanza da almeno tenere testa e discutere con lui almeno un po'.
+
+217
+00:37:07,640 --> 00:37:13,640
+No, no, no, no, no, no, no, no, no, no, no, no, neanche lontanamente, neanche lontanamente.
+
+218
+00:37:13,640 --> 00:37:18,440
+È veramente maestro.
+
+219
+00:37:18,680 --> 00:37:23,560
+In ogni caso è un maestro, ma riuscire a parlare con il maestro, è già qualcosa.
+
+220
+00:37:23,560 --> 00:37:37,320
+Io, ad esempio, con Salvatore Sanfilippo, non riuscirei neanche a spiccicare una parola, ma detto questo, quello che vi volevo raccontare è che dal punto di vista della grafica, la questione cambia decisamente.
+
+221
+00:37:37,320 --> 00:37:48,520
+Nel senso che gli esperimenti che ti stiamo parlando adesso, delle capacità di utilizzo di cui sento in queste note, in questo podcast, riguardano essenzialmente il testo.
+
+222
+00:37:48,520 --> 00:38:02,760
+Io adesso non vorrei sbagliare, ma mi pare che il nostro Filippo comunque abbia fatto qualche piccolo esperimento dal punto di vista grafico in locale, però non mi ricordo più se hai passato tutto, diciamo al tutto.
+
+223
+00:38:02,840 --> 00:38:13,320
+Nel senso, quello che stai facendo, l'hai passato all'intelligenza cloud, oppure hai utilizzato qualcosa anche in locale per vedere quanta differenza c'è tra uno e l'altro.
+
+224
+00:38:13,480 --> 00:38:21,720
+È, secondo me, un annetto e mezzo che non gioco più in locale anche lì, più che altro perché poi ne parleremo.
+
+225
+00:38:21,720 --> 00:38:29,400
+I modelli sono anche pesanti fisicamente sulla hard disk, nel senso, i modelli comunque hanno una loro occupazione.
+
+226
+00:38:29,400 --> 00:38:48,640
+Io ho usato ComfyUI che credo sia il sistema, diciamo, per la gestione delle immagini e del video con inferenza locale più gettonato, diciamo che per l'inferenza locale delle immagini è abbastanza complicata, almeno dal mio punto di vista, perché ovviamente ci sono molti più aspetti, non solo dal tuo.
+
+227
+00:38:48,960 --> 00:39:02,640
+Comunque ci vogliono veramente delle macchine abbastanza potenti, nel senso che il mio Mac Studio a livello di RAM, per esempio, gestiva bene i modelli, perché non sono modelli, almeno quelli che ho testato io, ovviamente, non sono modelli enormi.
+
+228
+00:39:02,960 --> 00:39:21,920
+Il problema è che le inferenze sono diverse tenendo a precisare, perché l'inferenza per la generazione delle immagini si chiama Stable Diffusion e funziona in maniera diversa da come funziona invece la generazione di testo, questo è un altro discorso.
+
+229
+00:39:21,920 --> 00:39:26,080
+Però richiedeva veramente tanta capacità computazionale.
+
+230
+00:39:26,080 --> 00:39:36,160
+Il mio Mac Studio comunque ha 24 GPU e lì per creare delle immagini a prescindere, da, ci metteva qualche minuto non enormi.
+
+231
+00:39:36,960 --> 00:39:50,960
+Quindi poi il problema grosso anche qui è che devi aspettare che ti generi l'immagine, vedere l'immagine, poi ti rendi conto che c'è un errore o comunque non ha fatto quello che volevi, e a quel punto lì devi andare a rimetterci mano.
+
+232
+00:39:50,960 --> 00:39:56,480
+Quindi sono flussi di lavoro, ho visto fare su cose molto interessanti.
+
+233
+00:39:56,480 --> 00:40:04,480
+Poi spero che a breve ci sarà una puntata con l'amico Alex Raccuglia sull'argomento.
+
+234
+00:40:04,480 --> 00:40:06,400
+Ho visto fare cose molto interessanti.
+
+235
+00:40:06,400 --> 00:40:13,360
+Sicuramente l'online, da quello che ho visto io, ti permette di avere tempi molto differenti.
+
+236
+00:40:13,920 --> 00:40:40,680
+Secondo me l'inferenza si può fare, diciamo, il discorso devi avere molto tempo e quindi il flusso di lavoro cambia molto, soprattutto perché devi aspettare molto molto tempo per vedere i risultati, soprattutto se, non so, fai quattro immagini differenti, i tempi si allungano molto, ecco, e quindi se devi interagire molto, se hai già molta esperienza, no, perché hai già dei flussi di lavoro più o meno standardizzati.
+
+237
+00:40:41,000 --> 00:40:48,440
+Ma appunto da quello che ho visto io per quello che ho imparato io di ComfyUI ci sono veramente tantissime cose da tenere presente.
+
+238
+00:40:48,680 --> 00:40:56,920
+Quindi si possono fare delle cose meravigliose, ma lì veramente si tocca dei livelli di personalizzazione notevoli.
+
+239
+00:40:56,920 --> 00:41:13,800
+Addirittura poi ho visto fare, generare pezzi d'immagine e quindi dire in questa pezza di immagine fai questo, in quell'altro fai quell'altro, riesci veramente a fare cose notevoli a livello di finezza, diciamo, però comunque sono abbastanza complicati.
+
+240
+00:41:13,800 --> 00:41:24,920
+Io l'ho visto utilizzare, ad esempio, per fare diverse soluzioni di rendering concettuale, ma neanche tanto, ma proprio di rendering vero e proprio, partendo da un'immagine dello stato di fatto.
+
+241
+00:41:24,920 --> 00:41:40,280
+Molto bello, molto interessante, difficile, secondo me, anche configurarlo nel modo corretto, sicuramente da fare per chi è esperto e ha macchine capaci, sicuramente sappia quello che bisogna fare per ottenere il risultato.
+
+242
+00:41:40,280 --> 00:41:55,960
+Io nel mio piccolo continuo a rimanere, soprattutto per quanto riguarda le immagini, collegato a un'intelligenza artificiale cloud, perché sicuramente è molto più veloce che ad esempio, fare un rendering davvero con la mia macchina, nonostante sia bella veloce.
+
+243
+00:41:55,960 --> 00:42:09,080
+Ma appunto, visto che parliamo invece di modelli LLM, è così, visto che poi ci racconti un po' poi le differenze, il tuo quanto pesa in realtà dal punto di vista di gigabyte sul?
+
+244
+00:42:09,160 --> 00:42:11,080
+No, dipende perché ovviamente dipende.
+
+245
+00:42:11,640 --> 00:42:18,240
+Il vantaggio grosso, diciamo, del lavorare in locale è che puoi avere svariate tipologie di modelli.
+
+246
+00:42:18,640 --> 00:42:26,480
+Quindi esistono modelli che pesano pochi megabyte, ma ovviamente sono modelli decisamente meno performanti.
+
+247
+00:42:26,480 --> 00:42:38,000
+I modelli di Apple, sostanzialmente quelli locali, sono modelli da 4 miliardi di parametri, ultra compressi, tra l'altro, pesano pochissimo 2-3 GB.
+
+248
+00:42:38,000 --> 00:42:50,800
+Però, tu considera che, giusto per darti delle idee, DeepSeek V4 Flash quantizzato a 2 bit sostanzialmente, quindi molto molto piccolo, molto stremenzito.
+
+249
+00:42:51,120 --> 00:42:56,800
+Pesava perché adesso attualmente non ce l'ho sul disco, pesava intorno ai 90 GB.
+
+250
+00:42:57,040 --> 00:43:09,600
+Qwen3.8 ne pesa sempre lì anche lì quantizzato, ne pesa 146 e quindi anche qui, tra l'altro, c'è da tenere presente, non abbiamo parlato prima.
+
+251
+00:43:09,840 --> 00:43:34,800
+Ma è ovvio che anche l'hard disk ha un suo peso doppio, nel senso che devi avere comunque lo spazio fisico, mettiamolo così per avere questi modelli, soprattutto se sono modelli molto grossi o scarsamente quantizzati, perché tu consideri che quantizzato a 4 bit, per esempio, quello da 148 diventerebbe 280, ok.
+
+252
+00:43:35,760 --> 00:43:41,280
+E non quantizzato, occuperebbe una quantità di spazio inimmaginabile.
+
+253
+00:43:41,280 --> 00:43:45,920
+Tra la prescina che deve girare nella memoria e quindi c'è anche quell'ulteriore problema.
+
+254
+00:43:45,920 --> 00:44:11,880
+Secondariamente, non abbiamo parlato prima, ma lo segnalo perché poi tutto quello che i modelli grossi, diciamo, li ho fatti girare grazie a un trucco sostanzialmente, c'è comunque da tenere sempre presente l'SSD, la velocità di scrittura e di lettura soprattutto, perché se si fa il cosiddetto streaming SSD dei modelli, cioè praticamente si carica a pezzi il modello direttamente dall'hard disk quando servono.
+
+255
+00:44:11,960 --> 00:44:14,040
+Dopo ti spiegherò anche quando servono.
+
+256
+00:44:14,200 --> 00:44:25,240
+Anche lì c'è un collo di bottiglia: cioè più è lento il disco, più ovviamente il modello viene caricato meno velocemente e quindi più la risposta è lenta.
+
+257
+00:44:25,640 --> 00:44:32,600
+Quindi ci sono veramente tantissimi parametri da tenere presenti in base ovviamente a cosa si vuole utilizzare, mettiamola così.
+
+258
+00:44:33,080 --> 00:44:49,720
+Un'altra premessa sui modelli è che non tutti i modelli nascono uguali, a prescindere dalle dimensioni, cioè dai parametri del modello, e quindi possiamo avere modelli da un miliardo di parametri a modelli da anche milioni di parametri.
+
+259
+00:44:49,720 --> 00:44:53,000
+No, aspetta, da miliardi di parametri.
+
+260
+00:44:53,000 --> 00:45:23,960
+Giusto per darti un'idea, sostanzialmente, i modelli che girano in locale su macchine piccole sono al massimo intorno dai 9 ai 16 miliardi di parametri, modelli più grossi già richiedono Mac almeno con 32 giga di RAM, tutti i modelli che hanno 36, 35.000, 27.000 27 milioni di parametri, sono tutti modelli di quelle dimensioni lì, poi più o meno quantizzati.
+
+261
+00:45:24,280 --> 00:45:39,560
+Poi abbiamo modelli molto più performanti, molto più capaci, mettiamola così quindi con molta più conoscenza dentro, mettiamola in maniera molto maccheronica, ma che ovviamente richiedono poi quantità di RAM significative.
+
+262
+00:45:39,720 --> 00:46:14,640
+Per esempio, già la versione di DeepSeek V4.1 Flash richiede un Mac da 512 GB di RAM o se no, devi fare il cosiddetto SSD streaming, la quantizzazione, la quantizzazione è praticamente tu prendi il modello vero e appunto a FSD, cioè i parametri sono totalmente in virgola mobile e completi, puoi tagliarli sostanzialmente, renderli più piccoli, e ovviamente perdere precisione.
+
+263
+00:46:14,640 --> 00:46:28,800
+Quindi la risposta non sarà così precisa come i parametri del modello completo, questa soprattutto fino alla quantizzazione a 4 bit sostanzialmente non si perde così tanto.
+
+264
+00:46:28,880 --> 00:46:32,640
+Si perde, però si perdono dei punti percentuali, chiamiamola così.
+
+265
+00:46:32,960 --> 00:46:43,440
+Dopo questa soglia, diciamo da 3 a 2 addirittura fino a 1, i risultati sono abbastanza mediocri, se non tremendi.
+
+266
+00:46:43,440 --> 00:46:44,720
+Molti cosa hanno fatto?
+
+267
+00:46:44,720 --> 00:46:46,720
+Hanno fatto tutti dei trucchi, diciamo.
+
+268
+00:46:47,760 --> 00:46:52,640
+Anche qui i parametri, non tutti i parametri sono così importanti in un modello.
+
+269
+00:46:52,640 --> 00:46:55,840
+Quindi, per esempio, Salvatore Sanfilippo cosa ha fatto?
+
+270
+00:46:55,840 --> 00:47:09,520
+Ha quantizzato parzialmente, cioè ci sono dei parametri che sono quantizzati a 4 bit e dei parametri meno importanti, chiamiamoli così, che sono quantizzati a uno o due bit.
+
+271
+00:47:09,520 --> 00:47:16,800
+In questa maniera sostanzialmente riduci drasticamente le dimensioni del modello e quindi lo riesci a fare stare in meno RAM.
+
+272
+00:47:17,120 --> 00:47:35,240
+Ovviamente facendo un compromesso di capacità di ragionamento, però devo dirti la verità perché quest'estate, vabbè, abbiamo avuto un infortunio familiare, quindi ci sono saltate le ferie e mi sono divertito a fare delle follie con i modelli locali, in particolare appunto con DeepSeek.
+
+273
+00:47:35,640 --> 00:48:06,520
+Ho fatto i test di DeepSeek sul mio Mac, dell'inferenza fatta sul mio Mac su una domanda, e la stessa domanda fatta invece online, sempre su DeepSeek, i risultati erano uguali e sono rimasto stupito appunto dal livello di capacità di precisione che riuscita ad avere Sanfilippo nella realizzazione di questi modelli perché sono veramente modelli molto più piccoli di quelli che possono essere fatti girare online.
+
+274
+00:48:06,760 --> 00:48:16,280
+Ma i risultati almeno sono test empirici, ma ne ho fatti fare tanti, tra l'altro, i risultati sono veramente notevoli.
+
+275
+00:48:16,280 --> 00:48:34,840
+E quindi tanto è vero che effettivamente sono rimasto veramente positivamente colpito proprio perché l'inferenza locale, soprattutto con i motori specializzati e quindi con modelli specifici, secondo me, almeno a livello di large language model testuale, è fattibile.
+
+276
+00:48:34,840 --> 00:48:44,120
+In locale, ovviamente ci vuole una macchina di un certo tipo, e vediamo ha una grossa distinzione tra i modelli densi e i famosi MoE.
+
+277
+00:48:44,120 --> 00:48:45,640
+Che cacchio sono i MoE?
+
+278
+00:48:46,600 --> 00:48:47,800
+Cosa sono i MoE?
+
+279
+00:48:48,520 --> 00:48:52,920
+Così mi sembra le caramelle Mu, ma in realtà sono MoE cosa sono?
+
+280
+00:48:53,160 --> 00:49:01,000
+Sono mixture of experts, cioè, praticamente è una mistura buona per esperti, no?
+
+281
+00:49:01,000 --> 00:49:15,520
+Allora, praticamente vengono caricati meno parametri, e quindi tutti i modelli di cui ti ho parlato, che sono riuscito a far girare sul Mac, c'è il barbatrucco dietro, cioè, nella sostanza, invece di caricare il modello completo, chiamiamolo così.
+
+282
+00:49:15,520 --> 00:49:36,880
+Quindi, giusto per farti un esempio molto classico, chiamiamolo così, ad oggi uno dei modelli locali, che puoi far girare su un Mac Studio con almeno 32 GB di RAM, è il Qwen3.8 da 27 miliardi di parametri, e questo è un modello denso, cioè tu devi caricare tutti questi parametri dentro il Mac.
+
+283
+00:49:36,880 --> 00:49:45,520
+Io per farlo girare decentemente: decentemente vuol dire comunque 7-8 token al secondo, ok?
+
+284
+00:49:45,680 --> 00:49:56,960
+In scrittura, l'ho dovuto prendere quello quantizzato a 3 bit sono riuscito a far girare invece ed è questo un 27 miliardi di parametri.
+
+285
+00:49:57,600 --> 00:50:18,880
+Con il Qwen3.8-Flash-Next che è un MoE, appunto, che invece a livello di intelligenza chiamamolo così ha 125 milioni di parametri, ma credo che ne carichi in memoria solo 4, ed è qui che casca l'asino sostanzialmente.
+
+286
+00:50:18,880 --> 00:50:33,040
+Cioè io invece di caricare 125 miliardi e quindi non ce li avrei fisicamente nel mio Mac Studio da 32 GB, ne carico meno carico meno esperti, non tutti gli esperti, ma una quota di esperti.
+
+287
+00:50:33,040 --> 00:50:43,040
+E ovviamente se serve un esperto diverso, viene caricato, viene scaricato uno e caricato un altro appunto, con il famoso streaming SSD.
+
+288
+00:50:43,200 --> 00:51:06,040
+In questa maniera, però, io riesco a ottenere sostanzialmente da un Mac che ha 32 GB di RAM e quindi non gestirebbe in memoria il modello, riesco comunque a ottenere 7-8 token al secondo con un modello che, però, a livello di intelligenza, tra virgolette, teoricamente è più intelligente di quello da 27 miliardi di parametri.
+
+289
+00:51:06,280 --> 00:51:12,680
+Poi, dopo c'è chi sostiene che per certe cose, meglio quello da 27 miliardi piuttosto che il MoE.
+
+290
+00:51:12,760 --> 00:51:20,040
+Dopo ci sono tutta una serie di teorie molto interessanti, mettiamola così, ma non andrei troppo nel dettaglio.
+
+291
+00:51:20,040 --> 00:51:29,960
+Tendenzialmente, comunque, se vuoi far girare un modello, diciamo più intelligente, ma con un hardware limitato.
+
+292
+00:51:30,360 --> 00:51:33,720
+Ecco, i MoE sono una soluzione interessante.
+
+293
+00:51:33,720 --> 00:51:50,440
+Per esempio, appunto, sul Mac Studio io faccio girare con soddisfazione 35 miliardi di parametri, ma è MoE quindi carica solo 3 milioni di parametri e gira 44 token al secondo, quindi è veramente reattivo.
+
+294
+00:51:50,440 --> 00:52:01,720
+E effettivamente avevo fatto vedere sia a te che a Lucio Bragagnolo tutta una serie di cose, tipo la gestione del calendario, tipo riesce a farle.
+
+295
+00:52:02,200 --> 00:52:27,720
+A volte si incarta, ma diciamo inizia a essere una di quelle tipologie di modello che effettivamente su una macchina come il mio Mac Studio, anche se vecchia e con solo 32 GB di RAM, riesce a fare cose e riesce a farle anche relativamente bene in tempi umani, mettiamola così, con un risultato che è molto simile, diciamo, come esperienza utente, a quello dei modelli online.
+
+296
+00:52:27,880 --> 00:52:45,760
+È ovvio che l'intelligenza non potrà mai essere quella, giusto per darti un'idea, ChatGPT piuttosto che Claude, hanno trilioni di parametri, cioè, i modelli, sono delle dimensioni di 100, mille volte di più di quelli di cui stiamo parlando adesso.
+
+297
+00:52:45,000 --> 00:52:49,760
+Quindi ovvio che l'esperienza è diversa, mettiamola in questi termini.
+
+298
+00:52:49,920 --> 00:53:00,160
+Ma direi che a questo punto, visto che siamo verso la fine della puntata, possiamo puntare diretti verso la parte forse più interessante di tutto questo discorso.
+
+299
+00:53:00,160 --> 00:53:05,600
+Perché alla fine dobbiamo parlare di hardware e soprattutto di prezzi.
+
+300
+00:53:05,600 --> 00:53:20,560
+Il nostro Filippo ha messo giù un paio di consigli che probabilmente sembreranno forse un po' banali, perché chiaramente bisogna puntare verso l'alto per avere degli ottimi, come si può dire, degli ottimi risultati.
+
+301
+00:53:20,880 --> 00:53:27,600
+Ma in realtà il nostro Filippo ha fatto una cernita molto più pensata di quello che può sembrare.
+
+302
+00:53:27,600 --> 00:53:28,400
+Cosa ci racconti?
+
+303
+00:53:28,880 --> 00:53:34,880
+Allora, sostanzialmente, perché poi nel tempo mi hanno chiesto: ma quindi cosa vado a comprare io?
+
+304
+00:53:35,440 --> 00:53:37,120
+Molti legali me l'hanno chiesto.
+
+305
+00:53:37,120 --> 00:53:43,680
+Esatto, allora, tutto questo discorsone che abbiamo fatto all'inizio serve proprio per poter scegliere consapevolmente.
+
+306
+00:53:43,680 --> 00:53:50,960
+Perché ovviamente un modello diverso di Mac ti offre delle potenzialità diverse.
+
+307
+00:53:50,960 --> 00:53:59,920
+È ovvio che un modello di Mac meno potente e anche meno costoso, ti offre un'inferenza locale di tipo diverso.
+
+308
+00:53:59,920 --> 00:54:07,600
+Tendenzialmente, il mio suggerimento è che se si ha la capacità economica, diciamo di andare sempre sul Mac Studio.
+
+309
+00:54:07,600 --> 00:54:27,680
+Il Mac Studio di fatto è il modello che ha maggior banda passante e quindi a livello di generazione di token è quello più veloce, poi è vero, anche i MacBook Pro con i chip Max hanno una banda simile, cioè meglio, una banda di media dimensioni, ma giusto per fare una carrellata velocissima.
+
+310
+00:54:27,680 --> 00:54:48,920
+Vabbè, il Neo ha 60 gigabit per secondo, gli Air ce ne hanno 153 i MacBook Pro da 14 pollici M6 ce l'hanno 170, poi si va invece agli M5 Pro, che sono le versioni più potenti, diciamo che invece arrivano intorno ai 300.
+
+311
+00:54:49,080 --> 00:54:56,680
+E invece se passiamo ai Max abbiamo la versione base, diciamo, che comunque costa un sacco di soldi.
+
+312
+00:54:56,920 --> 00:55:09,640
+La versione base sono 460 GB per secondo, e tu consideri che il mio Mac Studio M1 ad oggi fa 400 GB al secondo.
+
+313
+00:55:09,640 --> 00:55:36,840
+E poi se si va invece sui tagli grossi, cioè con anche maggiore RAM, allora i portatili della Apple, i Pro arrivano fino a 614 GB per secondo, quindi tendenzialmente tanto è vero che Sanfilippo ha sviluppato tutto per il MacBook Pro da 128 GB, quindi con 614 gigabit per secondo di bandwidth.
+
+314
+00:55:37,160 --> 00:55:39,240
+Ma quindi lui usa un portatile alla fine.
+
+315
+00:55:39,240 --> 00:55:46,360
+Pensavo fosse la verità, poi adesso Sanfilippo ce ne ha di tutti di più, cioè varie macchine perché poi le hanno regalate.
+
+316
+00:55:47,240 --> 00:55:48,680
+Però sì, lui.
+
+317
+00:55:48,680 --> 00:55:50,200
+Perché non le regalano a noi?
+
+318
+00:55:50,200 --> 00:55:50,920
+Non ho capito.
+
+319
+00:55:51,240 --> 00:56:00,120
+Ma come Vitizzi che adesso due Mac Studio uno M3, uno M5 e un M5 e a me quello che non serve e non ti serve, ad esempio, magari.
+
+320
+00:56:00,360 --> 00:56:04,680
+Sono macchinette che adesso costano dei bei soldi come si suol dire.
+
+321
+00:56:04,680 --> 00:56:07,960
+Sono due auto praticamente ormai.
+
+322
+00:56:08,840 --> 00:56:18,800
+Vabbè, anche perché tu consideri che anche gli M3 che non li fanno più, però, praticamente proprio perché sono aumentati a dismisura i pezzi.
+
+323
+00:56:19,040 --> 00:56:27,440
+Un Mac tu fai conto, un M3 da 256 GB di RAM costava intorno agli 8.000 euro.
+
+324
+00:56:27,440 --> 00:56:31,440
+Oggi lo vendi intorno ai 13-14, credo.
+
+325
+00:56:32,320 --> 00:56:44,080
+Ma adesso quello da 256 di M5 costa 12 e sì, soltanto che lo compri tra 14 settimane.
+
+326
+00:56:45,200 --> 00:56:52,480
+Lo compri oggi, ma ti arriva tra 14 settimane quindi se ce ne hai bisogno oggi, hai un problema logistico notevole.
+
+327
+00:56:52,480 --> 00:56:55,760
+È abbastanza per quello che magari spendi anche di più.
+
+328
+00:56:55,760 --> 00:57:03,440
+Poi alla fine esatto, io ho visto dei prezzi folli mentre guardavo in giro perché poi sono curioso e così via.
+
+329
+00:57:03,920 --> 00:57:06,000
+Andiamo invece sui fissi.
+
+330
+00:57:06,000 --> 00:57:10,880
+Anche qui, infatti, io quello che sconsiglio caldamente sono i Mac mini sostanzialmente.
+
+331
+00:57:10,880 --> 00:57:30,560
+Molti dicono: no, ma Mac mini il Mac mini più potente, diciamo che è il Mac mini M5 Pro e non il M6 ha 307 GB per secondo di bandwidth, che comunque non è tanta roba ed è sotto, tra virgolette, il mio Mac Studio per intenderci, è un prezzo superiore.
+
+332
+00:57:31,360 --> 00:57:36,080
+Invece, con i Mac Studio si inizia a ragionare, quello base.
+
+333
+00:57:36,240 --> 00:57:42,640
+Io lo sconsiglio perché ha solo 460, cioè poco sopra il mio e a 36 giga di RAM.
+
+334
+00:57:42,640 --> 00:57:56,480
+Quindi, alla fine sì, è un po' più potente del mio, ma tra virgolette, il mio all'epoca è usato, praticamente l'ho pagato molto meno di 3.000 euro della macchina che riuscireste a fare attualmente.
+
+335
+00:57:56,480 --> 00:58:03,960
+Il mio suggerimento personale è quello di andare almeno con la versione da 48 che ha 614 Gigabit.
+
+336
+00:58:04,120 --> 00:58:15,320
+Poi è ovvio che altrimenti si va verso l'ultra e l'ultra è lì veramente ha una certa tipologia di potenza perché lì andiamo a 10.
+
+337
+00:58:15,320 --> 00:58:23,720
+Ovviamente più vai avanti con la macchina, più hai di più, più anche la parte di lettura migliora significativamente.
+
+338
+00:58:23,960 --> 00:58:27,720
+Quindi ovviamente è un trade-off sostanzialmente.
+
+339
+00:58:27,720 --> 00:58:35,480
+Segnalo anche se io non ce l'ho, che però il mio amico che gli si è bruciato il Mac Studio sostanzialmente.
+
+340
+00:58:37,240 --> 00:58:51,000
+Nel mentre perché comunque lui si sviluppa anche e aveva bisogno di un Mac per compilare le applicazioni, ha comprato un Mac mini M5 Pro da 48 GB, credo fosse in offerta e così via.
+
+341
+00:58:51,240 --> 00:59:06,920
+E mi dice che comunque, ovviamente non i modelli top di gamma, non riesce a farci girare i modelli della Madonna, però comunque gli ha dato abbastanza soddisfazione per essere un modello che costa, secondo me, 3.000-3500 euro.
+
+342
+00:59:06,920 --> 00:59:11,320
+Comunque, cioè, non parliamo di macchine da poco, ecco.
+
+343
+00:59:12,280 --> 00:59:22,360
+E infatti, poi l'altro discorso: il portatile, paghi anche giustamente il portatile, cioè lo schermo, la tastiera, il trackpad, tutta la batteria e quant'altro.
+
+344
+00:59:22,360 --> 00:59:31,960
+Quindi, tendenzialmente, se vuoi fare inferenza locale, il mio suggerimento è di togliere via tutti i fronzoli, mettiamola in questi termini, invece di andare.
+
+345
+00:59:31,960 --> 00:59:34,120
+Ovviamente sull'hardware ottimizzato.
+
+346
+00:59:34,080 --> 00:59:52,560
+Poi, poi anche lì, dipende dalle dimensioni della tasca, mettiamola in questi termini, o da che rapporto hai con i soldi essenzialmente, non sono anche quello, perché magari ce l'hai, ma non lo vuoi dire che o viceversa, li hai già spesi tutti perché le mani bucate.
+
+347
+00:59:52,560 --> 01:00:05,600
+Dipende da uno all'altro, è così variabile di come si sente il diciamo, il denaro, che è difficile anche dare dei consigli, diciamo che vadano bene per tutti.
+
+348
+01:00:05,600 --> 01:00:28,640
+Quindi è una cosa che secondo me bisogna anche aggiungere e fare un'attenta valutazione tra quello che può essere il costo dell'hardware, come ti ha spiegato il nostro Filippo, quello che serve per implementare gli LLM sulle proprie macchine e cercare un po' di vedere invece quello che potrebbe essere il costo fuori dal punto di vista dei token.
+
+349
+01:00:28,640 --> 01:00:38,240
+Nel senso, essenzialmente, detto in parole povere, ti costa di più tenere tutto in locale o ti conviene tenerlo fuori?
+
+350
+01:00:38,240 --> 01:00:47,760
+Questa è una cosa che dipende non solo dai soldi, ma nel caso di Filippo, anche dalla quantità di dati che non vuole mettere in rete.
+
+351
+01:00:47,760 --> 01:00:49,520
+Questo è molto interessante.
+
+352
+01:00:49,520 --> 01:01:42,840
+Un altro aspetto, però che bisogna anche tenere da conto mentre si utilizzano i modelli di intelligenza artificiale gratuiti che ci sono in giro, non solo gratuiti, anche quelli a pagamento che ci sono in questo momento è che c'è un piccolo problema, anzi, una serie di problemi, tra cui quello che i token non li riesce a quantificare effettivamente, nel senso che non riesce a fare una programmazione di costo di token, perché magari dietro le quinte viene cambiato il motore dell'intelligenza artificiale da un giorno all'altro, ed è capitato a qualche mio collega, ad esempio Michele Bondanelli, che la spesa dei token è praticamente esplosa sotto le mani da un giorno all'altro, oppure che ti cambiano effettivamente il modello di LLM che stai utilizzando, magari vieni cambiato di categoria.
+
+353
+01:01:43,400 --> 01:01:46,120
+Che ne so, stai pagando la media.
+
+354
+01:01:46,120 --> 01:02:04,520
+Per avere le stesse cose, devi iniziare a pagare quella massima, perché hanno deciso che per certi tipi di lavoro devi aumentare il livello di pagamento di abbonamento, e poi soprattutto possono anche cambiare il modello, proprio il motore sotto e cambiare il modo di risposta.
+
+355
+01:02:04,520 --> 01:02:11,240
+Quindi bisogna un po' avere, non dico le idee chiare, però capire qual è la strada migliore.
+
+356
+01:02:11,240 --> 01:02:19,480
+Perché è un momento in cui le intelligenze artificiali continuano a progredire a velocità luce, l'abbiamo detto all'inizio della puntata.
+
+357
+01:02:19,480 --> 01:02:26,440
+Siamo partiti dai prompt e adesso siamo agli MCP passando per gli agenti e non è ancora finita.
+
+358
+01:02:26,440 --> 01:02:31,240
+Stiamo a vedere di quello che ci sarà nei prossimi mesi.
+
+359
+01:02:31,240 --> 01:02:57,720
+Sicuramente verrà preso in considerazione quello che può essere il costo dell'intelligenza artificiale e i consumi che questi richiedono, quindi aspettatevi anche, ad esempio, una cosa che a me non è piaciuta molto: ne ho parlato all'interno degli universi imperfetti con gli amici imperfetti di Snap, che appunto sono stati clonati, ma non è andato così, non è stato un clonaggio.
+
+360
+01:02:57,720 --> 01:03:23,360
+Ma per farla semplice, soprattutto per chi non è del mestiere, una serie di programmi di suite molto famosi sono state clonate essenzialmente, però c'è da dire che questo tipo di cose incominciano a venire bloccate a monte, cioè all'interno dei modelli linguistici e intelligenze artificiali che vengono utilizzati per evitare questo tipo di processi.
+
+361
+01:03:23,360 --> 01:03:38,400
+Conseguentemente, capite bene che questi modelli esterni, ma anche quelli interni, che magari mettete sui vostri computer, potrebbero essere tendenzialmente bloccabili o bloccati in qualche modo.
+
+362
+01:03:38,400 --> 01:03:45,680
+Staremo a vedere perché secondo me nel 2027 verranno i nodi al pettine sotto questo punto di vista.
+
+363
+01:03:45,680 --> 01:03:48,000
+E quello che abbiamo visto nel 2026.
+
+364
+01:03:48,000 --> 01:03:55,120
+Non so se sarà proprio la stessa cosa per chi utilizza sia modelli gratuiti che quelli open source.
+
+365
+01:03:55,120 --> 01:04:03,920
+Abbia, almeno io diciamo, la mia speranza che i modelli open source riescano a fare la differenza rispetto a quello che stiamo vedendo in questo momento.
+
+366
+01:04:03,920 --> 01:04:10,000
+Stiamo a vedere, come sempre, ne parleremo qui su A2 Podcast con il nostro mitico Filippo.
+
+367
+01:04:10,320 --> 01:04:20,480
+Spero che tu riuscirai ad ascoltare le prossime puntate perché ti piacciono queste puntate, ti piacciono le nostre deliziose vocine, ma soprattutto gli argomenti di cui trattiamo.
+
+368
+01:04:20,480 --> 01:04:25,440
+Se vuoi approfondire, troverai come sempre, all'interno delle note dell'episodio.
+
+369
+01:04:25,440 --> 01:04:29,840
+Tutti quanti i riferimenti del caso, il classica link.
+
+370
+01:04:29,840 --> 01:04:36,400
+Il classico link che puoi seguire è www.a2podcast.it slash numero della puntata.
+
+371
+01:04:36,720 --> 01:04:47,120
+Se invece vuoi avere un contatto diretto con noi, puoi scriverci semplicemente con email all'indirizzo, scrivi@a2podcast.it.
+
+372
+01:04:47,120 --> 01:04:57,200
+Quando magari Filippo smette di fare tutte le sue cose con intelligenza artificiale, metterà magari un form sul sito, ma magari lo fa fare direttamente all'intelligenza artificiale e chi lo sa cosa vedremo.
+
+373
+01:04:57,200 --> 01:04:58,720
+Questo è ovvio.
+
+374
+01:04:58,720 --> 01:05:03,400
+Poi, invece, se vuoi lasciare una recensione su Apple Podcasts, se è il benvenuto.
+
+375
+01:05:03,400 --> 01:05:08,040
+Visto che ne abbiamo parlato all'inizio della puntata, sono due anni che non arrivano recensioni né stelline.
+
+376
+01:05:08,040 --> 01:05:11,800
+Quindi fatevi sotto che abbiamo ripreso a rifare le puntate.
+
+377
+01:05:11,800 --> 01:05:14,120
+Spero che vi piaccia questo nuovo format.
+
+378
+01:05:14,120 --> 01:05:28,760
+Un po' più leggero, un po' più veloce e che vi tiene compagnia comunque con informazioni sicuramente interessanti e probabilmente anche da riascoltare per capire bene di quello che parliamo, perché sono un po' tecniche, un po' no, perché io sono quello meno tecnico.
+
+379
+01:05:28,760 --> 01:05:42,200
+Ma in ogni caso, sicuramente ti danno degli spunti, delle cose interessanti e soprattutto, se vuoi anche seguire il nostro canale YouTube, ti viene anche più facile inserire sotto un bel commento così ti rispondiamo direttamente.
+
+380
+01:05:42,200 --> 01:05:48,040
+Indovina dove lo trovi su YouTube, ovviamente, A2 Podcast e trovi tutto quanto.
+
+381
+01:05:48,040 --> 01:05:49,960
+Io direi che per questa puntata è tutto.
+
+382
+01:05:49,960 --> 01:05:58,200
+Non ci rimane che salutarvi e sentirci, vederci in qualche modo da qualche parte e lascio la parola a Filippo.
+
+383
+01:05:58,200 --> 01:05:59,720
+Per gli ultimi saluti.
+
+384
+01:05:59,720 --> 01:06:01,880
+Ci sentiamo alla prossima, come al solito.
