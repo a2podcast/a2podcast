@@ -480,3 +480,15 @@ Spreaker e la diretta YouTube.
 La pagina è programmata per il 23 novembre 2026 alle 07:00, ora italiana.
 Una build con l’orologio Hugo dopo l’uscita ha verificato l’URL canonico,
 un solo H1, i player, il JSON-LD, l’SRT e la presenza nella sitemap.
+
+## Episodio 87 — 19 dicembre 2026
+
+La pagina di «AI fatigue con Valerio Galano» raccoglie le note, la sinossi e
+le citazioni con i tempi dell’MP3. La scheda di Valerio collega l’ospite
+alla puntata e fornisce il nome e il sito per il campo `performer` dei dati
+strutturati. La trascrizione SRT si può leggere in pagina o scaricare.
+
+Entrambe le pagine hanno come data di uscita il 21 dicembre 2026 alle 07:00,
+ora italiana. Le build di prova le escludono alle 06:59:59 e le includono
+alle 07:00 e alle 07:05. Verificati la sitemap, i collegamenti reciproci,
+il ritratto, i riferimenti a Spreaker e YouTube e i dati JSON-LD.

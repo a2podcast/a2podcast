@@ -1,0 +1,4609 @@
+1
+00:00:01,840 --> 00:00:07,040
+A2 Podcast. Scopri come ottenere
+il massimo dalla tua tecnologia Apple.
+
+2
+00:00:07,040 --> 00:00:09,920
+Due professionisti, Filippo
+e Roberto, te lo spiegano
+
+3
+00:00:09,920 --> 00:00:14,490
+con argomenti monotematici ed ospiti
+che raccontano il loro flusso di lavoro.
+
+4
+00:00:15,920 --> 00:00:19,760
+Benvenuti all'episodio 87 di A2,
+
+5
+00:00:19,760 --> 00:00:24,000
+in cui scoprire come ottenere il massimo
+dalla vostra tecnologia Apple.
+
+6
+00:00:24,000 --> 00:00:28,327
+Io sono Roberto Marin e sono il vostro
+ospite assieme all'amico Filippo Strozzi.
+
+7
+00:00:28,327 --> 00:00:30,640
+Di cosa parliamo in questo
+episodio, Filippo?
+
+8
+00:00:30,640 --> 00:00:33,773
+Allora, oggi parliamo di un argomento
+abbastanza particolare,
+
+9
+00:00:33,773 --> 00:00:37,920
+ovvero la cosiddetta AI fatigue.
+Cioè, chi controlla quello
+
+10
+00:00:37,920 --> 00:00:42,570
+che scrive l'IA e soprattutto quanto
+ci costa fare questo controllo?
+
+11
+00:00:42,640 --> 00:00:48,490
+Ma non ci siamo solo noi due
+in questa puntata, ma oggi,
+
+12
+00:00:48,720 --> 00:00:53,370
+per l'occasione, ne discuteremo
+con l'amico Valerio Galano,
+
+13
+00:00:53,600 --> 00:00:57,280
+a cui diamo ovviamente
+un benvenuto su A2 Podcast.
+
+14
+00:00:57,280 --> 00:00:59,600
+Grazie, ragazzi, e grazie per l'invito.
+
+15
+00:00:59,600 --> 00:01:01,965
+È un tutto piacere nostro, perché per me,
+
+16
+00:01:01,965 --> 00:01:04,995
+ad esempio, è la prima volta
+che condividiamo il microfono.
+
+17
+00:01:04,995 --> 00:01:08,400
+Ti ho sentito più volte in giro
+per la rete, soprattutto assieme
+
+18
+00:01:08,400 --> 00:01:12,160
+in tutti i tuoi vari podcast,
+a quello che combini, a quello che fai.
+
+19
+00:01:12,160 --> 00:01:14,720
+Insomma, di cose ne fai parecchie,
+
+20
+00:01:14,720 --> 00:01:21,290
+e volevo lasciarti appunto la parola
+per farti spiegare con le tue vive
+
+21
+00:01:21,600 --> 00:01:26,720
+parole il cosa fai nella vita, perché di
+cose ne fai, e quindi di fare un sunto te,
+
+22
+00:01:26,720 --> 00:01:30,080
+perché se mi ci metto io vado
+avanti per una mezz'oretta buona.
+
+23
+00:01:30,080 --> 00:01:33,280
+Va bene. No,
+allora cerco di essere stringato.
+
+24
+00:01:33,280 --> 00:01:37,200
+Io sono uno sviluppatore
+di software, oltre 20 anni.
+
+25
+00:01:37,200 --> 00:01:41,210
+Non mi fate fare il calcolo
+preciso, per favore.
+
+26
+00:01:42,240 --> 00:01:46,880
+Da qualche anno ho anche…
+Siccome sono un informatico
+
+27
+00:01:46,880 --> 00:01:52,080
+che lavora nell'informatica e ha l'hobby
+dell'informatica, da qualche anno ho anche
+
+28
+00:01:52,080 --> 00:01:57,280
+deciso di aprire un podcast tutto mio,
+che si chiama Pensieri in codice.
+
+29
+00:01:57,280 --> 00:02:02,840
+E da qualche mese sono anche
+fortunato ospite quasi fisso
+
+30
+00:02:02,840 --> 00:02:07,970
+di un podcast di Runtime Radio
+che è Good Vibrations.
+
+31
+00:02:09,000 --> 00:02:13,010
+In tutti questi ambiti parlo, scrivo,
+
+32
+00:02:13,800 --> 00:02:16,760
+faccio informatica, fondamentalmente.
+
+33
+00:02:16,760 --> 00:02:21,160
+No, mica semplice, dicevo,
+mica semplice fare tutta sta roba.
+
+34
+00:02:21,160 --> 00:02:25,160
+Insomma, anche fare il programmatore,
+tutta la mia invidia,
+
+35
+00:02:25,160 --> 00:02:28,920
+ma lascio la parola a Filippo
+che l'ho un attimo bloccato.
+
+36
+00:02:28,920 --> 00:02:32,671
+Eh sì, perché credo che come al solito
+i criceti abbiano un po' di lag.
+
+37
+00:02:32,671 --> 00:02:34,369
+Quindi quando tu inizi a parlare,
+
+38
+00:02:34,369 --> 00:02:38,290
+io ti sento dopo che ho iniziato
+a parlare io, ma fa lo stesso.
+
+39
+00:02:38,760 --> 00:02:42,530
+I miei criceti hanno freddo, e poi
+c'è ghiaccio per strada, vanno piano.
+
+40
+00:02:43,480 --> 00:02:46,770
+È vero, dalle tue parti c'è già la neve.
+
+41
+00:02:47,320 --> 00:02:51,810
+Non dove abito io,
+ma un centinaio, 200 metri sopra.
+
+42
+00:02:51,954 --> 00:02:53,806
+Infatti, perché c'è bello freschino.
+
+43
+00:02:53,806 --> 00:02:58,770
+Perché poi tu, Valerio, invece sei
+più al caldo, come si suol dire.
+
+44
+00:02:58,951 --> 00:03:02,289
+Allora, neanche tantissimo,
+però immagino sì, più di voi, perché,
+
+45
+00:03:02,289 --> 00:03:07,120
+diciamo, a Sorrento mo' ci sono…
+intorno agli 11 gradi, dai.
+
+46
+00:03:07,120 --> 00:03:09,920
+Sì, esatto, quasi come qua.
+
+47
+00:03:09,920 --> 00:03:16,040
+No, vabbè, fa freschetto,
+non siamo abituati a queste temperature.
+
+48
+00:03:16,040 --> 00:03:20,850
+Sì, quello è vero. Esatto,
+poi ognuno è dal punto di vista di ognuno,
+
+49
+00:03:22,440 --> 00:03:28,130
+esatto. Qui siamo la notte, siamo sotto,
+sotto zero, tranquillamente. Impegnativo.
+
+50
+00:03:29,720 --> 00:03:31,000
+Sì, è impegnativo.
+
+51
+00:03:31,000 --> 00:03:36,210
+Adesso, senza riscaldamento,
+non vado avanti, come si suol dire.
+
+52
+00:03:36,760 --> 00:03:42,120
+Fuori, io ormai ho, io devo portare
+poi il cane ogni tanto a passeggio,
+
+53
+00:03:42,120 --> 00:03:45,920
+ma nella sostanza, ormai,
+sono con giacca da meno 10,
+
+54
+00:03:45,920 --> 00:03:50,560
+cappello di lana,
+tutto il resto per muovermi, quindi…
+
+55
+00:03:50,560 --> 00:03:54,970
+Ma veniamo a noi, ma veniamo a noi,
+che non vogliamo deviare troppo.
+
+56
+00:03:55,200 --> 00:03:59,760
+Nella sostanza, appunto, con Valerio,
+secondo me, abbiamo fatto anche un
+
+57
+00:03:59,760 --> 00:04:04,240
+«chinotto» o qualcosa del genere, perché
+poi Roberto ha la memoria di un criceto.
+
+58
+00:04:04,240 --> 00:04:07,200
+Forse non c'era Roberto
+in quel momento storico lì.
+
+59
+00:04:07,200 --> 00:04:08,377
+Bravo, non c'ero io.
+
+60
+00:04:08,377 --> 00:04:12,433
+Sei tu che hai la memoria da criceto,
+oltre ai miei criceti che portano i dati.
+
+61
+00:04:13,806 --> 00:04:16,618
+È che c'era appunto
+il problema dei criceti,
+
+62
+00:04:16,618 --> 00:04:19,392
+che non riuscivi a collegarti,
+era quello il problema.
+
+63
+00:04:20,560 --> 00:04:26,080
+Invece, vedi con i potenti strumenti
+dell'intelligenza artificiale,
+
+64
+00:04:26,080 --> 00:04:32,090
+siamo riusciti in qualche maniera a farti,
+a farti comparire anche in diretta, quindi
+
+65
+00:04:34,400 --> 00:04:38,000
+ha fatto un mezzo miracolo
+il nostro Filippo, grandissimo.
+
+66
+00:04:38,000 --> 00:04:41,120
+No, come al solito,
+io poi utilizzo strumenti di altri,
+
+67
+00:04:41,120 --> 00:04:46,480
+ma lasciamo le troppe parentesi,
+se no perdiamo il nostro giro.
+
+68
+00:04:46,480 --> 00:04:50,480
+Allora, con Valerio, appunto,
+che fa questo di mestiere,
+
+69
+00:04:50,480 --> 00:04:56,480
+che si è divertito anche lui a giocare
+con l'intelligenza artificiale, e ha…
+
+70
+00:04:56,480 --> 00:05:00,827
+Credo che hai anche fatto, no,
+dei progetti tuoi, vado a memoria, ma…
+
+71
+00:05:00,827 --> 00:05:05,040
+Sì, ho fatto tanta roba
+con l'intelligenza artificiale,
+
+72
+00:05:05,040 --> 00:05:12,000
+perché chiaramente nel mio mestiere
+non credo se ne possa fare a meno.
+
+73
+00:05:12,000 --> 00:05:14,960
+Quindi ho cominciato appena, diciamo,
+
+74
+00:05:14,960 --> 00:05:19,440
+ho potuto mettere le mani
+sul primo Copilot,
+
+75
+00:05:19,440 --> 00:05:24,221
+quello rilasciato ancora in versione,
+come si chiama, diciamo,
+
+76
+00:05:24,221 --> 00:05:28,379
+preview. Già da lì ho cominciato a mettere
+le mani sull'intelligenza artificiale,
+
+77
+00:05:28,379 --> 00:05:32,920
+ho cercato di utilizzarla e di impiegarla.
+Quindi, sì, ci gioco tanto, tantissimo,
+
+78
+00:05:32,920 --> 00:05:37,250
+tantissimo sia per lavoro sia per hobby.
+
+79
+00:05:37,880 --> 00:05:44,040
+Facciamo outing, facciamo outing.
+Tu che abbonamento c'hai?
+
+80
+00:05:44,040 --> 00:05:48,760
+Allora, io sono affezionato
+proprio tanto a Claude.
+
+81
+00:05:48,760 --> 00:05:52,370
+Quindi Anthropic con qualche
+
+82
+00:05:53,080 --> 00:05:57,880
+scivolone su Codex, scusami, ChatGPT, OK?
+
+83
+00:05:57,880 --> 00:06:00,920
+Ah sì, ChatGPT. Sì,
+anch'io, per me Codex, ma
+
+84
+00:06:00,920 --> 00:06:05,010
+effettivamente ormai è diventato ChatGPT
+perché li hanno messi assieme, purtroppo.
+
+85
+00:06:07,342 --> 00:06:10,578
+ChatGPT, ChatGPT e il Copilot
+di Microsoft, quindi aggregatore,
+
+86
+00:06:10,578 --> 00:06:16,210
+fondamentalmente e JetBrains AI
+che è sempre un aggregatore.
+
+87
+00:06:16,440 --> 00:06:20,680
+Che ne parli sempre,
+che ne parli sempre, vero?
+
+88
+00:06:20,680 --> 00:06:25,970
+Sì, ogni tanto ne parlo.
+Purtroppo male. Perché vabbè, però,
+
+89
+00:06:27,880 --> 00:06:31,560
+esatto, questo passa il convento.
+
+90
+00:06:31,560 --> 00:06:35,010
+Io sono messo più o meno come te.
+Nel senso che alla fine,
+
+91
+00:06:35,320 --> 00:06:39,560
+per le mie follie, perché io
+invece facendo totalmente altro,
+
+92
+00:06:39,560 --> 00:06:43,135
+non dovrei programmare,
+non dovrei far finta di programmare,
+
+93
+00:06:43,135 --> 00:06:47,345
+ma mi sono divertito a fare dei giochi,
+dei giochi con l'intelligenza artificiale,
+
+94
+00:06:47,345 --> 00:06:51,560
+in particolare con la programmazione
+per usi interni, diciamo.
+
+95
+00:06:51,560 --> 00:06:54,770
+Quindi ho un abbonamento
+di Codex, appunto.
+
+96
+00:06:54,840 --> 00:06:59,102
+Ho un abbonamento piccolino
+invece di Claude, anche io.
+
+97
+00:06:59,102 --> 00:07:02,440
+Perché effettivamente scrive
+decisamente meglio anche l'italiano,
+
+98
+00:07:02,440 --> 00:07:04,291
+non solo il codice, mettiamola così.
+
+99
+00:07:04,291 --> 00:07:07,800
+Ma anche io, piccolino, non ti pensare
+che spendo 200 euro al mese.
+
+100
+00:07:07,800 --> 00:07:10,760
+No, io invece, io invece GPT
+e GPT ho speso una follia
+
+101
+00:07:10,760 --> 00:07:13,410
+perché sono sul Pro invece.
+
+102
+00:07:13,640 --> 00:07:17,200
+No, no, no, devo essere onesto,
+mi sono mantenuto sempre sui 20,
+
+103
+00:07:17,200 --> 00:07:22,400
+massimo 30 euro mensili. Non ho voluto
+spendere di più, però l'ho portato sempre…
+
+104
+00:07:22,400 --> 00:07:24,880
+finito tutte le settimane.
+
+105
+00:07:24,880 --> 00:07:26,880
+E poi dopo invece io ho Perplexity,
+
+106
+00:07:26,880 --> 00:07:31,520
+che non è la stessa cosa dei vari
+aggregatori, ma che effettivamente,
+
+107
+00:07:31,520 --> 00:07:34,960
+tra le varie cose, mi permette
+di giocare anche con altri sistemi.
+
+108
+00:07:34,960 --> 00:07:38,960
+E in più, vabbè, io gioco anche
+con l'intelligenza artificiale, ma locale,
+
+109
+00:07:38,960 --> 00:07:43,120
+diciamo, ma questo è un ambito
+diverso, diciamo, è costoso,
+
+110
+00:07:43,120 --> 00:07:48,560
+ma a livello di hardware, non di software,
+non di abbonamenti, mettiamola così.
+
+111
+00:07:48,560 --> 00:07:52,410
+Che, però, è quello che ti invidio,
+posso dire, perché io non lo posso…
+
+112
+00:07:52,506 --> 00:07:56,614
+Allora dai, facciamo lo spoiler. Tanto
+non ne abbiamo parlato la puntata scorsa,
+
+113
+00:07:56,614 --> 00:07:59,040
+ma lo posso dire
+perché ho pagato l'acconto.
+
+114
+00:07:59,040 --> 00:08:03,210
+A questo punto arriverà
+un nuovo bambino a casa Strozzi
+
+115
+00:08:04,160 --> 00:08:07,210
+a gennaio, perché alla fine, dopo
+
+116
+00:08:08,560 --> 00:08:12,000
+vari ragionamenti,
+tentenamenti e così via,
+
+117
+00:08:12,000 --> 00:08:17,840
+ho preso un Mac Studio Ultra con 80 GPU
+e 96 GB di RAM sostanzialmente.
+
+118
+00:08:17,840 --> 00:08:19,360
+Bel bimbo.
+
+119
+00:08:19,360 --> 00:08:25,360
+Sì, è una moto, praticamente,
+a livello di costo, però insomma…
+
+120
+00:08:25,360 --> 00:08:29,040
+Io non commento nemmeno perché
+se commento, è un brutto comment.
+
+121
+00:08:29,040 --> 00:08:32,720
+Per chi mi conosce da vicino,
+sa bene come la penso.
+
+122
+00:08:32,720 --> 00:08:35,040
+In ogni caso, appunto, per fare outing,
+
+123
+00:08:35,040 --> 00:08:39,099
+invece non faccio alcun tipo di
+abbonamento all'intelligenza artificiale.
+
+124
+00:08:39,099 --> 00:08:42,181
+Mi accontento di quello
+che passa il convento, come dice il…
+
+125
+00:08:42,181 --> 00:08:44,000
+Braccino, come sempre!
+
+126
+00:08:44,000 --> 00:08:49,130
+Mah, insomma, cerco di spendere i miei
+soldi per cose che mi divertono di più.
+
+127
+00:08:50,000 --> 00:08:53,450
+Io devo dirti la verità,
+io mi diverto molto, poi non so, Valerio…
+
+128
+00:08:53,779 --> 00:08:57,221
+Ma te l'ho detto, sono un informatico
+con l'hobby dell'informatica.
+
+129
+00:08:57,221 --> 00:09:00,610
+È normale che mi ci diverto.
+
+130
+00:09:01,935 --> 00:09:02,985
+Quindi
+
+131
+00:09:03,720 --> 00:09:05,800
+sei praticamente obbligato.
+
+132
+00:09:05,800 --> 00:09:10,360
+Tornando a bomba. A questo punto tutti
+ci abbiamo comunque, chi più chi meno,
+
+133
+00:09:10,360 --> 00:09:14,680
+giocato, se non anche lavorato
+in determinati contesti.
+
+134
+00:09:14,680 --> 00:09:18,840
+A questo punto, secondo me,
+almeno a me, è nata…
+
+135
+00:09:18,840 --> 00:09:25,080
+Ma poi non mi ricordo più se ne avevamo
+parlato collateralmente, io e te, Valerio.
+
+136
+00:09:25,080 --> 00:09:27,034
+Non mi ricordo più come è nata l'idea!
+
+137
+00:09:27,034 --> 00:09:30,120
+Diciamo che è in gestazione
+da un po' di tempo a questa parte,
+
+138
+00:09:30,120 --> 00:09:33,960
+perché noi abbiamo tempi di gestazione
+lunghi come si suol dire.
+
+139
+00:09:33,960 --> 00:09:39,480
+Tuttavia, alla fine di tutta la vicenda,
+ci siamo trovati un po' tutti a ragionare
+
+140
+00:09:39,480 --> 00:09:44,200
+anche sul problema. Cioè, nel senso,
+questi strumenti sono molto potenti.
+
+141
+00:09:44,200 --> 00:09:47,000
+Sicuramente nel mio lavoro giocandoci,
+
+142
+00:09:47,000 --> 00:09:51,160
+ma non solo, stanno diventando
+uno strumento non dico essenziale,
+
+143
+00:09:51,160 --> 00:09:55,800
+ma comunque uno strumento che utilizzo
+quotidianamente per mille motivi,
+
+144
+00:09:55,800 --> 00:09:59,880
+mettiamola così,
+e credo anche lato informatico.
+
+145
+00:09:59,880 --> 00:10:05,960
+Diciamo, credo proprio che ormai siano
+un ausilio notevole anche per voi, direi.
+
+146
+00:10:05,960 --> 00:10:07,880
+Beh, assolutamente. Allora,
+
+147
+00:10:07,880 --> 00:10:13,730
+non tutti gli appartenenti alla mia
+categoria saranno d'accordo.
+
+148
+00:10:13,800 --> 00:10:17,890
+Però, secondo me sì,
+è uno strumento imprescindibile.
+
+149
+00:10:17,960 --> 00:10:22,680
+Non puoi dire «OK, no,
+ne voglio fare a meno» perché, se no,
+
+150
+00:10:22,680 --> 00:10:28,770
+per come la vedo io, sei automaticamente
+fuori mercato in questo lavoro.
+
+151
+00:10:28,840 --> 00:10:33,720
+Che tu sia un freelance, come lo sono io,
+o un consulente, insomma, come lo sono io,
+
+152
+00:10:33,720 --> 00:10:40,280
+ma o che tu sia un impiegato
+di una qualsiasi azienda
+
+153
+00:10:40,280 --> 00:10:44,280
+che fa software, o di un reparto
+che fa software, eccetera.
+
+154
+00:10:44,280 --> 00:10:51,120
+Escludere questo strumento dal tuo flusso
+lavorativo, secondo me, non è fattibile.
+
+155
+00:10:51,120 --> 00:10:55,610
+Poi possiamo discutere
+sul tasso di impiego,
+
+156
+00:10:55,840 --> 00:11:02,570
+tasso di adozione dei vari strumenti,
+delle varie sfaccettature, eccetera. Ma
+
+157
+00:11:04,160 --> 00:11:08,000
+che un informatico mi dica «No,
+io l'intelligenza artificiale non la uso»
+
+158
+00:11:08,000 --> 00:11:13,290
+a me fa un po' strano.
+So che non è, diciamo, non è proprio
+
+159
+00:11:15,680 --> 00:11:18,570
+l'opinione di tutti, ma secondo me è così.
+
+160
+00:11:18,660 --> 00:11:22,460
+Sì, no, anch'io sono… In ambito
+informatico io condivido molto il pensiero
+
+161
+00:11:22,460 --> 00:11:27,130
+di Salvatore Sanfilippo, che ormai
+l'informatico, diciamo, deve, chiamiamolo…
+
+162
+00:11:27,334 --> 00:11:30,160
+ma anche, secondo me,
+anche l'avvocato, tra virgolette,
+
+163
+00:11:30,160 --> 00:11:33,960
+deve supervisionare questi strumenti,
+quindi ha l'esperienza per gestirli.
+
+164
+00:11:33,960 --> 00:11:37,840
+Perché poi questi strumenti
+è vero che fanno cose,
+
+165
+00:11:37,840 --> 00:11:43,130
+non hanno la percezione umana,
+non so come definirlo altrimenti.
+
+166
+00:11:43,680 --> 00:11:47,382
+Sì, ancora non hanno
+il giudizio sufficiente. Esatto.
+
+167
+00:11:47,382 --> 00:11:50,618
+Però, diciamo, per me io non sono
+nessuno rispetto a Salvatore.
+
+168
+00:11:50,618 --> 00:11:53,120
+Però, permettimi solo di dire una cosa,
+
+169
+00:11:53,120 --> 00:11:58,080
+alle volte pende anche un po' troppo
+dall'altro lato, lui, eh, perché
+
+170
+00:11:58,080 --> 00:12:02,640
+in quanto informatico super esperto,
+la sua opinione ci sta, è quella che…
+
+171
+00:12:02,640 --> 00:12:06,320
+quella lì, però, diciamo,
+io sono d'accordo con lui,
+
+172
+00:12:06,320 --> 00:12:10,320
+ma fino a un certo punto. L'adozione
+ci deve essere, deve essere fino…
+
+173
+00:12:10,320 --> 00:12:14,027
+diciamo, non può essere scartata
+così con un semplice «No,
+
+174
+00:12:14,027 --> 00:12:15,920
+io il codice me lo scrivo da solo».
+
+175
+00:12:15,920 --> 00:12:20,160
+Però, bisogna anche fare attenzione a
+non diventare estremisti nell'altro senso
+
+176
+00:12:20,160 --> 00:12:25,262
+e ricordarsi sempre che c'è anche
+chi non ha le sue capacità, diciamo.
+
+177
+00:12:25,262 --> 00:12:26,498
+Sì, è vero anche quello.
+
+178
+00:12:26,498 --> 00:12:31,000
+Sì, perché lui effettivamente poi parla
+dall'alto di un'esperienza notevole.
+
+179
+00:12:31,000 --> 00:12:36,160
+Io capisco solitamente la metà, se va
+bene, di quello che dice. Ma non perché…
+
+180
+00:12:36,160 --> 00:12:40,360
+Beh, io non ho le competenze,
+eh. Però mi affascina molto,
+
+181
+00:12:40,360 --> 00:12:45,970
+poi ha un modo di fare che a me piace,
+anche se poi ad altri ho sentito…
+
+182
+00:12:46,520 --> 00:12:51,640
+È anche una grande mente,
+diciamo, e quindi fare quello
+
+183
+00:12:51,640 --> 00:12:56,200
+che fa lui lo fa bene,
+lo fa sicuramente ad altissimo livello,
+
+184
+00:12:56,200 --> 00:13:03,170
+ma trovo esagerato pensare che io
+o un'altra persona qualsiasi possa
+
+185
+00:13:03,720 --> 00:13:07,320
+lavorare come lavora lui,
+non avendo il suo stesso…
+
+186
+00:13:07,320 --> 00:13:09,410
+diciamo, le sue stesse capacità.
+
+187
+00:13:09,640 --> 00:13:15,080
+E quindi tutto questo pippone
+introduttivo per dire sì, OK, bellissimo.
+
+188
+00:13:15,080 --> 00:13:19,560
+Però questi strumenti, la loro capacità,
+
+189
+00:13:19,560 --> 00:13:24,520
+diciamo migliore e quella sovrumana,
+anche da un certo punto di vista,
+
+190
+00:13:24,520 --> 00:13:27,880
+è quello di generare testo barra codice,
+perché poi, alla fine,
+
+191
+00:13:27,880 --> 00:13:32,200
+per i large language model,
+più o meno con alcune differenze,
+
+192
+00:13:32,200 --> 00:13:38,600
+ma il testo come il codice sono appunto
+linguaggi e questi strumenti capiscono
+
+193
+00:13:38,600 --> 00:13:43,400
+e mangiano e gestiscono il linguaggio
+senza nessun tipo di problema.
+
+194
+00:13:43,400 --> 00:13:47,080
+Tra virgolette,
+si genera una quantità di testo,
+
+195
+00:13:47,080 --> 00:13:52,040
+comunque esso sia, notevole e qui nasce,
+nasce, secondo me, un grosso problema.
+
+196
+00:13:52,040 --> 00:13:56,690
+Perché ovviamente io da avvocato,
+per esempio, devo leggerlo questo testo,
+
+197
+00:13:56,968 --> 00:14:00,152
+perché questi strumenti comunque
+sono strumenti probabilistici
+
+198
+00:14:00,152 --> 00:14:04,440
+e la famosa allucinazione o comunque
+la generazione di un testo verosimile,
+
+199
+00:14:04,440 --> 00:14:09,480
+ma non vero, è sempre dietro l'angolo.
+E quindi, e quindi ovviamente non basta.
+
+200
+00:14:09,480 --> 00:14:13,282
+Forse nel mondo dell'informatica,
+diciamo, ha il vantaggio ulteriore
+
+201
+00:14:13,282 --> 00:14:16,518
+che il programma, bene o male,
+a prescindere da come è scritto,
+
+202
+00:14:16,518 --> 00:14:19,840
+mettiamola così, te ne accorgi
+se non funziona o funziona.
+
+203
+00:14:19,840 --> 00:14:22,160
+Non so se mi spiego. Sì.
+
+204
+00:14:22,160 --> 00:14:26,800
+Allora, diciamo che sicuramente
+documento inteso come documento legale,
+
+205
+00:14:26,800 --> 00:14:31,760
+documento di qualsiasi tipo
+e codice sono testi comunque,
+
+206
+00:14:31,760 --> 00:14:36,240
+cioè anche il codice alla fine dei conti
+è un testo. Però ha un vantaggio.
+
+207
+00:14:36,240 --> 00:14:40,880
+Ha il vantaggio di essere per molti
+versi ben definito, di avere una sintassi
+
+208
+00:14:40,880 --> 00:14:46,080
+abbastanza rigida che degli strumenti
+deterministi sono in grado di validare
+
+209
+00:14:46,080 --> 00:14:52,240
+e verificare in modo abbastanza veloce
+e preciso. Che cosa voglio dire?
+
+210
+00:14:52,240 --> 00:14:55,920
+Che se tu scrivi un codice sbagliato
+dal punto di vista sintattico,
+
+211
+00:14:55,920 --> 00:15:00,560
+quindi c'è un errore
+nel nome di una funzione,
+
+212
+00:15:00,560 --> 00:15:06,560
+nell'utilizzo di una variabile, eccetera,
+di questo tipo, succede che il compilatore
+
+213
+00:15:06,560 --> 00:15:10,960
+o il parser di turno ti restituisce errore
+
+214
+00:15:10,960 --> 00:15:15,440
+e quindi gli errori di questo tipo
+sono facilmente individuabili.
+
+215
+00:15:15,440 --> 00:15:19,280
+Molto di più di come potrebbe essere
+individuabile un errore di sintassi
+
+216
+00:15:19,280 --> 00:15:23,920
+in un documento in italiano in cui,
+non lo so, sbagli a mettere una virgola.
+
+217
+00:15:23,920 --> 00:15:26,800
+Non c'è esattamente
+uno strumento deterministico
+
+218
+00:15:26,800 --> 00:15:31,440
+che ti dice «Hai sbagliato a mettere
+la virgola». O comunque ci può essere,
+
+219
+00:15:31,440 --> 00:15:36,720
+ma non è attendibile al 100% come può
+essere un compilatore, giustamente.
+
+220
+00:15:36,720 --> 00:15:42,410
+Però questo diciamo,
+non esime dal dover comunque dare
+
+221
+00:15:42,640 --> 00:15:46,880
+una sorta di supervisione
+a quello che viene fatto.
+
+222
+00:15:46,880 --> 00:15:50,880
+Ora, ora il mio pensiero,
+che non lo so se è quello,
+
+223
+00:15:50,880 --> 00:15:57,040
+diciamo mainstream onestamente,
+si è evoluto nel corso di questi…
+
+224
+00:15:57,040 --> 00:16:00,840
+Sembrano vent'anni, tipo,
+ma in realtà sono due, credo,
+
+225
+00:16:00,840 --> 00:16:06,050
+uno e mezzo, in cui si sono
+evoluti anche questi strumenti.
+
+226
+00:16:07,000 --> 00:16:11,400
+Se, diciamo, se ti devo riassumere
+qual è stata questa evoluzione,
+
+227
+00:16:11,400 --> 00:16:14,690
+all'inizio con i primi… il primo Copilot,
+
+228
+00:16:15,000 --> 00:16:19,890
+i primi, insomma,
+i primi Claude, eccetera,
+
+229
+00:16:20,120 --> 00:16:25,160
+io gli facevo scrivere il codice
+e poi me lo andavo a riguardare.
+
+230
+00:16:25,160 --> 00:16:29,480
+Cioè avevo quella spinta a dire «OK,
+
+231
+00:16:29,480 --> 00:16:33,053
+fammi controllare che cosa ha scritto».
+
+232
+00:16:33,053 --> 00:16:37,160
+Quindi, tu gli facevi fare un'operazione,
+facevi scrivere un pezzo di programma,
+
+233
+00:16:37,160 --> 00:16:41,422
+quello che è. Poi andavi lì e ti leggevi
+il codice e dicevi «OK, qui ha fatto bene,
+
+234
+00:16:41,422 --> 00:16:45,602
+qui ha fatto male, qui aggiustiamo, qui
+cambio una cosina per aggiustare questo,
+
+235
+00:16:45,602 --> 00:16:48,120
+lì cambia una cosina
+per aggiustare quell'altro».
+
+236
+00:16:48,120 --> 00:16:51,400
+Questa cosa l'ha scritta meglio
+di come l'avrei potuta scrivere io.
+
+237
+00:16:51,400 --> 00:16:53,320
+Ok, finito, siamo tutti contenti.
+
+238
+00:16:53,320 --> 00:16:58,040
+Commit, push, non so se siete
+confident con questo tipo di parola.
+
+239
+00:16:58,040 --> 00:16:59,400
+Allora, io sì, ma credo
+
+240
+00:16:59,400 --> 00:17:03,410
+che devi dare almeno due
+indicazioni per il pubblico medio,
+
+241
+00:17:04,680 --> 00:17:09,160
+diciamo. Diciamo che, giusto
+per intenderci in modo semplificato,
+
+242
+00:17:09,160 --> 00:17:15,640
+mi perdonerà là fuori chi è
+programmatore, il codice moderno,
+
+243
+00:17:15,640 --> 00:17:21,080
+si spera, dal 2010 in poi, 2015 in poi,
+
+244
+00:17:21,080 --> 00:17:26,600
+viene consolidato all'interno di alcuni
+sistemi che storicizzano le modifiche.
+
+245
+00:17:26,600 --> 00:17:33,400
+Per cui commit e push sono operazioni
+di un sistema che si chiama Git,
+
+246
+00:17:33,400 --> 00:17:37,320
+ma ci interessa poco, che serve proprio
+a prendere dei blocchi di codice,
+
+247
+00:17:37,320 --> 00:17:42,040
+consolidarli,
+unirli alla codebase generale, insomma,
+
+248
+00:17:42,040 --> 00:17:48,074
+al server in cui viene custodito questo
+codice, e quindi, diciamo, commit
+
+249
+00:17:48,074 --> 00:17:52,336
+e push sono un modo un po' per dire «OK,
+questo codice è tutto a posto, è perfetto,
+
+250
+00:17:52,480 --> 00:17:56,250
+lo consolidiamo, lo mettiamo da parte,
+passiamo a un altro argomento».
+
+251
+00:17:56,640 --> 00:17:58,380
+Questo è il concetto.
+
+252
+00:17:58,380 --> 00:18:00,180
+Tuttavia, poi, che cosa è successo?
+
+253
+00:18:00,180 --> 00:18:03,600
+Col tempo ho cominciato a vedere
+che a parte con i modelli,
+
+254
+00:18:03,600 --> 00:18:08,000
+con l'evolversi dei modelli, quella
+fase in cui io facevo le mie correzioni,
+
+255
+00:18:08,000 --> 00:18:12,160
+piano piano è diminuita sempre di più.
+Nel senso che io il codice me lo guardavo,
+
+256
+00:18:12,160 --> 00:18:16,480
+però non ci trovavo nulla da correggere.
+
+257
+00:18:16,480 --> 00:18:20,560
+Finché adesso siamo in questo momento
+
+258
+00:18:20,560 --> 00:18:25,840
+storico nel quale onestamente il codice
+me lo guardo perché mi piace guardarlo.
+
+259
+00:18:25,840 --> 00:18:30,640
+Perché è bello. Nel senso perché
+da appassionato di programmazione
+
+260
+00:18:30,640 --> 00:18:36,080
+mi piace guardare il codice,
+ma onestamente è veramente raro
+
+261
+00:18:36,080 --> 00:18:40,240
+e difficile che io pensi anche solo
+di poter andare lì a correggere.
+
+262
+00:18:40,240 --> 00:18:44,480
+Quindi, diciamo, da questo punto di vista,
+credo che tra, diciamo, in italiano,
+
+263
+00:18:44,480 --> 00:18:50,160
+in prosa, e codice ci sia abbastanza
+un abisso in questo senso.
+
+264
+00:18:50,160 --> 00:18:54,480
+Sì, anche perché effettivamente poi
+sul codice, soprattutto Anthropic,
+
+265
+00:18:54,480 --> 00:18:58,640
+ma non solo, perché poi
+è una gara, secondo me,
+
+266
+00:18:58,640 --> 00:19:04,480
+di celolunghismo e anche di chi riesce
+meglio e lì si sono spesi veramente tanto.
+
+267
+00:19:04,480 --> 00:19:09,280
+Quindi, effettivamente sul codice è un po'
+perché più deterministico rispetto
+
+268
+00:19:09,280 --> 00:19:11,600
+a un testo semplice, mettiamola così.
+
+269
+00:19:11,600 --> 00:19:15,840
+Un po' perché può essere verificato
+appunto con i compilatori,
+
+270
+00:19:15,840 --> 00:19:20,320
+con tutta una serie di altri
+strumenti come lint e tutto il resto,
+
+271
+00:19:20,320 --> 00:19:26,330
+effettivamente i risultati sul codice
+sono l'apice attuale, secondo me,
+
+272
+00:19:26,560 --> 00:19:29,960
+dell'intelligenza artificiale,
+o meglio dei large language model.
+
+273
+00:19:29,960 --> 00:19:33,160
+Il codice è da considerarsi
+un po' come la matematica.
+
+274
+00:19:33,160 --> 00:19:37,960
+Nel momento in cui la dimostri, insomma,
+c'ha delle regole rigide che ti permettono
+
+275
+00:19:37,960 --> 00:19:43,410
+di verificare tra virgolette più
+semplicemente il lavoro fatto.
+
+276
+00:19:44,200 --> 00:19:47,179
+Non c'è quell'alleatorietà
+del testo in cui tu dici vabbè,
+
+277
+00:19:47,179 --> 00:19:50,440
+volevo dire questa cosa, c'è questa
+sfumatura, quell'altra sfumatura.
+
+278
+00:19:50,440 --> 00:19:52,840
+Nel codice, nella matematica,
+queste cose non ci sono.
+
+279
+00:19:52,840 --> 00:19:56,360
+Sì, esatto, tu considera addirittura
+per noi legali, per esempio,
+
+280
+00:19:56,360 --> 00:20:01,480
+l'altro grosso problema non è solo dire
+A o dire B o una frase mal scritta,
+
+281
+00:20:01,480 --> 00:20:03,650
+che ormai anche qui gli strumenti
+
+282
+00:20:04,280 --> 00:20:09,320
+eventualmente non utilizzano il lessico
+o il fraseggio, chiamiamolo così,
+
+283
+00:20:09,320 --> 00:20:12,760
+che vuoi tu, mettiamolo in questi
+termini, ma scrivere una…
+
+284
+00:20:12,760 --> 00:20:19,640
+Anzi, è raro che scrivono una frase
+di senso non compiuto, e così via.
+
+285
+00:20:19,640 --> 00:20:24,196
+E il nostro problema più grosso invece è
+il fatto che da un certo punto di vista,
+
+286
+00:20:24,196 --> 00:20:27,484
+anche noi, per esempio,
+abbiamo delle necessità deterministiche,
+
+287
+00:20:27,484 --> 00:20:31,560
+cioè «la Cassazione ha detto questo».
+Ma se non l'ha detto,
+
+288
+00:20:31,560 --> 00:20:34,920
+ma l'ha inventato il large language model,
+quello è un problema.
+
+289
+00:20:34,920 --> 00:20:37,730
+Oppure la sentenza Pinco Pallino.
+Ma se io me la…
+
+290
+00:20:38,200 --> 00:20:42,708
+se il sistema se la inventa, io devo avere
+la possibilità di fare queste verifiche.
+
+291
+00:20:42,708 --> 00:20:46,662
+Mentre lato software, chiamiamolo così,
+ci sono tutta una serie di strumenti,
+
+292
+00:20:46,760 --> 00:20:52,690
+chiamiamoli in questo modo, lato, diciamo,
+giuridico è più complicato, anche se poi…
+
+293
+00:20:53,480 --> 00:21:00,089
+Questo è a latere, ma si iniziano
+ad avere database giuridici e quant'altro,
+
+294
+00:21:00,089 --> 00:21:03,991
+quindi si riescono a fare cose anche
+nel mondo del diritto, mettiamola così.
+
+295
+00:21:03,991 --> 00:21:08,360
+Diciamo che scusami se ti entro
+così a gamba tesa, lato software,
+
+296
+00:21:08,360 --> 00:21:13,960
+questo tipo di problema si è
+molto alzato di livello,
+
+297
+00:21:13,960 --> 00:21:19,040
+andando su quello che è più non tanto
+la sintassi del codice, che, ti ripeto,
+
+298
+00:21:19,040 --> 00:21:24,000
+veramente non sbaglia, cioè a me non è
+mai più capitato di vedere errori
+
+299
+00:21:24,000 --> 00:21:27,360
+che non compilasse un codice scritto,
+
+300
+00:21:27,360 --> 00:21:31,530
+però la parte ancora da verificare
+è tutta quella, come dire,
+
+301
+00:21:31,840 --> 00:21:36,320
+sulla logica, ma non la logica
+del semplice codice appena scritto,
+
+302
+00:21:36,320 --> 00:21:39,530
+quanto piuttosto la logica
+di come si incastrano i pezzi.
+
+303
+00:21:40,080 --> 00:21:42,480
+La visione d'insieme. Esatto, grazie.
+
+304
+00:21:42,480 --> 00:21:46,170
+Esatto, la visione d'insieme,
+quella lì continua ad essere
+
+305
+00:21:46,720 --> 00:21:50,800
+una cosa da controllare per bene perché
+la sicurezza, la sicurezza dei dati,
+
+306
+00:21:50,800 --> 00:21:55,920
+piuttosto che del software
+che non abbia bug o cose del genere,
+
+307
+00:21:55,920 --> 00:22:01,360
+quella parte lì non è così banale
+da delegare, da dire semplicemente «Vabbè,
+
+308
+00:22:01,360 --> 00:22:06,000
+lo fa bene, non c'è bisogno neanche che
+la guardo». No, quella lì è tutt'altro.
+
+309
+00:22:06,000 --> 00:22:11,280
+Io ti parlavo proprio del codice, inteso
+proprio come i pezzi di codice scritti.
+
+310
+00:22:11,280 --> 00:22:14,800
+E quindi a questo punto arriviamo
+finalmente al nostro problema.
+
+311
+00:22:14,800 --> 00:22:20,480
+Cioè, ok, benissimo, questi strumenti
+generano una quantità di testo enorme
+
+312
+00:22:20,480 --> 00:22:26,400
+e a una velocità sovrumana, perché è una
+delle cose che molti non si rendono conto,
+
+313
+00:22:26,400 --> 00:22:31,509
+ma ormai i nuovi modelli, in dipendenza
+un po' da come sono stati trainati,
+
+314
+00:22:31,509 --> 00:22:35,771
+dalla potenza di calcolo che c'è dietro,
+chiamiamoli in questi termini, e così via,
+
+315
+00:22:35,771 --> 00:22:40,400
+ma riescono a scrivere migliaia di parole
+in pochi secondi sostanzialmente.
+
+316
+00:22:40,400 --> 00:22:46,410
+Poi, che queste parole, diciamo,
+siano giuste o meno, appunto è il problema
+
+317
+00:22:46,640 --> 00:22:53,440
+collegato, ma ci si trova
+con un mondo di testo, diciamo
+
+318
+00:22:53,440 --> 00:22:58,320
+che a questo punto il professionista
+deve andare a supervisionare.
+
+319
+00:22:58,320 --> 00:23:04,040
+Sì, assolutamente, diciamo
+che si è un po' invertita una tendenza,
+
+320
+00:23:04,040 --> 00:23:08,760
+che era quella di dire:
+c'è un'idea, c'è un requisito,
+
+321
+00:23:08,760 --> 00:23:14,680
+c'è un qualcosa da ottenere, lo definiamo
+per bene preciso e con tutti i crismi.
+
+322
+00:23:14,680 --> 00:23:18,760
+Dopodiché ci prendiamo un tempo che è due,
+
+323
+00:23:18,760 --> 00:23:24,680
+tre, quattro volte, cinque volte il tempo
+che ci abbiamo messo per idearlo
+
+324
+00:23:24,680 --> 00:23:29,400
+per realizzarlo in termini di codice,
+di software, eccetera.
+
+325
+00:23:29,400 --> 00:23:35,240
+Questa cosa con i moderni LLM
+si è completamente invertita,
+
+326
+00:23:35,240 --> 00:23:40,760
+per cui adesso invece
+di impiegare diciamo la maggior
+
+327
+00:23:40,760 --> 00:23:45,970
+parte del tempo a scrivere codice,
+la parte di codice è diventata veramente
+
+328
+00:23:48,200 --> 00:23:52,120
+il meno.
+Basta dire a uno di questi strumenti…
+
+329
+00:23:52,120 --> 00:23:55,880
+Basta dare le giuste indicazioni
+ad uno di questi strumenti
+
+330
+00:23:55,880 --> 00:23:59,330
+e quello che prima si faceva in settimane
+
+331
+00:24:00,360 --> 00:24:05,330
+un aggeggio di questi te lo realizza in,
+oserei dire, in ore.
+
+332
+00:24:05,560 --> 00:24:08,840
+Per cui sì, qual è la differenza?
+
+333
+00:24:08,840 --> 00:24:12,814
+Che in un flusso di lavoro
+normale di un qualsiasi progetto,
+
+334
+00:24:12,814 --> 00:24:16,716
+diciamo, medio grande, ma anche quelli
+piccolini, funzionava in questo modo.
+
+335
+00:24:16,760 --> 00:24:21,000
+C'erano un tot di persone che producevano
+codice. Oddio, io parlo al passato.
+
+336
+00:24:21,000 --> 00:24:26,280
+In realtà è ancora così. C'è un tot
+di persone che producono codice e poi
+
+337
+00:24:26,280 --> 00:24:30,200
+un tot più piccolo di altre
+persone che revisionavano…
+
+338
+00:24:30,200 --> 00:24:34,120
+Revisionano quel codice e verificano
+se c'è un qualche problema,
+
+339
+00:24:34,120 --> 00:24:36,920
+se è adatto a tutto
+il resto della codebase.
+
+340
+00:24:36,920 --> 00:24:40,605
+È un'operazione che si chiama di solito
+code review o qualcosa del genere.
+
+341
+00:24:40,605 --> 00:24:44,200
+E poi l'autorizzavano. Dicevano «OK,
+adesso questo codice lo possiamo,
+
+342
+00:24:44,200 --> 00:24:48,240
+lo possiamo unire al nostro software
+perché va bene, funziona, eccetera».
+
+343
+00:24:48,240 --> 00:24:55,040
+Ora, se d'improvviso questo codice
+o viene prodotto in pochissimo tempo,
+
+344
+00:24:55,040 --> 00:24:59,440
+o per lo stesso effetto, essendo prodotto
+in pochissimo tempo per estensione,
+
+345
+00:24:59,440 --> 00:25:03,280
+ne viene prodotto tantissimo
+nello stesso tempo di prima,
+
+346
+00:25:03,280 --> 00:25:09,680
+va da sé che chi deve controllare questo
+codice si trova con una mole di lavoro,
+
+347
+00:25:09,680 --> 00:25:12,480
+una quantità di codice da verificare,
+
+348
+00:25:12,480 --> 00:25:17,370
+che è moltiplicata per 5, 10, 100.
+
+349
+00:25:17,440 --> 00:25:21,920
+E quindi sì, diciamo,
+nasce questo problema,
+
+350
+00:25:21,920 --> 00:25:26,970
+che è una cosa che magari non ci si pensa,
+è un po' controintuitiva.
+
+351
+00:25:27,200 --> 00:25:32,480
+Però se, diciamo, uno pensa
+che con uno strumento
+
+352
+00:25:32,480 --> 00:25:38,240
+che fa il lavoro per te, tu faccia meno
+lavoro, in realtà non è esattamente così.
+
+353
+00:25:38,240 --> 00:25:41,840
+E in più, secondo me,
+almeno quella è la mia impressione.
+
+354
+00:25:41,840 --> 00:25:46,480
+Adesso, io te la giro spesso e volentieri
+sul lato diciamo della scrittura,
+
+355
+00:25:46,480 --> 00:25:50,160
+ma ho giocato anche con la creazione
+di piccole applicazioni.
+
+356
+00:25:50,160 --> 00:25:53,040
+Quindi capisco tutti
+e due i lati, diciamo.
+
+357
+00:25:53,040 --> 00:25:58,800
+Però, nella sostanza, appunto, è la parte
+cognitiva più complicata, secondo me,
+
+358
+00:25:58,800 --> 00:26:04,410
+nel senso, verificare cosa ha fatto.
+La prova del nove, tra virgolette,
+
+359
+00:26:04,800 --> 00:26:10,400
+è quella che richiede più tempo, più
+concentrazione su quel problema, diciamo.
+
+360
+00:26:10,400 --> 00:26:15,840
+Perché scrivere la prima bozza anche male,
+mettiamola in questi termini, che poi,
+
+361
+00:26:15,840 --> 00:26:20,800
+secondo me, quello che fa bene
+e che aiuta da un certo punto di vista,
+
+362
+00:26:20,800 --> 00:26:25,520
+questi strumenti, è un discorso.
+Questa prima bozza, che invece deve
+
+363
+00:26:25,520 --> 00:26:29,640
+essere limata, deve funzionare come deve,
+perché poi è il solito discorso.
+
+364
+00:26:29,640 --> 00:26:34,440
+Io posso creare un software, per esempio,
+per uso interno, dove alla fine basta
+
+365
+00:26:34,440 --> 00:26:39,880
+che a me funzioni e va tutto bene,
+OK, il problema non si pone tanto.
+
+366
+00:26:39,880 --> 00:26:45,640
+Ma se io questo software lo devo vendere,
+lo devo dare a dei clienti
+
+367
+00:26:45,640 --> 00:26:50,063
+che lo devono usare, casomai ha dei
+problemi di cui io non mi sono accorto,
+
+368
+00:26:50,063 --> 00:26:54,017
+o che peggio ancora, l'intelligenza
+artificiale non se ne è resa conto, ecco,
+
+369
+00:26:54,017 --> 00:26:57,480
+lì nascono altre tipologie
+di problemi, direi.
+
+370
+00:26:57,480 --> 00:27:01,480
+Sì, allora, in realtà sì,
+sì e no. Allora, diciamo,
+
+371
+00:27:01,480 --> 00:27:07,640
+partiamo dal presupposto che non è
+automatico che controllare sia più,
+
+372
+00:27:07,640 --> 00:27:13,400
+diciamo, più costoso dal punto
+di vista mentale, ecco,
+
+373
+00:27:13,400 --> 00:27:19,800
+diciamo così, però sicuramente lo è dover
+controllare tantissimo rispetto a prima,
+
+374
+00:27:19,800 --> 00:27:23,400
+cioè la differenza è sicuramente quella.
+
+375
+00:27:23,400 --> 00:27:28,280
+Ma io parlo, diciamo, per esperienza
+personale, so che ci sono studi,
+
+376
+00:27:28,280 --> 00:27:32,600
+ci sono cose di questo tipo, a volte
+dicono tutto e il contrario di tutto.
+
+377
+00:27:32,600 --> 00:27:36,120
+Tuttavia, ti parlo proprio
+dell'esperienza personale mia.
+
+378
+00:27:36,120 --> 00:27:42,360
+Se tu una volta dovevi fare code review
+di 100 righe di codice al giorno,
+
+379
+00:27:42,360 --> 00:27:46,440
+è vero che sì, dovevi fare una serie
+di riflessioni, ragionamenti, eccetera.
+
+380
+00:27:46,440 --> 00:27:50,920
+Tuttavia, non sempre era una cosa
+così complicata rispetto a chi
+
+381
+00:27:50,920 --> 00:27:55,240
+quelle 100 righe le aveva scritte, magari
+erano anche due persone o tre persone.
+
+382
+00:27:55,240 --> 00:27:59,960
+Il problema è che adesso con un LLM,
+tu, volendo, se ti…
+
+383
+00:27:59,960 --> 00:28:05,080
+anche io che lavoro da solo, OK?
+Se ti metti lì a sviluppare funzionalità,
+
+384
+00:28:05,080 --> 00:28:10,120
+tu, in un giorno, ne fai 10.000
+di righe di codice di review.
+
+385
+00:28:10,120 --> 00:28:12,680
+E quelle 10.000 per me, singolo,
+
+386
+00:28:12,680 --> 00:28:17,314
+è impensabile fare veramente un review,
+una review. Quindi, come dicevi tu,
+
+387
+00:28:17,314 --> 00:28:21,166
+giustamente il codice per uso interno,
+io mi sono scritto delle app per me,
+
+388
+00:28:21,166 --> 00:28:26,160
+delle cose, dei piccoli tool che avrei
+sempre voluto e non ho mai potuto avere
+
+389
+00:28:26,160 --> 00:28:30,080
+perché non esistevano e me li sono
+sviluppati esattamente come volevo io.
+
+390
+00:28:30,080 --> 00:28:33,280
+Quelli lì la code review
+l'ho dovuto abbandonare.
+
+391
+00:28:33,280 --> 00:28:37,520
+Chiaro è che se parliamo invece di lavoro
+lavoro, quindi quello lì che devi,
+
+392
+00:28:37,520 --> 00:28:42,400
+come dicevi tu, che devi vendere… Diciamo,
+nel mio caso non è un software che vendo.
+
+393
+00:28:42,400 --> 00:28:46,160
+Io vendo consulenza quindi,
+comunque sviluppo software per altri.
+
+394
+00:28:46,160 --> 00:28:48,800
+Di solito sono aggiunte,
+personalizzazioni,
+
+395
+00:28:48,800 --> 00:28:50,560
+customizzazioni, cose del genere.
+
+396
+00:28:50,560 --> 00:28:55,920
+Quelle lì le devi revisionare perché sì,
+perché sono sotto la tua responsabilità.
+
+397
+00:28:55,920 --> 00:28:59,520
+E quindi c'è poco da fare, a meno
+che non ti vuoi assumere il rischio,
+
+398
+00:28:59,520 --> 00:29:03,200
+quello che potrebbe avere qualunque
+cosa potrebbe aver fatto la macchina.
+
+399
+00:29:03,200 --> 00:29:07,360
+Quello lo devi revisionare.
+Quello lì è comunque impegnativo
+
+400
+00:29:07,360 --> 00:29:12,890
+perché è comunque aumentato perché è
+proprio il paradosso di Jevons, credo.
+
+401
+00:29:13,760 --> 00:29:17,600
+Questa enorme potenza tra le mani,
+tra virgolette,
+
+402
+00:29:17,600 --> 00:29:22,080
+fai il lavoro di una settimana
+in due giorni,
+
+403
+00:29:22,080 --> 00:29:26,720
+ma quel lavoro lo devi trattare,
+lo devi revisionare,
+
+404
+00:29:26,720 --> 00:29:32,080
+lo devi controllare così come
+se l'avessi fatto tu nei sette giorni.
+
+405
+00:29:32,080 --> 00:29:35,360
+Per cui è vero che diciamo
+si risparmia tanto tempo,
+
+406
+00:29:35,360 --> 00:29:39,840
+ma la fatica è esattamente
+il titolo della puntata…
+
+407
+00:29:39,840 --> 00:29:45,040
+la fatica che ha… che l'intelligenza
+artificiale poi ti porta a fare,
+
+408
+00:29:45,040 --> 00:29:49,690
+aumenta tantissimo perché aumentano
+proprio i volumi di quello che tratti.
+
+409
+00:29:50,240 --> 00:29:52,880
+Io racconto anche la mia esperienza,
+
+410
+00:29:52,880 --> 00:29:56,480
+nel senso che a te, Valerio,
+non ne ho mai parlato.
+
+411
+00:29:56,480 --> 00:30:01,250
+Roberto lo sa, ma non ne abbiamo
+mai parlato, diciamo, in diretta.
+
+412
+00:30:01,331 --> 00:30:04,669
+Recentemente, due settimane fa,
+mi sono divertito tra virgolette,
+
+413
+00:30:04,669 --> 00:30:08,200
+a far scrivere un libro
+all'intelligenza artificiale.
+
+414
+00:30:08,200 --> 00:30:14,120
+Il libro diciamo, le idee del libro
+le ho gestite io, ma nella sostanza,
+
+415
+00:30:14,120 --> 00:30:18,840
+in 3-4 giorni ho scritto
+un libretto da 180 pagine,
+
+416
+00:30:18,840 --> 00:30:25,640
+comunque è una roba abbastanza
+impensabile in altre epoche.
+
+417
+00:30:25,640 --> 00:30:31,320
+Esatto, esatto, comunque io anche perché,
+ovviamente l'ho fatto come divertimento,
+
+418
+00:30:31,320 --> 00:30:35,516
+diciamo, come test, appunto
+delle capacità del sistema e così via.
+
+419
+00:30:35,516 --> 00:30:37,880
+A Roberto gliel'ho girato.
+Addirittura, vabbè,
+
+420
+00:30:37,880 --> 00:30:41,218
+grazie all'intelligenza artificiale
+ho creato anche l'audiolibro.
+
+421
+00:30:41,218 --> 00:30:46,440
+Cioè, quindi dal testo, diciamo,
+ho fatto generare le voci e quindi,
+
+422
+00:30:46,440 --> 00:30:51,720
+a fronte di quello, c'ho anche il lettore,
+tipo cantastorie, che ti…
+
+423
+00:30:51,720 --> 00:30:54,520
+che… Sono venute fuori quattro…
+
+424
+00:30:54,520 --> 00:30:58,280
+o quattro o sei ore di libro,
+di audiolibro sostanzialmente.
+
+425
+00:30:58,280 --> 00:31:02,050
+E però, la cosa ovviamente
+
+426
+00:31:02,760 --> 00:31:06,610
+è stato un lavoro di due
+weekend sostanzialmente.
+
+427
+00:31:06,680 --> 00:31:11,320
+La cosa che alla fine mi rendevo veramente
+conto è che a un certo punto ero lì,
+
+428
+00:31:11,320 --> 00:31:14,214
+io, ovviamente dovevo
+interagire con la macchina.
+
+429
+00:31:14,214 --> 00:31:18,066
+Io non ho scritto una parola del libro,
+nel senso che ogni parola del libro
+
+430
+00:31:18,066 --> 00:31:20,840
+è generata direttamente
+dall'intelligenza artificiale.
+
+431
+00:31:20,840 --> 00:31:24,360
+Io l'ho diretta,
+non so come definirlo altrimenti,
+
+432
+00:31:24,360 --> 00:31:30,280
+perché poi ovviamente tutte le varie
+particolarità o cose… Non so, per esempio,
+
+433
+00:31:30,280 --> 00:31:34,920
+certi passaggi, davo per scontato,
+per esempio, l'esistenza dei personaggi,
+
+434
+00:31:34,920 --> 00:31:38,675
+quando ovviamente non erano ancora stati
+presentati, quindi dicevo «No, guarda
+
+435
+00:31:38,675 --> 00:31:42,680
+che è la prima volta che si vede, fammi
+almeno la descrizione del personaggio,
+
+436
+00:31:42,680 --> 00:31:47,680
+se no, nessuno capisce cosa succede».
+Ma tante altre piccole cose,
+
+437
+00:31:47,680 --> 00:31:52,080
+anche dialoghi sconnessi a volte,
+perché poi, comunque,
+
+438
+00:31:52,080 --> 00:31:56,560
+sostanzialmente facevo a passaggi,
+ma facevo generare un capitolo alla volta,
+
+439
+00:31:56,560 --> 00:32:00,446
+quindi, comunque generava abbastanza
+testo, e io dovevo, tra l'altro…
+
+440
+00:32:00,446 --> 00:32:04,194
+In questo caso, comunque diventava
+necessario da un certo punto di vista,
+
+441
+00:32:04,194 --> 00:32:07,755
+dovevo leggere i pezzi di libro.
+Quindi, io il libro se sono cento…
+
+442
+00:32:07,755 --> 00:32:12,800
+centottanta pagine, l'avrò riletto
+almeno 3-4 volte in quei 3-4 giorni.
+
+443
+00:32:12,800 --> 00:32:17,050
+Perché comunque prima di approvare
+
+444
+00:32:17,280 --> 00:32:21,840
+il tutto doveva funzionare e così via.
+E devo dire la verità:
+
+445
+00:32:21,840 --> 00:32:26,880
+a un certo punto, proprio avevo gli occhi
+che si incrociavano, come si suol dire,
+
+446
+00:32:26,880 --> 00:32:31,600
+nel senso che è lì proprio la fatica
+fisica, anche di stare attento a quello.
+
+447
+00:32:31,600 --> 00:32:36,640
+Perché poi dici: sullo scritto,
+in particolare, secondo me, dici «Vabbè,
+
+448
+00:32:36,640 --> 00:32:39,680
+non è esattamente quello che…»
+o «Questa cosa qua sì,
+
+449
+00:32:39,680 --> 00:32:43,760
+si poteva dire meglio,
+però mi ci metto a essere così pignolo?».
+
+450
+00:32:43,760 --> 00:32:50,490
+E presumo che un ragionamento simile
+sia comunque esportabile nel codice.
+
+451
+00:32:50,637 --> 00:32:54,643
+La possibilità di ottimizzare il codice
+di rendere anche il codice più pulito,
+
+452
+00:32:54,643 --> 00:33:00,320
+più bello, di anche ottimizzare
+queste architetture software…
+
+453
+00:33:00,320 --> 00:33:03,120
+Ma a volte il sistema funziona,
+
+454
+00:33:03,120 --> 00:33:06,800
+quindi hai quella tentazione,
+non so come spiegarlo diversamente.
+
+455
+00:33:06,800 --> 00:33:10,960
+Sì, no, allora, diciamo
+che almeno per quello che faccio io,
+
+456
+00:33:10,960 --> 00:33:14,480
+adesso non parlo per tutti
+gli sviluppatori del mondo.
+
+457
+00:33:14,480 --> 00:33:16,970
+Tuttavia, per quello che faccio io,
+
+458
+00:33:17,200 --> 00:33:21,890
+l'ottimizzazione,
+la direzione del codice è a monte.
+
+459
+00:33:22,200 --> 00:33:26,200
+Quindi le regole,
+come dire, le preferenze…
+
+460
+00:33:26,200 --> 00:33:30,440
+Perché poi come sviluppatore
+ho comunque delle mie preferenze,
+
+461
+00:33:30,440 --> 00:33:35,000
+voglio che un risultato più
+o meno segua quelle
+
+462
+00:33:35,000 --> 00:33:41,090
+che sono le mie idee di come va scritto
+un codice. Quelle le metti a monte:
+
+463
+00:33:41,400 --> 00:33:46,837
+prima di mettere mano su un progetto, di
+iniziare un progetto, fai un tot di regole
+
+464
+00:33:46,837 --> 00:33:50,843
+che poi possono essere generiche, possono
+essere specifiche per quel progetto.
+
+465
+00:33:50,843 --> 00:33:55,560
+Dipende da tante cose, dal cliente,
+dalla tipologia di progetto, eccetera.
+
+466
+00:33:55,560 --> 00:33:59,320
+Gli dai, io almeno gli do,
+una serie di regole
+
+467
+00:33:59,320 --> 00:34:03,000
+e dico «OK, quando succede questa cosa,
+ti comporti in questo modo».
+
+468
+00:34:03,000 --> 00:34:07,480
+Sono regole molto generiche,
+non sono «Se c'è X, fa' Y»,
+
+469
+00:34:07,480 --> 00:34:13,000
+però sono regole del tipo se non…
+cioè, diciamo, le cose basiche proprio.
+
+470
+00:34:13,000 --> 00:34:17,240
+«Se del codice per fare una certa cosa
+esiste già, non te lo riscrivere da capo»,
+
+471
+00:34:17,240 --> 00:34:21,640
+perché a volte ha questa tendenza a rifare
+e reinventare la ruota ogni volta.
+
+472
+00:34:21,640 --> 00:34:24,520
+Oppure del tipo «Guarda,
+per questo cliente,
+
+473
+00:34:24,520 --> 00:34:29,800
+tutte le verifiche devono essere
+approvate in un certo modo, per cui
+
+474
+00:34:29,800 --> 00:34:35,960
+devono passare attraverso un certo flusso,
+quindi le metti qui, poi fai una cosa lì».
+
+475
+00:34:35,960 --> 00:34:38,920
+Adesso non posso, non uso i tecnicismi,
+
+476
+00:34:38,920 --> 00:34:44,200
+però, per capirci fare in modo
+che sia il codice sia ogni,
+
+477
+00:34:44,200 --> 00:34:49,720
+ogni pezzo di codice unito sia disponibile
+e revisionabile in un secondo momento.
+
+478
+00:34:49,720 --> 00:34:51,650
+Per altri clienti no.
+
+479
+00:34:51,880 --> 00:34:57,800
+Per le mie, per le mie app personali «Vai
+tranquillo, butta dentro». Perché tanto
+
+480
+00:34:57,800 --> 00:35:02,290
+sono le mie app personali, le uso solo io,
+se esplodono, non succede nulla.
+
+481
+00:35:02,360 --> 00:35:08,120
+Quindi, sì, vieni un po' a monte, perché
+se lo fai a valle, non te ne esci più.
+
+482
+00:35:08,120 --> 00:35:12,299
+Anche perché diciamo che sui testi,
+puoi specificare, magari un pezzo,
+
+483
+00:35:12,299 --> 00:35:15,741
+dici «Questa cosa la fai così,
+questa cosa la fai, la cambi», cosa…
+
+484
+00:35:15,741 --> 00:35:17,680
+Sul codice diventa un po'…
+
+485
+00:35:17,680 --> 00:35:22,320
+Sì, perché sono, diciamo, sono dei blocchi
+che devono andare assieme. Quindi,
+
+486
+00:35:22,320 --> 00:35:27,120
+se inizi a spezzare un blocco, poi dopo
+la costruzione viene giù tendenzialmente.
+
+487
+00:35:27,120 --> 00:35:31,520
+Diciamo, lui riesce,
+questi strumenti riescono a seguire tutto.
+
+488
+00:35:31,520 --> 00:35:35,120
+Però, a differenza di un testo
+che magari può essere anche molto grande,
+
+489
+00:35:35,120 --> 00:35:38,720
+ma se io devo cambiare una funzione,
+devo cambiare una riga in una funzione,
+
+490
+00:35:38,720 --> 00:35:42,160
+gli devo dire «A riga 58,
+invece di fare così, fai così»?
+
+491
+00:35:42,160 --> 00:35:46,160
+Lo faccio io. Non serve che gli spiego.
+
+492
+00:35:46,160 --> 00:35:49,520
+Faccio più fatica a spiegarglielo
+che a farlo direttamente.
+
+493
+00:35:49,520 --> 00:35:51,920
+Se poi è qualcosa di grosso, cioè,
+
+494
+00:35:51,920 --> 00:35:57,520
+tipo la logica con la quale ha sviluppato
+dei blocchi di codice, non mi piace,
+
+495
+00:35:57,520 --> 00:36:02,400
+perché lì di solito ho sbagliato io
+perché non sono stato abbastanza…
+
+496
+00:36:02,400 --> 00:36:05,440
+Sì, perché di solito tu fai questa,
+
+497
+00:36:05,440 --> 00:36:10,320
+fai queste cose specificando
+un po' bene i punti chiave prima.
+
+498
+00:36:10,320 --> 00:36:13,509
+Quindi ho sbagliato io,
+oppure non ci ho proprio pensato.
+
+499
+00:36:13,509 --> 00:36:17,360
+Magari a quella cosa mi viene in mente
+dopo perché la vedo dopo leggendola,
+
+500
+00:36:17,360 --> 00:36:20,288
+e a quel punto gli dico «OK,
+no, abbiamo questo problema.
+
+501
+00:36:20,288 --> 00:36:23,040
+Discutiamone su come andrebbe risolto».
+
+502
+00:36:23,040 --> 00:36:27,040
+E nel momento in cui abbiamo deciso
+un'altra strategia, gli dico «OK,
+
+503
+00:36:27,040 --> 00:36:32,960
+rifai tutto da capo». Non sto lì a dargli
+il pezzettino di modifica, sempre
+
+504
+00:36:32,960 --> 00:36:38,320
+perché ritengo che comunque su tante cose,
+onestamente scrive meglio di me.
+
+505
+00:36:38,320 --> 00:36:41,760
+Cioè, il codice, la scrittura
+del codice, la scrive benissimo.
+
+506
+00:36:41,760 --> 00:36:44,880
+Posso stare lì a sindacare
+come scrive il codice?
+
+507
+00:36:44,880 --> 00:36:48,640
+Roberto, tu hai qualcosa da aggiungere?
+Qualche esperienza tua personale?
+
+508
+00:36:48,640 --> 00:36:52,000
+Vi stavo ascoltando, ma praticamente
+le mie esperienze personali
+
+509
+00:36:52,000 --> 00:36:54,400
+sono un bel po' distanti dalle vostre,
+
+510
+00:36:54,400 --> 00:36:58,320
+ma per il semplice fatto che quello
+che faccio io non riguarda il testo.
+
+511
+00:36:58,320 --> 00:37:02,360
+Prima di tutto, almeno in minima
+parte riguarda il testo.
+
+512
+00:37:02,360 --> 00:37:06,554
+Invece per quanto riguarda il resto,
+riguarda immagini e progetti.
+
+513
+00:37:06,554 --> 00:37:08,406
+Quindi, nel momento in cui utilizzo,
+
+514
+00:37:08,406 --> 00:37:13,010
+ad esempio, l'intelligenza artificiale
+per il testo, è chiaro, ma è matematico.
+
+515
+00:37:13,160 --> 00:37:16,120
+Gli chiedo di generare un testo
+che poi che ne so,
+
+516
+00:37:16,120 --> 00:37:21,480
+una breve relazione o una risposta
+di qualche tipo a un mio dubbio, vado
+
+517
+00:37:21,480 --> 00:37:26,200
+sempre a ricontrollare come fate anche
+voi col codice nei vostri esperimenti.
+
+518
+00:37:26,200 --> 00:37:30,920
+Faccio sempre un controllo successivo.
+Quindi da qui arriva sempre un po' la,
+
+519
+00:37:30,920 --> 00:37:34,068
+diciamo, la fatica
+di ricontrollare tutto quanto,
+
+520
+00:37:34,068 --> 00:37:37,612
+perché io personalmente non mi fido
+per niente di quello che mi dice.
+
+521
+00:37:37,612 --> 00:37:42,200
+Mi accelera molti processi, non mi fido
+molto soprattutto sulla parte testuale.
+
+522
+00:37:42,200 --> 00:37:46,092
+Vado sempre a fare una ricerca,
+un controllo e prendo più fonti.
+
+523
+00:37:46,092 --> 00:37:50,148
+Mentre per quanto riguarda i progetti,
+non l'ho fatto io direttamente, ma penso
+
+524
+00:37:50,148 --> 00:37:54,200
+che possa essere interessante per chi
+sta sviluppando questo tipo di cose.
+
+525
+00:37:54,200 --> 00:37:58,680
+Un architetto del MIT ha fatto
+un esperimento recentemente dove ha preso,
+
+526
+00:37:58,680 --> 00:38:03,280
+diciamo, un suo vecchio progetto,
+ha messo all'interno di…
+
+527
+00:38:03,280 --> 00:38:07,080
+ha dato come contesto questo progetto,
+
+528
+00:38:07,080 --> 00:38:11,320
+degli schizzi e, diciamo,
+dei particolari architettonici.
+
+529
+00:38:11,320 --> 00:38:17,160
+E poi gli ha chiesto di rifare
+un progetto su un nuovo schizzo,
+
+530
+00:38:17,160 --> 00:38:21,000
+partendo come base, diciamo, documentale
+di quello che gli aveva fornito.
+
+531
+00:38:21,000 --> 00:38:24,760
+E c'è da dire che nel caso,
+stiamo parlando di Fable,
+
+532
+00:38:24,760 --> 00:38:29,480
+l'ultima versione, ha generato in effetti
+delle tavole di progetto notevoli,
+
+533
+00:38:29,480 --> 00:38:34,520
+considerando che partiamo sempre dal fatto
+che questo architetto non ha aperto,
+
+534
+00:38:34,520 --> 00:38:38,600
+diciamo, un programma di progettazione,
+né CAD né BIM, per intenderci.
+
+535
+00:38:38,600 --> 00:38:44,680
+E si è ritrovato le tavole fatte,
+in pratica, con tanto di particolari,
+
+536
+00:38:44,680 --> 00:38:48,640
+ma appunto perché la situazione
+era abbastanza complicata.
+
+537
+00:38:48,640 --> 00:38:51,826
+Stiamo parlando comunque
+di una costruzione piccola,
+
+538
+00:38:51,826 --> 00:38:55,934
+molto semplice, ma che comunque ha bisogno
+di un controllo, perché a differenza,
+
+539
+00:38:55,934 --> 00:39:01,440
+magari di altre esperienze, bisogna
+sempre ricontrollare quello che viene
+
+540
+00:39:01,440 --> 00:39:04,400
+tirato fuori a livello progettuale
+da un'intelligenza artificiale,
+
+541
+00:39:04,400 --> 00:39:08,240
+per il semplice fatto che la firma,
+nel momento in cui decido di utilizzarlo,
+
+542
+00:39:08,240 --> 00:39:12,040
+è sempre la mia e ci vado poi io di mezzo,
+non l'intelligenza artificiale.
+
+543
+00:39:12,040 --> 00:39:15,520
+Quindi conseguentemente non c'è
+un controllo, ma anche di più.
+
+544
+00:39:15,520 --> 00:39:20,000
+In ogni caso, nell'esperimento
+in questione è stato aggiunto,
+
+545
+00:39:20,000 --> 00:39:23,840
+oltre a un diciamo a questo
+agente di progettazione,
+
+546
+00:39:23,840 --> 00:39:27,920
+un agente di controllo
+che prendeva il, diciamo,
+
+547
+00:39:27,920 --> 00:39:34,160
+il progetto tirato fuori dall'agente
+di progettazione, gli dava un controllo
+
+548
+00:39:34,160 --> 00:39:39,370
+dal punto di vista normativo e diciamo
+di coordinamento tra le varie discipline.
+
+549
+00:39:39,920 --> 00:39:44,080
+Un progetto architettonico prende più
+discipline per chi non lo sapesse,
+
+550
+00:39:44,080 --> 00:39:48,480
+tra cui quello che riguarda in effetti
+l'edilizia, ma anche gli impianti,
+
+551
+00:39:48,480 --> 00:39:51,600
+l'acustica, energetica e via discorrendo.
+
+552
+00:39:51,600 --> 00:39:56,080
+In ogni caso ha fatto questo esperimento
+e in effetti la situazione è migliorata
+
+553
+00:39:56,080 --> 00:40:00,229
+perché generava un file Markdown
+che ridava al progetto…
+
+554
+00:40:00,229 --> 00:40:04,080
+all'agente di progettazione e tirava
+fuori un progetto in effetti corretto.
+
+555
+00:40:04,080 --> 00:40:07,840
+Quindi riusciva a fare almeno un po'
+di correzioni di quelle che servivano.
+
+556
+00:40:07,840 --> 00:40:10,204
+Poi, ovviamente il controllo
+finale ci voleva.
+
+557
+00:40:10,204 --> 00:40:14,160
+Quello che in questo momento gli agenti
+non riescono a fare dal punto di vista
+
+558
+00:40:14,160 --> 00:40:18,765
+progettuale sicuramente è la gestione
+del testo sulle tavole di progetto.
+
+559
+00:40:18,765 --> 00:40:21,795
+Tuttavia, questa qui è
+una questione tendenzialmente umana,
+
+560
+00:40:21,795 --> 00:40:24,720
+per chi disegna tavole tutti i giorni.
+
+561
+00:40:24,720 --> 00:40:28,560
+Qui mi riferisco, ad esempio,
+al nostro Daniele Borghi che è in chat
+
+562
+00:40:28,560 --> 00:40:33,160
+e saluto come assieme al nostro
+grandissimo amico comune,
+
+563
+00:40:33,160 --> 00:40:36,840
+che ci ha unito tutti quanti,
+il nostro Alex Raccuglia.
+
+564
+00:40:36,840 --> 00:40:40,760
+Dicevo, come il nostro Daniele
+Borghi che lui fa il caddista.
+
+565
+00:40:40,760 --> 00:40:42,309
+E insomma, mettere il testo,
+
+566
+00:40:42,309 --> 00:40:46,571
+renderlo leggibile, non è proprio una cosa
+semplice. Ci vuole un po' di esperienza,
+
+567
+00:40:46,571 --> 00:40:50,520
+ma prima o poi arriverà anche lì
+l'intelligenza artificiale. E poi questo
+
+568
+00:40:50,520 --> 00:40:54,440
+qui è diciamo l'esperienza che ho visto
+io dal punto di vista progettuale.
+
+569
+00:40:54,440 --> 00:40:57,880
+Mi ha accelerato molte cose,
+vado sempre comunque a ricontrollare.
+
+570
+00:40:57,880 --> 00:41:01,080
+Ad esempio, quello che può
+essere la gestione di un progetto
+
+571
+00:41:01,080 --> 00:41:05,240
+dal punto di vista economico, nel senso
+che chiedo essenzialmente prima di fare
+
+572
+00:41:05,240 --> 00:41:07,960
+un capitolato specifico di un progetto,
+
+573
+00:41:07,960 --> 00:41:12,370
+e poi dal capitolato passo
+a un altro agente, gli faccio fare la
+
+574
+00:41:13,720 --> 00:41:18,200
+ricerca delle voci economiche
+dei prezzari regionali
+
+575
+00:41:18,200 --> 00:41:22,360
+che ci sono dei lavori pubblici.
+E quindi metto assieme le due cose,
+
+576
+00:41:22,360 --> 00:41:26,120
+tiro fuori un computo metrico
+che alla fine devo sempre controllare
+
+577
+00:41:26,120 --> 00:41:30,840
+perché si fa dei lunghi
+che definire incredibili è dire poco.
+
+578
+00:41:30,840 --> 00:41:35,640
+Quello che possiamo dire sicuramente è
+che nel giro di un annetto è aumentata
+
+579
+00:41:35,640 --> 00:41:39,720
+la capacità dell'intelligenza artificiale,
+perché c'è una comprensione
+
+580
+00:41:39,720 --> 00:41:43,369
+spaziale dell'edificio, cosa
+che fino a poco tempo fa non c'era.
+
+581
+00:41:43,369 --> 00:41:47,271
+Questa è un'altra cosa interessante.
+E invece, un'altra esperienza personale
+
+582
+00:41:47,271 --> 00:41:51,400
+che ho fatto proprio recentemente perché
+devo presentare un progetto al cliente,
+
+583
+00:41:51,400 --> 00:41:55,800
+finalmente non mi sono più sbattuto
+a fare la renderizzazione direttamente,
+
+584
+00:41:55,800 --> 00:42:00,680
+cioè impostando luci, materiali e via
+discorrendo, cercare tutto il contesto.
+
+585
+00:42:00,680 --> 00:42:05,480
+Io, essenzialmente, lavorando con software
+di progettazione architettonica
+
+586
+00:42:05,480 --> 00:42:09,480
+BIM tridimensionali, il modello
+tridimensionale, ce l'avevo già fatto.
+
+587
+00:42:09,480 --> 00:42:12,767
+Ho impostato una vista del modello
+tridimensionale dall'esterno,
+
+588
+00:42:12,767 --> 00:42:16,875
+e quello lì è stata la base a cui ho dato
+all'intelligenza artificiale di creare
+
+589
+00:42:16,875 --> 00:42:22,160
+tutto il resto, che era il contorno
+e migliorare i riflessi e via discorrendo.
+
+590
+00:42:22,160 --> 00:42:24,960
+Il risultato è stato
+molto buono, secondo me.
+
+591
+00:42:24,960 --> 00:42:28,160
+È molto migliorato anche
+sotto questo punto di vista.
+
+592
+00:42:28,160 --> 00:42:32,720
+È una cosa interessante,
+però, che oltre alla fatica
+
+593
+00:42:32,720 --> 00:42:37,120
+che spreco, anche in questo caso,
+perché comunque bisogna sempre controllare
+
+594
+00:42:37,120 --> 00:42:41,723
+che l'immagine sia dal punto
+di vista architettonico realizzabile,
+
+595
+00:42:41,723 --> 00:42:45,317
+perché ricordiamo che l'intelligenza
+artificiale vive in un mondo suo,
+
+596
+00:42:45,317 --> 00:42:47,680
+dove non ci sono essenzialmente regole
+
+597
+00:42:47,680 --> 00:42:51,920
+che riguardano la costruzione
+di un edificio, oppure capire
+
+598
+00:42:51,920 --> 00:42:56,240
+se quella cosa sta in piedi o no, ci vuole
+in effetti un po' di tecnica dietro.
+
+599
+00:42:56,240 --> 00:43:00,720
+Ma al di là di questo, una cosa che io
+continuo a sottolineare è che l'ulteriore
+
+600
+00:43:00,720 --> 00:43:05,200
+fatica che mi viene, che io per fortuna
+sono poco soggetto a questo,
+
+601
+00:43:05,200 --> 00:43:08,240
+però io dovessi pagare un abbonamento,
+
+602
+00:43:08,240 --> 00:43:14,490
+l'ulteriore fatica che mi verrebbe
+da pensare è la possibilità, appunto,
+
+603
+00:43:14,880 --> 00:43:18,960
+che hanno queste, diciamo, questi
+giganti dell'intelligenza artificiale,
+
+604
+00:43:18,960 --> 00:43:24,720
+di cambiarti il modello da sotto i piedi,
+e tu non sai neanche chi ringraziare
+
+605
+00:43:24,720 --> 00:43:29,040
+e come intervenire. Perché io non so
+se a voi è capitato, però sicuramente io
+
+606
+00:43:29,040 --> 00:43:33,440
+che non utilizzo modelli a pagamento,
+ho visto che, ad esempio,
+
+607
+00:43:33,440 --> 00:43:37,606
+Gemini è passato dall'inizio,
+che dal punto di vista sperimentale,
+
+608
+00:43:37,606 --> 00:43:41,354
+si poteva decidere non solo il modello,
+ma anche le capacità del modello.
+
+609
+00:43:41,354 --> 00:43:45,040
+Poi è passato a farti decidere
+semplicemente le capacità del modello,
+
+610
+00:43:45,040 --> 00:43:48,477
+cioè se può pensare più o meno
+intensamente, per intenderci.
+
+611
+00:43:48,477 --> 00:43:52,483
+E adesso, recentemente, questo qui,
+diciamo che nel giro di due mesi, possiamo
+
+612
+00:43:52,483 --> 00:43:57,880
+dire una cosa del genere, è passato a dire
+che lo decide lui cosa può servire a te.
+
+613
+00:43:57,880 --> 00:44:02,120
+E questo per me, perché in realtà,
+io non pago niente, è giusto che sia così,
+
+614
+00:44:02,120 --> 00:44:07,400
+però, ho visto anche che in certi casi
+sono stati anche ridefiniti i prezzi
+
+615
+00:44:07,400 --> 00:44:10,360
+e quindi non si riesce
+neanche obiettivamente
+
+616
+00:44:10,360 --> 00:44:14,040
+a trovare la giusta quadra per quanto
+riguarda il pagamento dei token.
+
+617
+00:44:14,040 --> 00:44:18,600
+E un'altra cosa che continuo a dire.
+Ti cambiano i modelli da sotto il tavolo.
+
+618
+00:44:18,600 --> 00:44:23,400
+Tu non sai se diciamo il workflow,
+il lavoro che hai fatto,
+
+619
+00:44:23,400 --> 00:44:26,440
+il progetto che hai fatto,
+oppure il codice che hai fatto,
+
+620
+00:44:26,440 --> 00:44:30,440
+è uguale a quello che hai fatto,
+magari il giorno prima,
+
+621
+00:44:30,440 --> 00:44:35,160
+perché il giorno dopo ti trovi un modello
+diverso che ti hanno infilato così,
+
+622
+00:44:35,160 --> 00:44:38,920
+senza neanche avvertirti e chiederti
+neanche la possibilità di farlo.
+
+623
+00:44:38,920 --> 00:44:43,640
+E quindi tu magari non te ne accorgi
+e parti e hai delle diverse risposte
+
+624
+00:44:43,640 --> 00:44:47,240
+e devi anche ricalibrare
+il tuo comportamento
+
+625
+00:44:47,240 --> 00:44:51,320
+con l'intelligenza artificiale,
+non solo come controllo successivo,
+
+626
+00:44:51,320 --> 00:44:54,760
+ma anche dal punto di vista di quello
+che riesce a tirare fuori.
+
+627
+00:44:54,760 --> 00:44:58,520
+Sicuramente dal punto di vista
+mio personale e professionale,
+
+628
+00:44:58,520 --> 00:45:02,920
+devo dire che la professione
+sta cambiando davvero tanto,
+
+629
+00:45:02,920 --> 00:45:09,160
+per il semplice fatto che stiamo
+passando da qualcosa che era un,
+
+630
+00:45:09,160 --> 00:45:12,040
+tra virgolette, semplice progettista,
+
+631
+00:45:12,040 --> 00:45:17,010
+invece a qualcosa di un po' più complesso
+dal punto di vista mentale e che comunque,
+
+632
+00:45:17,240 --> 00:45:20,120
+ribadisco, spesso e volentieri
+all'università non viene
+
+633
+00:45:20,120 --> 00:45:24,760
+neanche insegnato, che è quella della
+coordinazione tra le varie discipline,
+
+634
+00:45:24,760 --> 00:45:29,080
+in questo caso il coordinamento,
+anche con un'intelligenza artificiale
+
+635
+00:45:29,080 --> 00:45:33,240
+e quello che gli si vuole far fare,
+e soprattutto la supervisione.
+
+636
+00:45:33,240 --> 00:45:37,720
+Supervisione che deriva anche da una serie
+di anni che magari uno deve avere sulle
+
+637
+00:45:37,720 --> 00:45:41,400
+spalle per riuscire a capire quello
+che ha davanti agli occhi.
+
+638
+00:45:41,400 --> 00:45:47,614
+E qui si sta profilando tutta una serie
+diciamo di figure nuove, secondo me,
+
+639
+00:45:47,614 --> 00:45:51,106
+all'interno del mondo del lavoro
+e penso di parlare in modo generale
+
+640
+00:45:51,106 --> 00:45:55,760
+in questo senso, non solo nel mio mondo di
+architetto. Io le chiamo le figure ponte.
+
+641
+00:45:55,760 --> 00:46:01,600
+Sono quelle figure che riescono a far
+dialogare due silos un po' diversi
+
+642
+00:46:01,600 --> 00:46:06,080
+e distaccati. Nella fattispecie,
+faccio un esempio banale, che può
+
+643
+00:46:06,080 --> 00:46:10,880
+essere ad esempio la normativa e quello
+che può essere l'intelligenza artificiale.
+
+644
+00:46:10,880 --> 00:46:14,960
+Quindi bisogna diventare un po'
+più obliqui, bisogna avere anche
+
+645
+00:46:14,960 --> 00:46:20,080
+un po' di pensiero laterale
+e soprattutto tantissimo spirito critico,
+
+646
+00:46:20,080 --> 00:46:24,584
+che è difficile, secondo me,
+anche cercare di rendersi
+
+647
+00:46:24,584 --> 00:46:28,640
+conto di quali sono gli errori che vengono
+fatti dall'intelligenza artificiale.
+
+648
+00:46:28,640 --> 00:46:34,240
+In più, e qui vado a chiudere, diciamo
+la mia esperienza personale, è una cosa
+
+649
+00:46:34,240 --> 00:46:38,348
+che continuo a riscontrare, soprattutto
+quelle persone che iniziano a utilizzare
+
+650
+00:46:38,348 --> 00:46:42,400
+l'intelligenza artificiale non si rendono
+conto di quello che hanno sotto le mani,
+
+651
+00:46:42,400 --> 00:46:47,440
+e che probabilmente è molto
+più pericolosa una risposta
+
+652
+00:46:47,440 --> 00:46:52,560
+che ti sembra giusta piuttosto che una
+risposta che vedi subito sbagliata,
+
+653
+00:46:52,560 --> 00:46:57,200
+per il semplice fatto che se quella
+risposta che pensi sia giusta,
+
+654
+00:46:57,200 --> 00:47:01,440
+ma in realtà ha degli errori, questi
+te li porti avanti per tutto il lavoro
+
+655
+00:47:01,440 --> 00:47:05,360
+che stai facendo. Quindi il senso
+critico e la capacità di riuscire
+
+656
+00:47:05,360 --> 00:47:10,090
+a capire dove sono i problemi sta
+diventando veramente qualcosa di,
+
+657
+00:47:10,640 --> 00:47:15,760
+chiamiamolo così, una skill che noi
+umani dobbiamo mettere per riuscire
+
+658
+00:47:15,760 --> 00:47:20,480
+a controllare le skill che ci sono invece
+all'interno dell'intelligenza artificiale.
+
+659
+00:47:20,480 --> 00:47:25,080
+Assolutamente sì, guarda, ti dico che
+quello che hai detto ti confermo tutto.
+
+660
+00:47:25,080 --> 00:47:28,320
+Tutto. Adesso ti riconfermo
+uno step alla volta.
+
+661
+00:47:28,320 --> 00:47:33,160
+Tuttavia, quello che hai appena detto
+sul fatto che una risposta verosimile
+
+662
+00:47:33,160 --> 00:47:38,690
+è più difficile da scovare rispetto
+a una risposta palesemente sbagliata,
+
+663
+00:47:38,920 --> 00:47:43,000
+penso sia gran parte dell'AI fatigue,
+
+664
+00:47:43,000 --> 00:47:49,970
+perché trovare l'errore,
+trovare il problema in una risposta,
+
+665
+00:47:50,360 --> 00:47:54,200
+in un qualcosa che poi diciamo
+risposta perché si dice risposta,
+
+666
+00:47:54,200 --> 00:47:58,920
+ma in un prodotto che sembra molto, molto,
+
+667
+00:47:58,920 --> 00:48:05,000
+molto attendibile, ma in realtà non lo è,
+è un bello sforzo cognitivo, secondo me.
+
+668
+00:48:05,000 --> 00:48:07,890
+Il famoso ago nel pagliaio. Esatto.
+
+669
+00:48:08,600 --> 00:48:14,610
+E in più ti dico, tra quello che tu
+stavi dicendo sul fatto che è difficile
+
+670
+00:48:14,840 --> 00:48:18,520
+orchestrare questi sistemi, perché
+sono anche in fortissima evoluzione,
+
+671
+00:48:18,520 --> 00:48:23,960
+perché sono in fortissima evoluzione,
+veramente è una corsa come
+
+672
+00:48:23,960 --> 00:48:28,680
+se ne sono viste poche negli
+ultimi non so quanti anni,
+
+673
+00:48:28,680 --> 00:48:33,320
+c'è un problema che molti ti diranno «No,
+non è vero, è una tua impressione».
+
+674
+00:48:33,320 --> 00:48:39,170
+Cioè, mi diranno «È una tua impressione».
+Non lo confermeranno mai, oppure si sa.
+
+675
+00:48:39,480 --> 00:48:46,360
+I modelli, anche se non cambiano, cioè
+se non cambia formalmente il modello,
+
+676
+00:48:46,360 --> 00:48:51,400
+non cambia l'harness che sarebbe tipo
+il software intorno che ti permette
+
+677
+00:48:51,400 --> 00:48:55,400
+di scegliere l'effort piuttosto
+che quale modello usare, eccetera.
+
+678
+00:48:55,400 --> 00:49:00,610
+Io ti… sono sicuro e me ne assumo la
+responsabilità di quello che sto dicendo,
+
+679
+00:49:00,680 --> 00:49:05,560
+che poco prima che sta
+per uscire una famiglia,
+
+680
+00:49:05,560 --> 00:49:11,330
+una serie di modelli nuovi,
+il modello attuale si instupidisce.
+
+681
+00:49:12,920 --> 00:49:16,160
+Sembra una battuta, ma è così.
+
+682
+00:49:16,160 --> 00:49:21,450
+Cioè il modello, che io lo uso
+tanto tanto, quindi me ne accorgo,
+
+683
+00:49:21,760 --> 00:49:27,120
+per due o tre giorni, quattro giorni,
+una settimana, non funziona più bene.
+
+684
+00:49:27,120 --> 00:49:33,040
+Non è più, diciamo, intuitivo, perspicace
+o roba del genere rispetto a prima.
+
+685
+00:49:33,040 --> 00:49:38,240
+Magicamente la settimana dopo
+«Annunciamo Opus 5.5» e voilà.
+
+686
+00:49:38,240 --> 00:49:43,680
+Io credo sia insomma, non solo io
+lo credo, insomma, ci sono queste voci.
+
+687
+00:49:43,680 --> 00:49:49,157
+È un modo per farti percepire il balzo
+in avanti maggiore tra una fami…
+
+688
+00:49:49,157 --> 00:49:54,000
+diciamo, tra una generazione
+e l'altra di questi di questi sistemi.
+
+689
+00:49:54,000 --> 00:49:57,840
+Però, a te che ci stai lavorando,
+è, insomma… avere…
+
+690
+00:49:57,840 --> 00:50:02,320
+Fastidioso. Esatto. Improvvisamente… Sì,
+avere improvvisamente il tuo assistente
+
+691
+00:50:02,320 --> 00:50:05,680
+che si instupidisce
+per dieci giorni non è bello.
+
+692
+00:50:05,680 --> 00:50:09,040
+Insomma, ti crea una serie di problemi.
+
+693
+00:50:09,040 --> 00:50:14,160
+Non so più dove l'ho sentito,
+ma uno dei dubbi che molti si pongono è
+
+694
+00:50:14,160 --> 00:50:17,850
+che spesso e volentieri facciano
+dei lavori di quantizzazione
+
+695
+00:50:18,160 --> 00:50:21,520
+sotto la scocca, perché ovviamente
+tu non sai cosa ti servono.
+
+696
+00:50:21,520 --> 00:50:26,000
+Quello che ti servono, diciamo,
+quale modello e come te lo servono,
+
+697
+00:50:26,000 --> 00:50:29,280
+cioè con che caratteristiche.
+Quantizzando molto,
+
+698
+00:50:29,280 --> 00:50:33,251
+che vuol dire poi risparmiare, diciamo,
+potenza di calcolo sostanzialmente.
+
+699
+00:50:33,251 --> 00:50:36,589
+Perché alla fine, se un modello
+è quantizzato occupa meno spazio,
+
+700
+00:50:36,589 --> 00:50:40,377
+quindi diciamo ti consumano
+meno potenza di calcolo.
+
+701
+00:50:40,377 --> 00:50:43,767
+Mettiamolo in questi termini,
+anche se un po' riduttiva come cosa,
+
+702
+00:50:43,767 --> 00:50:46,080
+effettivamente,
+effettivamente è un problema.
+
+703
+00:50:46,080 --> 00:50:50,360
+È il routing, cioè quello
+che sostanzialmente OpenAI,
+
+704
+00:50:50,360 --> 00:50:55,600
+Anthropic e così via, sanno loro qual
+è il modello giusto per la tua domanda.
+
+705
+00:50:55,600 --> 00:50:59,600
+Perché questo è poi più o meno
+il concetto, e ovviamente cercano anche
+
+706
+00:50:59,600 --> 00:51:05,240
+di risparmiare sull'utilizzo
+dell'intelligenza artificiale.
+
+707
+00:51:05,240 --> 00:51:09,080
+Che in parte forse è anche giusto.
+Nel senso, se gli devo chiedere «Mi dai
+
+708
+00:51:09,080 --> 00:51:13,720
+la ricetta della carbonara?», non è
+che serve Astra o Fable per averla,
+
+709
+00:51:13,720 --> 00:51:16,600
+mettiamola in questi termini.
+Quando invece,
+
+710
+00:51:16,600 --> 00:51:21,570
+se devo chiedere delle progettazioni
+di lungo respiro invece forse sono utili.
+
+711
+00:51:21,960 --> 00:51:27,090
+Quindi forse da una parte il solito
+discorso dell'utonto, ma dall'altra,
+
+712
+00:51:27,480 --> 00:51:33,080
+appunto, a pensare male si fa peccato,
+ma a volte ci si becca.
+
+713
+00:51:33,080 --> 00:51:38,040
+Secondo me, sono tutti alla ricerca
+di un'ottimizzazione da una parte,
+
+714
+00:51:38,040 --> 00:51:42,760
+e dall'altra, oggettivamente la…
+la più brutta di questi sistemi…
+
+715
+00:51:42,760 --> 00:51:47,650
+Uno dei motivi per cui io sto cercando
+comunque di andare spendendo una follia
+
+716
+00:51:47,960 --> 00:51:50,280
+sull'intelligenza artificiale locale,
+
+717
+00:51:50,280 --> 00:51:54,370
+tra virgolette, mia,
+è proprio quello che c'è sotto.
+
+718
+00:51:54,600 --> 00:52:00,210
+Ogni tre per due ti cambiano le carte
+in tavola, e tra l'altro lo possono fare
+
+719
+00:52:00,680 --> 00:52:05,000
+praticamente indenni a qualunque cosa.
+È un po' come gli spacciatori.
+
+720
+00:52:05,000 --> 00:52:08,120
+Oggi la caramella ti costa un euro.
+
+721
+00:52:08,120 --> 00:52:12,920
+Ah no, mi dispiace, la caramella
+adesso costa 10, la vuoi o non la vuoi?
+
+722
+00:52:12,920 --> 00:52:17,560
+Ma in realtà, loro non giocano neanche
+sul prezzo vero e proprio, perché tanto,
+
+723
+00:52:17,560 --> 00:52:22,680
+alla fine questi non so se sono veramente
+saliti, magari gli abbonamenti più
+
+724
+00:52:22,680 --> 00:52:27,240
+bassi da 20 dollari circa,
+forse un dollaro o più così.
+
+725
+00:52:27,240 --> 00:52:32,040
+Tuttavia, quello che fanno è tirare
+piano piano, tirano fuori funzionalità,
+
+726
+00:52:32,040 --> 00:52:37,400
+cioè alle nuove magari non puoi accedere.
+Pensa ai nuovi modelli di frontiera.
+
+727
+00:52:37,400 --> 00:52:41,070
+Sì, sì. Per esempio, io a Fable
+non ho accesso perché ho quello da venti.
+
+728
+00:52:41,070 --> 00:52:45,280
+Esatto, quindi non li puoi usare. Quindi,
+già, diciamo, non ti cambiano il prezzo,
+
+729
+00:52:45,280 --> 00:52:49,370
+ma ti spingono,
+ti diminuiscono il prodotto.
+
+730
+00:52:50,480 --> 00:52:56,960
+Poi non essendoci trasparenza, tu non puoi
+sapere quanti token stai utilizzando,
+
+731
+00:52:56,960 --> 00:53:00,160
+hai a disposizione. Sì,
+ti danno queste percentuali,
+
+732
+00:53:00,160 --> 00:53:05,360
+ma alla fine ti devi fare un calcolo
+inverso per cercare di capire, eccetera.
+
+733
+00:53:05,360 --> 00:53:09,680
+Ma se in un momento tu stai usando
+un modello, e loro improvvisamente
+
+734
+00:53:09,680 --> 00:53:13,120
+te lo quantizzano e te lo depotenziano,
+e quindi spendono di meno,
+
+735
+00:53:13,120 --> 00:53:16,880
+e tu paghi lo stesso numero di token,
+e quello di fatto stai pagando,
+
+736
+00:53:16,880 --> 00:53:20,890
+tra virgolette, di più,
+senza saperlo neanche.
+
+737
+00:53:21,040 --> 00:53:25,360
+Te ne devi pure rendere conto.
+Che non è banalissimo. Tra l'altro,
+
+738
+00:53:25,360 --> 00:53:29,360
+capire che stai usando un modello
+fortemente quantizzato all'improvviso.
+
+739
+00:53:29,360 --> 00:53:33,920
+Il fatto che tu stia,
+stia passando al locale per questo motivo,
+
+740
+00:53:33,920 --> 00:53:36,010
+io te lo invidio molto.
+
+741
+00:53:36,480 --> 00:53:40,800
+E non solo. Io ho l'altro
+ulteriore grosso problema.
+
+742
+00:53:40,800 --> 00:53:43,920
+Se voglio utilizzare
+i documenti dei clienti,
+
+743
+00:53:43,920 --> 00:53:48,880
+o faccio un'opera infinita
+di anonimizzazione con rischi notevoli,
+
+744
+00:53:48,880 --> 00:53:54,170
+oppure purtroppo io devo gestirmi
+in casa l'intelligenza artificiale.
+
+745
+00:53:54,720 --> 00:53:59,680
+Oggi a livello di costo token macchina,
+diciamo, l'intelligenza locale è buona.
+
+746
+00:53:59,680 --> 00:54:04,080
+Diciamo, non è vantaggiosa a livello
+di quanto ti costa oggi un token,
+
+747
+00:54:04,080 --> 00:54:07,680
+anche di quelli più costosi,
+mettiamola così. Purtroppo invece
+
+748
+00:54:07,680 --> 00:54:13,280
+ci sono situazioni effettivamente dove
+appunto in programmazione, per esempio,
+
+749
+00:54:13,280 --> 00:54:17,840
+codebase, che non deve uscire perché
+ha delle caratteristiche specifiche.
+
+750
+00:54:17,840 --> 00:54:21,360
+O c'è dentro il know-how
+che il cliente non vuole far uscire.
+
+751
+00:54:21,360 --> 00:54:26,320
+Infatti, lì è proprio un taglio netto.
+Praticamente quando mi capita,
+
+752
+00:54:26,320 --> 00:54:31,320
+per mia fortuna, devo dire, non mi capita
+spessissimo, ma quando mi capita,
+
+753
+00:54:31,320 --> 00:54:36,760
+le alternative sono semplicemente
+o il cliente ha il suo sistema,
+
+754
+00:54:36,760 --> 00:54:42,850
+e a quel punto affari suoi a chi ha voluto
+delegare questa cosa, Microsoft, Amazon.
+
+755
+00:54:42,920 --> 00:54:47,810
+Insomma, vedono loro a quale
+provider, spacciatori…
+
+756
+00:54:48,200 --> 00:54:53,160
+E allora io uso semplicemente
+il loro sistema. Oppure non lo uso.
+
+757
+00:54:53,160 --> 00:54:56,040
+Oppure lo uso in modo
+molto pacchettizzato,
+
+758
+00:54:56,040 --> 00:55:01,160
+nel senso che a limitare fortissimamente
+dove può leggere e dove no.
+
+759
+00:55:01,160 --> 00:55:08,160
+E sono casi nei quali, onestamente,
+tornando all'argomento della puntata,
+
+760
+00:55:08,200 --> 00:55:13,480
+devo dire che la fatica rispetto
+alle AI la sento pochissimo,
+
+761
+00:55:13,480 --> 00:55:17,810
+ma sento la fatica, quella vecchia,
+quella di dover fare, di dover fare,
+
+762
+00:55:18,200 --> 00:55:22,680
+di avere proprio una tabella di marcia
+che è di un altro pianeta.
+
+763
+00:55:22,680 --> 00:55:26,120
+Perché poi effettivamente ormai
+tutti usano questi strumenti.
+
+764
+00:55:26,120 --> 00:55:29,400
+Se tu inizi a non usarli, non dico
+che sei indietro, ma comunque
+
+765
+00:55:29,400 --> 00:55:33,010
+non riesci a svolgere più il lavoro
+che è considerato normale, tra virgolette.
+
+766
+00:55:33,010 --> 00:55:37,315
+Esatto, sì, proprio perché è cambiato
+il concetto di normale. Io ho un cliente
+
+767
+00:55:37,315 --> 00:55:39,885
+su cui non posso usare
+l'intelligenza artificiale,
+
+768
+00:55:39,885 --> 00:55:44,520
+faccio il lavoro come
+lo facevo nel 2021, tutt'oggi.
+
+769
+00:55:44,520 --> 00:55:47,480
+Diciamo, hai la sensazione…
+Devo essere onesto.
+
+770
+00:55:47,480 --> 00:55:51,960
+Nessuno mi viene a dire «Sei lento»,
+però tu hai la sensazione di dire «OK,
+
+771
+00:55:51,960 --> 00:55:56,280
+ma io di là sull'altro cliente
+ho sviluppato un sistema di accesso,
+
+772
+00:55:56,280 --> 00:56:01,480
+un modulo nuovo, una reportistica,
+tutto questa settimana.
+
+773
+00:56:01,480 --> 00:56:06,206
+Su quest'altro cliente in una settimana ho
+fatto la paginetta, il form…» Eh, capito?
+
+774
+00:56:06,206 --> 00:56:09,954
+Hai quella sensazione… Mi sono mosso
+di un millimetro. Però, se ci pensi,
+
+775
+00:56:09,954 --> 00:56:14,200
+nel 2021 era esattamente quello
+che facevi… era la normalità.
+
+776
+00:56:14,200 --> 00:56:17,690
+Adesso, adesso è sentirsi veramente
+
+777
+00:56:18,320 --> 00:56:23,930
+con le mani legate dietro la schiena,
+perché non hai, non puoi…
+
+778
+00:56:24,240 --> 00:56:28,560
+In mezz'ora è quella cosa che invece su
+quel cliente magari fai in una settimana.
+
+779
+00:56:28,560 --> 00:56:32,320
+Ultimissima cosa che secondo
+me è tangenziale al problema
+
+780
+00:56:32,320 --> 00:56:34,000
+che stiamo affrontando.
+
+781
+00:56:34,000 --> 00:56:38,000
+C'è anche l'altro problema grossissimo,
+cioè che adesso con questi strumenti
+
+782
+00:56:38,000 --> 00:56:42,720
+che riescono a fare così tanto,
+devi anche trattenerti dal fare.
+
+783
+00:56:42,720 --> 00:56:49,500
+Nel senso, appunto, in uno, due weekend
+ho scritto un libro e potrei mettermi…
+
+784
+00:56:49,500 --> 00:56:53,300
+e volendo, se ne avessi la voglia,
+diciamo, probabilmente in una settimana
+
+785
+00:56:53,300 --> 00:56:56,810
+riesco a scriverne non so quanti.
+Non so se mi spiego.
+
+786
+00:56:57,120 --> 00:57:02,720
+A un certo punto devo decidere cosa
+è possibile fare, e soprattutto
+
+787
+00:57:02,720 --> 00:57:07,760
+anche lì nell'ipotesi di stare sempre
+concentrato per lunghi periodi di tempo,
+
+788
+00:57:07,760 --> 00:57:11,124
+fare anche fatica, teoricamente,
+hai sempre anche questa voglia
+
+789
+00:57:11,124 --> 00:57:14,719
+di dire «Ma potrei fare anche questo».
+E questo è comunque una fatica,
+
+790
+00:57:14,719 --> 00:57:18,160
+perché alla fine, per fare poi tutto,
+non hai fisicamente il tempo,
+
+791
+00:57:18,160 --> 00:57:24,128
+la concentrazione mentale, le capacità
+di stare davanti a un computer così tanto.
+
+792
+00:57:24,128 --> 00:57:27,722
+A volte io proprio, veramente mi rendo
+conto di non capire più niente.
+
+793
+00:57:27,920 --> 00:57:30,090
+Forse sono io molto limitato.
+
+794
+00:57:30,640 --> 00:57:33,840
+Ma a volte fai sessioni
+di 12 ore in una giornata.
+
+795
+00:57:33,840 --> 00:57:34,970
+Guarda, io
+
+796
+00:57:36,320 --> 00:57:40,720
+amo dire che questi…
+In questo momento questi LLM
+
+797
+00:57:40,720 --> 00:57:45,370
+sono contemporaneamente
+troppo veloci e troppo lenti.
+
+798
+00:57:45,440 --> 00:57:50,800
+Nel senso che sono troppo veloci
+perché hanno spostato, secondo me,
+
+799
+00:57:50,800 --> 00:57:56,240
+quello che prima era un «Ci devo pensare
+bene a fare questa cosa perché mi cuberà
+
+800
+00:57:56,240 --> 00:58:01,160
+un sacco di fatica e di tempo, e quindi
+devo scegliere se farla o non farla».
+
+801
+00:58:01,160 --> 00:58:06,200
+Adesso è «Proviamo a fare un prototipo.
+Se mi piace, vado avanti».
+
+802
+00:58:06,200 --> 00:58:10,760
+Tanto ci metto meno tempo
+a realizzarlo con un LLM piuttosto
+
+803
+00:58:10,760 --> 00:58:15,160
+che a pensare a tutti i dettagli,
+come viene, eccetera.
+
+804
+00:58:15,160 --> 00:58:18,600
+E contemporaneamente sono anche
+troppo lenti, e questa è una cosa
+
+805
+00:58:18,600 --> 00:58:22,840
+che mi fa mi fa impazzire.
+Sono troppo lenti perché in quei 20
+
+806
+00:58:22,840 --> 00:58:27,720
+minuti in cui ti realizza
+praticamente un software da zero,
+
+807
+00:58:27,720 --> 00:58:33,560
+tu hai un tempo in cui sei
+letteralmente fermo a pensare.
+
+808
+00:58:33,560 --> 00:58:35,960
+Ti vengono altre 270 idee
+
+809
+00:58:35,960 --> 00:58:41,000
+che probabilmente sono 269
+cazzate e un'idea decente,
+
+810
+00:58:41,000 --> 00:58:47,410
+ma contemporaneamente puoi aprire un'altra
+sessione e partire con la prima delle 269.
+
+811
+00:58:47,720 --> 00:58:52,760
+Per cui sono troppo veloci
+e quindi ti permettono di fare troppo
+
+812
+00:58:52,760 --> 00:58:56,440
+e quindi fai un sacco di spreco.
+Ma dall'altro lato,
+
+813
+00:58:56,440 --> 00:59:01,320
+sono abbastanza lenti da darti il tempo di
+stare lì a pensare a cosa vorresti fare,
+
+814
+00:59:01,320 --> 00:59:05,240
+a cosa potresti fare, a come potresti
+estendere la determinata cosa.
+
+815
+00:59:05,240 --> 00:59:07,000
+E quindi ti creano questo…
+
+816
+00:59:07,000 --> 00:59:11,320
+questa, secondo me, è grande AI
+fatigue, perché tu non smetti…
+
+817
+00:59:11,320 --> 00:59:13,960
+il cervello tuo non si spegne mai.
+
+818
+00:59:13,960 --> 00:59:19,240
+E passati quei 20 minuti si riaggancia
+un'altra volta all'argomento di prima,
+
+819
+00:59:19,240 --> 00:59:22,520
+fai un altro prompt,
+fai dei test, fai un altro prompt,
+
+820
+00:59:22,520 --> 00:59:26,920
+ripartono altri 10 minuti di elaborazione
+e tu di nuovo ti sposti su altre idee.
+
+821
+00:59:26,920 --> 00:59:32,680
+Questo context switch continuo e queste
+immense possibilità che si aprono e là,
+
+822
+00:59:32,680 --> 00:59:36,760
+almeno a me, mi distrugge proprio.
+Anche perché poi spesso e volentieri…
+
+823
+00:59:36,760 --> 00:59:39,547
+Casomai ti dici «Vabbè,
+allora apro un'altra chat
+
+824
+00:59:39,547 --> 00:59:44,410
+e intanto ragiono anche su quella cosa
+lì». Che è il peggio, come si suol dire.
+
+825
+00:59:44,800 --> 00:59:49,049
+Io mi sono… a volte mi sono trovato
+con quattro sessioni, con i due monitor,
+
+826
+00:59:49,049 --> 00:59:52,951
+tagliati, diciamo, spezzati a metà
+e quattro sessioni che andavano. E dicevo
+
+827
+00:59:52,951 --> 00:59:57,360
+alla prima «Tu fai questo», poi partiva,
+alla seconda «Tu fai questo», poi partiva.
+
+828
+00:59:57,360 --> 01:00:00,080
+E arrivato alla quarta,
+che davo il prompt,
+
+829
+01:00:00,080 --> 01:00:04,320
+la prima aveva finito
+per cui io tornavo, capito?
+
+830
+01:00:04,320 --> 01:00:08,490
+Io in questo modo, se attacco alle nove,
+
+831
+01:00:09,040 --> 01:00:13,840
+a mezzogiorno sono cotto. Cioè
+veramente non riesco a fare più nulla.
+
+832
+01:00:13,840 --> 01:00:17,440
+Ti ci metti pure a lavorare il pomeriggio,
+ma concentrazione zero.
+
+833
+01:00:17,440 --> 01:00:21,840
+E mi accorgo pure,
+sempre parlando di AI fatigue,
+
+834
+01:00:21,840 --> 01:00:27,930
+che quando ho finito le energie mentali,
+tendo ad allentare il controllo.
+
+835
+01:00:28,080 --> 01:00:29,770
+Sì, perché sei stanco.
+
+836
+01:00:29,920 --> 01:00:33,200
+Sono stanco,
+non riesco a leggere un'intera,
+
+837
+01:00:33,200 --> 01:00:36,160
+un'intera risposta
+o a verificare per bene tutto,
+
+838
+01:00:36,160 --> 01:00:40,560
+e a un certo punto comincia quella
+cosa di dire «Vabbè, vai avanti,
+
+839
+01:00:40,560 --> 01:00:44,320
+vabbè, va bene così, non c'è bisogno
+che controllo proprio tutto».
+
+840
+01:00:44,320 --> 01:00:48,000
+E questo secondo me è proprio
+il sintomo della fatica
+
+841
+01:00:48,000 --> 01:00:52,560
+che poi vai a pagare oltretutto,
+perché vabbè, è sempre il solito discorso.
+
+842
+01:00:52,560 --> 01:00:56,960
+Finché sono progetti personali,
+dici «Vabbè, alla peggio ci ripenso
+
+843
+01:00:56,960 --> 01:01:01,520
+domani eventualmente»,
+ma se invece sono progetti per clienti,
+
+844
+01:01:01,520 --> 01:01:05,290
+iniziamo ad entrare
+in un territorio molto più spinoso.
+
+845
+01:01:05,403 --> 01:01:08,997
+Sì, infatti, sui clienti mi devo fermare,
+sui clienti mi devo fermare,
+
+846
+01:01:08,997 --> 01:01:13,763
+ma sulle cose mie personali, mi accorgo,
+però, che a volte vado avanti,
+
+847
+01:01:13,763 --> 01:01:17,357
+dico «Vabbè, chi se ne frega»,
+però ci devo rilavorare il giorno dopo.
+
+848
+01:01:17,357 --> 01:01:21,360
+Quindi di fatto, è comunque tempo sprecato
+e comunque fatica mia mentale,
+
+849
+01:01:21,360 --> 01:01:23,840
+che è andata letteralmente buttata via.
+
+850
+01:01:23,840 --> 01:01:26,960
+Diciamo, questa cosa bisogna
+imparare a disciplinarla,
+
+851
+01:01:26,960 --> 01:01:29,880
+e mi sembra una cosa molto difficile.
+
+852
+01:01:29,880 --> 01:01:35,330
+Senza contare poi che questo è
+un attimo a latere, però la fatica…
+
+853
+01:01:35,560 --> 01:01:38,600
+Se vogliamo uscire un attimo dal semplice,
+
+854
+01:01:38,600 --> 01:01:43,320
+proprio dal fatto di definirla
+fatica dovuta alle AI… La fatica può…
+
+855
+01:01:43,320 --> 01:01:48,040
+nel mio caso, per esempio, tu dici «Io ho
+scritto un libro, ho impegnato del tempo.
+
+856
+01:01:48,040 --> 01:01:53,400
+Ho prodotto una cosa, ne potrei produrre
+10», ed è una fatica moltiplicata per 10.
+
+857
+01:01:53,400 --> 01:01:57,240
+Se ti sposti sul software e quel software…
+
+858
+01:01:57,240 --> 01:02:02,370
+produci 10 applicazioni,
+10 anche che siano solo per te,
+
+859
+01:02:03,400 --> 01:02:07,890
+a differenza di un documento o un libro
+che magari consegni ed è finita,
+
+860
+01:02:08,120 --> 01:02:13,183
+quel software ti allarga un perimetro
+che è quello della manutenzione.
+
+861
+01:02:13,183 --> 01:02:17,137
+Perché tu, perché tu ti scrivi un bel
+software, però poi il giorno che lo vai
+
+862
+01:02:17,137 --> 01:02:22,450
+ad utilizzare ti accorgi che quando ci fai
+un'operazione sbaglia una somma, ok?
+
+863
+01:02:22,520 --> 01:02:25,960
+A quel punto quel software per te
+è inutile perché è sbagliato.
+
+864
+01:02:25,960 --> 01:02:30,066
+Quindi ci devi fare manutenzione, devi
+aggiornare, devi andare lì a risolvere
+
+865
+01:02:30,066 --> 01:02:34,174
+un bug. E tra tre settimane devi andare
+ad aggiornare la libreria perché intanto
+
+866
+01:02:34,174 --> 01:02:38,276
+è uscita una vulnerabilità piuttosto
+che c'è stato un aggiornamento di macOS,
+
+867
+01:02:38,276 --> 01:02:41,564
+quindi devi allineare tutte le app
+che ti sei scritto per macOS.
+
+868
+01:02:41,564 --> 01:02:43,359
+Cioè, è un lavoro questo qui di…
+
+869
+01:02:43,359 --> 01:02:46,760
+Sì, sì, infinito tra virgolette.
+È infinito, esatto, è infinito.
+
+870
+01:02:46,760 --> 01:02:50,680
+Perché ci sarà sempre qualche
+fattore esterno che ti viene lì
+
+871
+01:02:50,680 --> 01:02:55,960
+a rendere necessario anche una volta
+che avrai parato tutti i bug ed è una cosa
+
+872
+01:02:55,960 --> 01:03:00,360
+difficile, soprattutto se il software
+è sfaccettato, magari è un'idea
+
+873
+01:03:00,360 --> 01:03:04,520
+che ti portavi avanti da 15 anni
+che non hai mai potuto mettere in pratica
+
+874
+01:03:04,520 --> 01:03:08,840
+quindi è bella complicata, incasinata,
+eccetera. A quel punto anche
+
+875
+01:03:08,840 --> 01:03:14,280
+se correggi tutti i bug, ci sarà sempre
+qualcosa di esterno che ti porterà prima
+
+876
+01:03:14,280 --> 01:03:19,280
+o poi a rilavorare quel tool, a meno
+che non l'hai dismesso, quel tool,
+
+877
+01:03:19,280 --> 01:03:24,038
+e quindi tu allarghi il tuo perimetro
+di concentrazione in modo smisurato.
+
+878
+01:03:24,038 --> 01:03:27,120
+E a quel punto c'hai non solo
+il lavoro, non solo gli hobby,
+
+879
+01:03:27,120 --> 01:03:30,720
+non solo questo, non solo quello, c'hai
+anche i tuoi strumenti che ogni settimana
+
+880
+01:03:30,720 --> 01:03:34,970
+devi stare lì a controllare e tener
+dietro, come si suol dire. Esatto.
+
+881
+01:03:35,280 --> 01:03:38,480
+Roberto, direi che a questo punto
+abbiamo fatto la nostra ora,
+
+882
+01:03:38,480 --> 01:03:41,760
+e direi che secondo me abbiamo anche
+
+883
+01:03:41,760 --> 01:03:47,040
+abbastanza centrato la puntata con qualche
+scivolone qua e là, mettiamola così,
+
+884
+01:03:47,040 --> 01:03:52,019
+per cui ringrazierei intanto Valerio e poi
+andrei verso la chiusura, cosa ne dici?
+
+885
+01:03:52,019 --> 01:03:55,101
+Direi che possiamo tranquillamente
+andare verso la chiusura,
+
+886
+01:03:55,101 --> 01:03:58,806
+lasciare ancora un attimo il microfono
+al nostro grandissimo Valerio.
+
+887
+01:03:58,806 --> 01:04:02,554
+Prima di tutto perché lo ringraziamo
+tantissimo per essere stato con noi.
+
+888
+01:04:02,554 --> 01:04:06,880
+Ricordiamo come sempre i suoi due podcast,
+Pensieri in codice e Good Vibrations.
+
+889
+01:04:06,880 --> 01:04:11,680
+Vi lasciamo come sempre all'interno
+delle note il link per andare a scoprire
+
+890
+01:04:11,680 --> 01:04:15,760
+questi nuovi podcast per noi o per voi,
+se non li avete mai ascoltati.
+
+891
+01:04:15,760 --> 01:04:21,360
+E in ogni caso, volevo chiedere ancora
+a Valerio di dire le ultime parole finali.
+
+892
+01:04:21,360 --> 01:04:25,040
+Nel senso, con una domanda.
+Cosa consigli ai nostri ascoltatori?
+
+893
+01:04:25,040 --> 01:04:26,240
+E poi i tuoi saluti.
+
+894
+01:04:26,240 --> 01:04:29,930
+Cosa consiglio riguardo l'AI fatigue?
+
+895
+01:04:30,000 --> 01:04:33,040
+No, più che altro alla fatica,
+come evitare la fatica?
+
+896
+01:04:33,040 --> 01:04:36,560
+Certo, diciamo che ci vuole
+un po' di disciplina, secondo me,
+
+897
+01:04:36,560 --> 01:04:40,000
+perché non c'è altro modo
+se non di autoregolarsi.
+
+898
+01:04:40,000 --> 01:04:45,200
+Chiaramente dipende sempre
+da che contesto parliamo, se sono cose…
+
+899
+01:04:45,200 --> 01:04:49,690
+se si lavora su cose personali, se si è
+impiegati, se si è freelance, eccetera.
+
+900
+01:04:49,760 --> 01:04:53,573
+È un po' un discorso che c'è già, per…
+
+901
+01:04:53,573 --> 01:04:58,240
+diciamo, si è già fatto in passato per,
+come si dice, per lo smart working.
+
+902
+01:04:58,240 --> 01:05:02,760
+Quindi evitare di stare sempre
+al computer, evitare di…
+
+903
+01:05:02,760 --> 01:05:05,560
+cioè, prendersi le proprie
+pause nel momento,
+
+904
+01:05:05,560 --> 01:05:10,107
+magari cadenzate, nel momento in cui si è
+stanchi, ma anche quando non si è stanchi,
+
+905
+01:05:10,107 --> 01:05:12,933
+perché, in questo caso,
+con questi strumenti, devo dire
+
+906
+01:05:12,933 --> 01:05:17,560
+che a volte neanche te ne accorgi
+che ti hanno drenato tutte le energie.
+
+907
+01:05:17,560 --> 01:05:22,850
+Ed evitare, ragazzi… Non lo so,
+io anche dal divano con il cellulare
+
+908
+01:05:23,320 --> 01:05:29,250
+a volte, quindi non so
+se sono la persona più adatta.
+
+909
+01:05:29,480 --> 01:05:33,970
+Forse della serie, fate quello che dico,
+non fate quello che faccio.
+
+910
+01:05:34,120 --> 01:05:37,960
+Evitate di entrare
+in quel loop di dire «Oh,
+
+911
+01:05:37,960 --> 01:05:41,640
+un'altra rifinitura e poi spengo».
+
+912
+01:05:41,640 --> 01:05:46,360
+Perché a un certo punto diventa…
+non è più diciamo,
+
+913
+01:05:46,360 --> 01:05:50,680
+non è più uno strumento che vi aiuta,
+ma è uno strumento che vi schiavi…
+
+914
+01:05:50,680 --> 01:05:55,080
+che ci schiavizza. Dobbiamo farci
+attenzione perché se questo è il futuro,
+
+915
+01:05:55,080 --> 01:05:59,570
+se l'intelligenza artificiale è il futuro,
+noi non possiamo passare
+
+916
+01:05:59,880 --> 01:06:05,594
+12 ore al giorno a fare quello che,
+insomma, a dare la spinta a premere
+
+917
+01:06:05,594 --> 01:06:09,446
+il tasto Invio su questi, su questi
+sistemi, perché se no, non vivremo più.
+
+918
+01:06:09,446 --> 01:06:11,400
+Ottimo consiglio: seguo a ruota,
+
+919
+01:06:11,400 --> 01:06:15,810
+praticamente impostare un Pomodoro
+time per l'intelligenza artificiale.
+
+920
+01:06:16,910 --> 01:06:17,960
+Esattamente.
+
+921
+01:06:17,960 --> 01:06:22,200
+Benissimo, direi che con questa
+bella puntata abbiamo concluso.
+
+922
+01:06:22,200 --> 01:06:26,920
+Quindi trovate come sempre le note
+dell'episodio al solito indirizzo,
+
+923
+01:06:26,920 --> 01:06:31,880
+nel senso che andate su a2podcast.it
+slash numero della puntata.
+
+924
+01:06:31,880 --> 01:06:36,002
+Siamo alla puntata 87
+e ci avviciniamo sempre di più alla cento.
+
+925
+01:06:36,002 --> 01:06:38,878
+Vuoi scriverci? Molto bene,
+siamo tutti quanti contenti.
+
+926
+01:06:38,878 --> 01:06:43,286
+Puoi scrivere una bella email, vecchio
+stile, tipo, magari anche infarcita un po'
+
+927
+01:06:43,286 --> 01:06:47,394
+con l'intelligenza artificiale, che non fa
+mai male. Se avete tanto da scrivere,
+
+928
+01:06:47,394 --> 01:06:52,250
+o volete sintetizzarla, potete mandare
+un'email a scrivi@a2podcast.it.
+
+929
+01:06:53,120 --> 01:06:58,000
+Quindi, cosa diciamo allora?
+Che bisogna anche lasciare una recensione,
+
+930
+01:06:58,000 --> 01:07:02,480
+anche questo vecchio stile, su Apple
+Podcasts. A voi porta via poco tempo.
+
+931
+01:07:02,480 --> 01:07:08,000
+A noi per fortuna ci darà un po'
+di visibilità per A2 Podcast,
+
+932
+01:07:08,000 --> 01:07:14,240
+che sta riprendendo un po' i vecchi ritmi,
+le vecchie, diciamo, ascese, dopo il…
+
+933
+01:07:14,240 --> 01:07:16,410
+che avevamo prima dello stop.
+
+934
+01:07:16,720 --> 01:07:19,856
+E poi altre cose.
+C'è ovviamente un bel canale YouTube.
+
+935
+01:07:19,856 --> 01:07:23,503
+Per chi ci sta seguendo in diretta
+sa già qual è. Se non sapete qual è,
+
+936
+01:07:23,503 --> 01:07:27,200
+c'è un canale YouTube con cui potete
+seguire la diretta in modo gratuito
+
+937
+01:07:27,200 --> 01:07:30,320
+e in modo molto simpatico,
+anche perché rispondiamo in chat.
+
+938
+01:07:30,320 --> 01:07:35,009
+Quindi, sicuramente vi verrà
+comodo a intervenire con tutti gli…
+
+939
+01:07:35,009 --> 01:07:38,911
+chi è qua da questa parte del microfono.
+Quindi c'è un'interazione molto più
+
+940
+01:07:38,911 --> 01:07:43,200
+diretta rispetto ai precedenti sistemi
+che vi ho appena elencato.
+
+941
+01:07:43,200 --> 01:07:47,760
+Poi, sicuramente, una cosa interessante è
+che non vi perdete nessuna puntata,
+
+942
+01:07:47,760 --> 01:07:51,389
+perché arrivano le notifiche
+direttamente sulla vostra applicazione.
+
+943
+01:07:51,389 --> 01:07:55,651
+Io direi che per questa puntata è tutto.
+Non ci rimane a tutti quanti che salutarvi
+
+944
+01:07:55,651 --> 01:08:00,000
+e iniziare a mettere su il Pomodoro
+time per l'intelligenza artificiale.
+
+945
+01:08:00,000 --> 01:08:03,461
+Ciao a tutti! Ciao! Alla prossima.
