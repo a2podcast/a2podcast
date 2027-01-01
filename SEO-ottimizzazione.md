@@ -492,3 +492,15 @@ Entrambe le pagine hanno come data di uscita il 21 dicembre 2026 alle 07:00,
 ora italiana. Le build di prova le escludono alle 06:59:59 e le includono
 alle 07:00 e alle 07:05. Verificati la sitemap, i collegamenti reciproci,
 il ritratto, i riferimenti a Spreaker e YouTube e i dati JSON-LD.
+
+## Episodio 88 — 1 gennaio 2027
+
+La pagina di «Collegarsi da remoto al proprio Mac in modo sicuro» affianca
+alla spiegazione 18 schermate con didascalie e testi alternativi. I lettori
+possono seguire i passaggi in macOS, confrontare le due modalità di condivisione
+e consultare la trascrizione in pagina o scaricarla in formato SRT.
+
+L’uscita è programmata per il 4 gennaio 2027 alle 07:00, ora italiana.
+La build di prova esclude la pagina e il suo URL dalla sitemap alle 06:59:59
+e li include alle 07:00. Verificati immagini, trascrizione, player Spreaker,
+diretta YouTube, dati JSON-LD e intestazione H1. Superati tutti gli 85 test.

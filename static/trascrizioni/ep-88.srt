@@ -1,0 +1,4003 @@
+1
+00:00:01,840 --> 00:00:03,520
+A2 Podcast.
+
+2
+00:00:03,520 --> 00:00:07,040
+Scopri come ottenere il massimo
+dalla tua tecnologia Apple.
+
+3
+00:00:07,040 --> 00:00:09,168
+Due professionisti, Filippo e Roberto,
+
+4
+00:00:09,168 --> 00:00:12,080
+te lo spiegano con argomenti
+monotematici ed ospiti
+
+5
+00:00:12,080 --> 00:00:14,560
+che raccontano il loro flusso di lavoro.
+
+6
+00:00:16,720 --> 00:00:22,080
+Benvenuti all'episodio 88 di A2 Podcast,
+in cui scoprire come ottenere il massimo
+
+7
+00:00:22,080 --> 00:00:23,440
+dalla vostra tecnologia Apple.
+
+8
+00:00:23,440 --> 00:00:27,440
+Io sono Filippo Strozzi e sono il vostro
+ospite assieme all'amico Roberto Marin.
+
+9
+00:00:27,440 --> 00:00:29,600
+Di che cosa parliamo
+in questo episodio, Roberto?
+
+10
+00:00:29,600 --> 00:00:31,687
+Parliamo di un argomento
+molto interessante,
+
+11
+00:00:31,687 --> 00:00:33,680
+ma che non ho mai affrontato direttamente
+
+12
+00:00:33,680 --> 00:00:35,040
+per un motivo o per l'altro.
+
+13
+00:00:35,040 --> 00:00:39,920
+In questo caso parliamo di come
+collegarsi da remoto al proprio Mac in
+
+14
+00:00:39,920 --> 00:00:40,720
+modo sicuro.
+
+15
+00:00:40,720 --> 00:00:45,680
+Io ho bypassato tutto quanto passando
+direttamente con un portatile e mi collego
+
+16
+00:00:45,680 --> 00:00:50,880
+praticamente direttamente a me stesso
+sul portatile, giusto per evitare problemi.
+
+17
+00:00:50,880 --> 00:00:51,840
+Questo perché?
+
+18
+00:00:51,840 --> 00:00:56,080
+Perché per collegarsi a un Mac
+in remoto, bisogna avere un Mac in
+
+19
+00:00:56,080 --> 00:00:57,680
+remoto sempre acceso.
+
+20
+00:00:57,680 --> 00:01:01,920
+E avere anche una connessione internet
+che ti permetta di fare queste cose,
+
+21
+00:01:01,920 --> 00:01:04,880
+cose che a me chiaramente mancano.
+
+22
+00:01:05,600 --> 00:01:06,880
+Non è concesso.
+
+23
+00:01:07,520 --> 00:01:11,680
+Non è concesso per uno o per l'altro
+motivo e comunque sono sempre
+
+24
+00:01:11,680 --> 00:01:12,640
+rimasto a piedi.
+
+25
+00:01:12,640 --> 00:01:15,272
+E conseguentemente,
+questo qui è terreno totale
+
+26
+00:01:15,272 --> 00:01:17,680
+del nostro grandissimo Filippo, che invece
+
+27
+00:01:17,680 --> 00:01:21,120
+lui ha fatto di un'arte quello
+di collegarsi in remoto col proprio
+
+28
+00:01:21,120 --> 00:01:23,520
+Mac e da qualsiasi cosa che ha a casa.
+
+29
+00:01:23,520 --> 00:01:26,320
+Allora, raccontaci un po',
+caro il nostro Filippo.
+
+30
+00:01:26,320 --> 00:01:27,440
+Da dove si parte?
+
+31
+00:01:27,440 --> 00:01:31,920
+Allora, innanzitutto, io vorrei spezzare
+una lancia a favore tuo, nel senso che
+
+32
+00:01:31,920 --> 00:01:37,280
+è vero che la tua location non
+permette di collegarti da remoto più
+
+33
+00:01:37,280 --> 00:01:42,160
+che altro perché hai un problema
+notevole di banda, ma nulla e nessuno
+
+34
+00:01:42,160 --> 00:01:45,155
+ti vieterebbe, volendo,
+di avere, per esempio,
+
+35
+00:01:45,155 --> 00:01:47,760
+un Mac mini dagli suoceri o altrove con
+
+36
+00:01:47,760 --> 00:01:50,255
+cui collegarti, e questo probabilmente ti
+
+37
+00:01:50,255 --> 00:01:53,480
+risolverebbe anche tutta
+una serie di problematiche,
+
+38
+00:01:53,480 --> 00:01:58,160
+tipo il backup esterno e tutte le altre
+cose che effettivamente possono essere
+
+39
+00:01:58,160 --> 00:01:58,800
+comode.
+
+40
+00:01:58,800 --> 00:02:03,800
+Ma io qui mi fermo perché ovviamente
+conosco la mia bestia, quindi
+
+41
+00:02:05,720 --> 00:02:10,440
+— E non stai parlando degli animali
+che hai a casa. — Esatto, esatto, non
+
+42
+00:02:10,440 --> 00:02:14,760
+il cane che dorme sotto i miei piedi,
+mettiamola così, allora, venendo a
+
+43
+00:02:14,760 --> 00:02:18,991
+noi questione accesso
+remoto a Mac: allora,
+
+44
+00:02:18,991 --> 00:02:23,320
+innanzitutto, tu hai
+voluto tagliare troppo
+
+45
+00:02:23,640 --> 00:02:24,840
+la testa al toro.
+
+46
+00:02:24,840 --> 00:02:29,960
+Ma secondo me appunto spesso e volentieri
+un'altra cosa, un'altra situazione in cui
+
+47
+00:02:29,960 --> 00:02:34,120
+può essere utile, ovviamente, la premessa
+di avere un minimo di banda internet
+
+48
+00:02:34,280 --> 00:02:36,600
+perché se no quello è impossibile.
+
+49
+00:02:36,600 --> 00:02:42,040
+Ma spesso e volentieri capita soprattutto
+se sei quello che tecnologicamente un po'
+
+50
+00:02:42,040 --> 00:02:44,840
+più avanzato della famiglia, di
+
+51
+00:02:45,960 --> 00:02:48,920
+dover fare assistenza
+remota, mettiamola così.
+
+52
+00:02:48,920 --> 00:02:52,680
+E oggettivamente, secondo
+me, appunto ci sono…
+
+53
+00:02:52,680 --> 00:02:55,328
+Oggi parleremo degli
+strumenti chiamiamo così
+
+54
+00:02:55,328 --> 00:02:57,800
+più semplici, più diretti, perché poi non
+
+55
+00:02:57,800 --> 00:03:00,930
+l'abbiamo detto all'inizio,
+ma questa puntata
+
+56
+00:03:00,930 --> 00:03:04,200
+nasceva come una puntata
+dedicata a Tailscale,
+
+57
+00:03:04,200 --> 00:03:07,800
+ma la vedremo nella prossima puntata.
+Quando mi sono reso conto della complessità
+
+58
+00:03:07,880 --> 00:03:11,320
+comunque dell'argomento,
+cioè servono tutta
+
+59
+00:03:11,320 --> 00:03:15,080
+una serie di piccoli
+step diciamo per arrivare
+
+60
+00:03:15,080 --> 00:03:17,480
+poi a fare delle cose
+un po' più complesse.
+
+61
+00:03:17,480 --> 00:03:23,240
+Mettiamola così visto che ci siamo
+dati come limite l'ora, ho deciso che
+
+62
+00:03:23,240 --> 00:03:25,401
+era meglio da una parte prima fare questa
+
+63
+00:03:25,401 --> 00:03:27,720
+puntata chiamiamola
+così introduttiva, dove
+
+64
+00:03:27,720 --> 00:03:32,840
+spieghiamo come si può collegare
+un computer a un Mac da remoto e
+
+65
+00:03:32,840 --> 00:03:38,120
+alcune soluzioni, anche barbatrucchi,
+perché secondo me molti non li conoscono.
+
+66
+00:03:38,360 --> 00:03:41,800
+Apple ha implementato
+direttamente sui suoi sistemi.
+
+67
+00:03:41,800 --> 00:03:46,800
+La prossima puntata invece la dedichiamo
+a cose non più complicate, perché io
+
+68
+00:03:46,800 --> 00:03:49,203
+lo continuo a ripetere,
+attualmente io utilizzo
+
+69
+00:03:49,203 --> 00:03:51,760
+prevalentemente Tailscale
+per collegarmi a tutto,
+
+70
+00:03:51,760 --> 00:03:54,720
+mettiamola in questi termini,
+ma è tutt'altro che complicato.
+
+71
+00:03:54,720 --> 00:03:59,200
+Anzi, bisogna sapere come funzionano
+certe cose, ma una volta che si sa
+
+72
+00:03:59,200 --> 00:04:03,280
+come funziona, secondo me
+non ci sono grosse difficoltà
+
+73
+00:04:03,360 --> 00:04:05,920
+nella gestione della vicenda,
+
+74
+00:04:07,040 --> 00:04:08,720
+dei sistemi. — Esatto.
+
+75
+00:04:09,040 --> 00:04:14,640
+Ma stiamo pensando a questa situazione,
+però noi la pensiamo in remoto con
+
+76
+00:04:14,640 --> 00:04:15,920
+un computer da qualche parte.
+
+77
+00:04:15,920 --> 00:04:18,329
+In realtà si potrebbe anche utilizzare o
+
+78
+00:04:18,329 --> 00:04:21,040
+perlomeno adattare
+una situazione nella rete
+
+79
+00:04:21,040 --> 00:04:23,680
+locale, penso. — Certo, certo, certo.
+
+80
+00:04:23,920 --> 00:04:28,400
+Tutto quello che racconto, ovviamente
+da remoto abitualmente è più comodo, cioè non
+
+81
+00:04:28,400 --> 00:04:30,880
+so, sei in ufficio e hai
+il computer a casa e vuoi fare
+
+82
+00:04:30,880 --> 00:04:33,520
+delle cose a casa col tuo
+computer di casa e non con quello
+
+83
+00:04:33,520 --> 00:04:37,120
+dell'ufficio, è ovvio che questa
+è una soluzione interessante.
+
+84
+00:04:37,120 --> 00:04:38,880
+Io, diciamo, originariamente
+
+85
+00:04:39,840 --> 00:04:42,720
+l'ho implementata o l'ho
+ragionata in quell'ottica lì.
+
+86
+00:04:42,720 --> 00:04:47,680
+Cioè, avevo l'ufficio, lavoravo da casa
+e volevo collegarmi al computer in ufficio.
+
+87
+00:04:47,840 --> 00:04:53,040
+Ma nella mia lunga esperienza,
+diciamo, di gestione dei computer.
+
+88
+00:04:53,200 --> 00:04:57,440
+Per esempio, attualmente in casa
+ho almeno due o tre computer a cui
+
+89
+00:04:57,440 --> 00:05:01,920
+mi collego semplicemente che non hanno
+lo schermo, diciamo, che mi collego non
+
+90
+00:05:01,920 --> 00:05:05,760
+da remoto in senso tecnico,
+ma da un altro PC, da un altro
+
+91
+00:05:05,760 --> 00:05:07,040
+Mac per gestirli.
+
+92
+00:05:07,040 --> 00:05:09,507
+Perché sostanzialmente
+io li chiamo headless,
+
+93
+00:05:09,507 --> 00:05:11,920
+cioè sono senza testa,
+senza schermo, senza
+
+94
+00:05:11,920 --> 00:05:12,880
+tastiera.
+
+95
+00:05:13,200 --> 00:05:18,400
+E io li governo, tra virgolette,
+utilizzando un altro Mac, in pratica.
+
+96
+00:05:18,480 --> 00:05:21,957
+Anche qui, lì basta
+semplicemente il Wi-Fi,
+
+97
+00:05:21,957 --> 00:05:26,000
+diciamo, un collegamento,
+una cablatura, diciamo,
+
+98
+00:05:26,080 --> 00:05:27,320
+tra i vari computer.
+
+99
+00:05:27,320 --> 00:05:29,480
+Quindi, quindi questa è l'unica necessità.
+
+100
+00:05:29,720 --> 00:05:30,600
+Mettiamola così.
+
+101
+00:05:30,600 --> 00:05:35,320
+Quindi tutto quello che raccontiamo oggi
+è sia per l'intranet che per, diciamo,
+
+102
+00:05:35,320 --> 00:05:36,520
+i collegamenti remoti.
+
+103
+00:05:36,600 --> 00:05:39,372
+L'unica differenza,
+diciamo, è che mentre per
+
+104
+00:05:39,372 --> 00:05:41,960
+l'intranet devono essere collegati in una
+
+105
+00:05:41,960 --> 00:05:47,000
+rete tra di loro i computer, al collegamento
+remoto, diciamo, bisogna avere un
+
+106
+00:05:47,000 --> 00:05:53,640
+collegamento internet che permetta
+il dialogo tra le due cose, sostanzialmente.
+
+107
+00:05:54,040 --> 00:05:57,324
+In pratica, appunto
+questo sistema permette
+
+108
+00:05:57,324 --> 00:06:00,760
+di utilizzare o dei Mac,
+addirittura volendo
+
+109
+00:06:00,760 --> 00:06:06,920
+anche dei PC Windows o anche Linux
+o addirittura iPhone e iPad e
+
+110
+00:06:06,920 --> 00:06:09,880
+gestire computer remoti, ok?
+
+111
+00:06:10,600 --> 00:06:14,120
+Quindi la prima cosa che dobbiamo
+fare è innanzitutto sapere come si fa
+
+112
+00:06:14,280 --> 00:06:17,800
+e si usa l'applicazione che si chiama
+Condivisione schermo sostanzialmente.
+
+113
+00:06:17,800 --> 00:06:20,520
+Esiste anche nel mondo Windows,
+oggi non ne parliamo.
+
+114
+00:06:20,520 --> 00:06:25,080
+Ma appunto se hai da gestire un PC
+Windows direttamente da Mac, lo
+
+115
+00:06:25,080 --> 00:06:26,040
+puoi fare.
+
+116
+00:06:26,040 --> 00:06:29,158
+C'è un'applicazione c'è
+tutto il sistema Windows,
+
+117
+00:06:29,158 --> 00:06:31,640
+ma oggi non ne discutiamo minimamente.
+
+118
+00:06:31,640 --> 00:06:32,440
+Va bene?
+
+119
+00:06:32,440 --> 00:06:35,960
+Direi di sì, ne parleremo magari,
+chi lo sa, in un futuro, ma
+
+120
+00:06:35,960 --> 00:06:37,080
+non in questa puntata.
+
+121
+00:06:37,080 --> 00:06:41,240
+Sì, ma anche perché poi anche tu inizia
+a essere interessato, secondo me,
+
+122
+00:06:41,240 --> 00:06:42,360
+a collegarti da remoto.
+
+123
+00:06:44,840 --> 00:06:48,040
+Primo step da mettere in pista,
+
+124
+00:06:48,040 --> 00:06:52,680
+Diciamo, è quello di abilitare la condivisione
+dello schermo, perché senza di questa
+
+125
+00:06:52,840 --> 00:06:56,760
+il Mac abitualmente non permette
+di condividere lo schermo.
+
+126
+00:06:56,760 --> 00:07:01,800
+Lo vedremo dopo, spero, adesso stavo
+guardando velocemente la scaletta.
+
+127
+00:07:02,680 --> 00:07:08,320
+Diciamo che quello che ti racconto
+adesso è per avere un accesso continuo,
+
+128
+00:07:08,360 --> 00:07:09,400
+potenzialmente.
+
+129
+00:07:09,400 --> 00:07:13,800
+Ovviamente, non è un accesso insicuro,
+nel senso che ogni volta che tu
+
+130
+00:07:13,800 --> 00:07:18,800
+ti colleghi comunque al Mac remoto, devi
+inserire ID e password sostanzialmente.
+
+131
+00:07:19,920 --> 00:07:25,760
+E puoi anche permettere a certi
+utenti di collegarsi ad altri no, fare
+
+132
+00:07:25,760 --> 00:07:29,280
+una selezione all'ingresso,
+diciamo. — Esatto, esatto.
+
+133
+00:07:29,440 --> 00:07:32,160
+C'è un'opzione, secondo
+me, molto interessante.
+
+134
+00:07:32,560 --> 00:07:39,040
+Io la uso spesso volentieri quando
+un collega amico che lavora su Apple
+
+135
+00:07:39,040 --> 00:07:43,200
+e conosco già il suo telefono,
+perché praticamente
+
+136
+00:07:44,240 --> 00:07:49,520
+Apple ha inserito, dopo lo vedremo
+meglio, un sistema per cui con Messaggi
+
+137
+00:07:49,520 --> 00:07:52,720
+barra FaceTime tu puoi chiamare
+
+138
+00:07:54,640 --> 00:08:01,360
+la controparte a cui ti vuoi collegare
+o addirittura far collegare una persona,
+
+139
+00:08:01,360 --> 00:08:07,040
+un tuo conoscente al tuo computer
+direttamente utilizzando Messaggi e FaceTime.
+
+140
+00:08:07,040 --> 00:08:12,080
+Ma lo vediamo dopo e qui di fatto funziona
+tra virgolette, cioè semplicemente
+
+141
+00:08:12,080 --> 00:08:19,120
+tu gli dai il comando, diciamo,
+e effettivamente non devi fare nulla, non
+
+142
+00:08:19,120 --> 00:08:22,320
+devi abilitare nulla sul Mac,
+da quello che ho visto io.
+
+143
+00:08:22,400 --> 00:08:26,880
+Ma tornando a noi, come si abilita
+la condivisione dello schermo?
+
+144
+00:08:26,880 --> 00:08:32,640
+Bisogna andare in Impostazioni,
+in Generali, si scende, poi se tutto va
+
+145
+00:08:32,640 --> 00:08:33,520
+bene, perché questa è
+
+146
+00:08:34,480 --> 00:08:38,320
+una nuova cosa che proverò a fare
+con l'intelligenza artificiale.
+
+147
+00:08:38,320 --> 00:08:43,520
+Ma se tutto va bene, Roberto,
+per esempio, vede gli screenshot che ho
+
+148
+00:08:43,520 --> 00:08:49,040
+fatto nella mappa mentale, ma
+giustamente i nostri ascoltatori no.
+
+149
+00:08:49,040 --> 00:08:52,240
+E quindi se tutto va bene,
+non lo garantisco.
+
+150
+00:08:52,240 --> 00:08:56,000
+Ma oltre a far generare diciamo
+dall'intelligenza artificiale, tutta
+
+151
+00:08:57,520 --> 00:09:00,280
+le note dell'episodio,
+diciamo, della puntata,
+
+152
+00:09:00,280 --> 00:09:02,680
+chiederò anche di inserire le immagini.
+
+153
+00:09:02,680 --> 00:09:08,040
+Di modo che spero, per chi diciamo
+non vuole proprio andare a ascoltare
+
+154
+00:09:08,040 --> 00:09:12,360
+l'audio e poi dopo andare a cercare
+sullo schermo del computer come si
+
+155
+00:09:12,360 --> 00:09:16,760
+fa, potrà vedere gli screenshot già
+con i numerini e tutto il resto,
+
+156
+00:09:16,760 --> 00:09:17,800
+quindi è abbastanza semplice.
+
+157
+00:09:17,800 --> 00:09:21,562
+Quindi comunque, tornando
+a noi, Impostazioni
+
+158
+00:09:21,562 --> 00:09:25,240
+di Sistema, Generali,
+si scende, diciamo, e
+
+159
+00:09:25,240 --> 00:09:26,760
+si va in Condivisione.
+
+160
+00:09:26,920 --> 00:09:33,160
+Nel tab della condivisione, poi abbiamo
+n cose che si possono condividere.
+
+161
+00:09:33,160 --> 00:09:36,840
+Ma oggi ovviamente ci
+occupiamo solo dello schermo.
+
+162
+00:09:37,000 --> 00:09:42,120
+Che è la terza voce, sono Contenuti
+e file multimediali, sostanzialmente.
+
+163
+00:09:42,520 --> 00:09:44,120
+Già così funziona tutto.
+
+164
+00:09:44,120 --> 00:09:49,720
+Io suggerisco giusto solo per avere
+un'idea di cosa si sta facendo e
+
+165
+00:09:49,720 --> 00:09:55,320
+perché, se lo si vuole fare, ci sono
+delle opzioni diciamo più dettagliate.
+
+166
+00:09:55,320 --> 00:10:00,840
+Se si clicca di fianco al pulsante
+di accensione e spegnimento della condivisione
+
+167
+00:10:01,000 --> 00:10:03,716
+schermo, sul pulsante
+della «i», si apre un
+
+168
+00:10:03,716 --> 00:10:07,000
+pannello di informazioni,
+cosiddetta configurazione
+
+169
+00:10:07,000 --> 00:10:13,960
+avanzata che permette da una parte
+di abilitare i client VNC, che sostanzialmente
+
+170
+00:10:14,280 --> 00:10:19,640
+per chi non lo sapesse, sono dei
+client anche open source che permettono
+
+171
+00:10:19,640 --> 00:10:23,320
+di collegarsi appunto
+attraverso questo protocollo.
+
+172
+00:10:23,480 --> 00:10:29,640
+Non mi ricordo quale acronimo sia, diciamo,
+ma nella sostanza Apple ha costruito
+
+173
+00:10:29,640 --> 00:10:30,680
+sul VNC.
+
+174
+00:10:30,680 --> 00:10:35,960
+Quindi, se è vero che i sistemi
+Apple funzionano con il VNC, la
+
+175
+00:10:35,960 --> 00:10:40,360
+condivisione a schermo di Apple, però,
+se non abiliti questa opzione, non ti
+
+176
+00:10:40,360 --> 00:10:42,520
+permette di collegarti con
+
+177
+00:10:43,520 --> 00:10:46,800
+diciamo applicazioni di terze
+parti, possiamo definirle così.
+
+178
+00:10:46,800 --> 00:10:47,280
+Sì, tendenzialmente.
+
+179
+00:10:48,880 --> 00:10:52,560
+La cosa interessante, diciamo,
+è che, per esempio, se tu
+
+180
+00:10:52,560 --> 00:10:58,160
+ti vuoi collegare da un PC
+Windows a un Mac, lo puoi fare.
+
+181
+00:10:58,640 --> 00:11:04,320
+Ci sono anche dei programmini VNC
+gratuiti, quindi open source o roba del
+
+182
+00:11:04,320 --> 00:11:10,000
+genere, ma devi appunto entrare in questo
+pannello e abilitare questa funzione nella
+
+183
+00:11:10,000 --> 00:11:10,800
+sostanza.
+
+184
+00:11:11,920 --> 00:11:16,640
+Di fatto se abbassi il livello
+così di sicurezza, nel senso che la
+
+185
+00:11:16,640 --> 00:11:20,080
+password del VNC, credo che sia
+al massimo di otto caratteri
+
+186
+00:11:21,200 --> 00:11:23,920
+e c'è una password per tutto, diciamo.
+
+187
+00:11:24,160 --> 00:11:29,040
+Con invece il sistema di Apple,
+in pratica, tu entri con le tue
+
+188
+00:11:29,040 --> 00:11:30,640
+credenziali di utente.
+
+189
+00:11:30,640 --> 00:11:35,680
+Non l'ho detto, è una parentesi una parentesi,
+ma sostanzialmente se sul tuo
+
+190
+00:11:35,680 --> 00:11:37,200
+Mac ci sono più utenti.
+
+191
+00:11:37,200 --> 00:11:40,242
+Teoricamente appunto
+con questo sistema possono
+
+192
+00:11:40,242 --> 00:11:42,960
+logarsi due utenti o più in contemporanea
+
+193
+00:11:43,120 --> 00:11:47,840
+e addirittura avendo le capacità il Mac,
+lavorare in contemporanea sullo stesso Mac
+
+194
+00:11:48,240 --> 00:11:50,800
+e ovviamente separatamente e così via.
+
+195
+00:11:50,800 --> 00:11:55,680
+Io ogni tanto l'ho fatto,
+è una roba inusuale, mettiamola così.
+
+196
+00:11:55,680 --> 00:11:59,840
+Tuttavia volendo si può fare,
+io lo segnalo come cosa.
+
+197
+00:11:59,840 --> 00:12:05,040
+Ti faccio una domanda: se volessi
+aumentare il livello di sicurezza e usassi,
+
+198
+00:12:05,040 --> 00:12:08,400
+ad esempio, la possibilità di far
+accedere a solo un utente che non
+
+199
+00:12:08,400 --> 00:12:12,560
+ha i privilegi di amministratore, potrebbe
+essere una buona idea, fare una cosa
+
+200
+00:12:12,560 --> 00:12:13,280
+del genere?
+
+201
+00:12:13,280 --> 00:12:16,205
+Allora, diciamo che con lo step successivo
+
+202
+00:12:16,205 --> 00:12:19,200
+che metteremo, cioè Tailscale, secondo me,
+
+203
+00:12:19,200 --> 00:12:24,480
+non ha molto senso, nel senso che,
+comunque, se ti colleghi con questi
+
+204
+00:12:24,640 --> 00:12:30,200
+sistemi, cioè con le VPN, ma non
+VPN che non tracciano il traffico,
+
+205
+00:12:30,200 --> 00:12:34,360
+ma che il traffico da computer
+a computer è cifrato, e quindi nessuno
+
+206
+00:12:34,360 --> 00:12:37,640
+può vederlo, allora
+grosso problema non c'è.
+
+207
+00:12:37,640 --> 00:12:41,480
+Poi è ovvio che puoi
+decidere se entrare con
+
+208
+00:12:42,600 --> 00:12:46,120
+un utente amministratore,
+barra un utente normale.
+
+209
+00:12:46,120 --> 00:12:47,320
+Non so se mi spiego.
+
+210
+00:12:47,320 --> 00:12:51,960
+Tuttavia, a livello di sicurezza: se
+già qualcuno riesce a entrare nella tua
+
+211
+00:12:51,960 --> 00:12:55,000
+rete, mettiamola così da remoto.
+
+212
+00:12:55,400 --> 00:12:57,080
+Diciamo che i problemi nascono.
+
+213
+00:12:57,640 --> 00:12:58,600
+A prescindere.
+
+214
+00:12:59,000 --> 00:13:01,240
+Se c'è qualcuno che tu non vuoi, intendo.
+
+215
+00:13:02,040 --> 00:13:06,920
+Quindi diciamo hai già un grosso
+buco di sicurezza, ecco.
+
+216
+00:13:06,920 --> 00:13:12,360
+Per cui, e dopo sì, ovviamente
+compartimentare di più fa sempre…
+
+217
+00:13:12,520 --> 00:13:13,560
+Male non fa.
+
+218
+00:13:13,560 --> 00:13:16,120
+Non so se mi spiego, ma a quel
+punto lì il vero problema
+
+219
+00:13:16,120 --> 00:13:19,800
+è un altro, cioè il collegamento
+da remoto nella tua rete da qualcuno.
+
+220
+00:13:19,800 --> 00:13:24,200
+Altra cosa da tenere presente sempre nella
+schermata, però in fondo quindi sempre
+
+221
+00:13:24,200 --> 00:13:30,840
+nella schermata di Condivisione, diciamo
+che ci sono due opzioni poi per collegarsi
+
+222
+00:13:31,160 --> 00:13:32,520
+via VNC.
+
+223
+00:13:32,520 --> 00:13:37,160
+Una, ovviamente, se sei già
+nella rete è di cercare in rete i
+
+224
+00:13:37,160 --> 00:13:38,440
+computer presenti.
+
+225
+00:13:40,520 --> 00:13:43,720
+Se si è sulla stessa rete,
+il vantaggio grosso qual è?
+
+226
+00:13:43,720 --> 00:13:47,880
+È che invece di mettere gli
+indirizzi IP si può mettere il nome
+
+227
+00:13:47,880 --> 00:13:49,720
+del computer sostanzialmente.
+
+228
+00:13:49,720 --> 00:13:53,400
+Quindi il nome del computer lo vai
+a trovare il cosiddetto nome host
+
+229
+00:13:53,400 --> 00:13:56,760
+locale, lo vai a trovare
+in fondo in fondo e ti fa vedere
+
+230
+00:13:56,760 --> 00:13:57,720
+il nome del…
+
+231
+00:13:57,720 --> 00:14:00,920
+Abitualmente è il nome che hai
+dato al computer, cioè tipo iMac
+
+232
+00:14:01,080 --> 00:14:02,680
+di Filippo o roba del genere.
+
+233
+00:14:02,920 --> 00:14:08,120
+Però anche questa cosa qua si può
+modificare e comunque conviene sempre andare
+
+234
+00:14:08,120 --> 00:14:11,480
+a cercarlo, andarla a cercare
+lì, sostanzialmente.
+
+235
+00:14:11,480 --> 00:14:13,640
+Ok, tutto chiaro, fino qua.
+
+236
+00:14:13,640 --> 00:14:17,840
+Andiamo a vedere come ci si connette
+e cosa serve per connettersi lì
+
+237
+00:14:17,840 --> 00:14:21,840
+tra Mac e Mac è un'operazione veramente
+banale, nel senso che su tutti
+
+238
+00:14:21,840 --> 00:14:25,920
+i Mac, pochi lo sanno, ma c'è questa
+applicazione che si chiama Condivisione
+
+239
+00:14:26,080 --> 00:14:26,960
+schermo.
+
+240
+00:14:27,200 --> 00:14:29,509
+Questa applicazione
+sostanzialmente permette
+
+241
+00:14:29,509 --> 00:14:32,080
+appunto di fare quello
+che ho appena detto, cioè
+
+242
+00:14:32,080 --> 00:14:37,040
+di condividere lo schermo tra un Mac
+e l'altro, è ovvio che appunto
+
+243
+00:14:37,280 --> 00:14:40,005
+se siete nella stessa
+rete sostanzialmente è
+
+244
+00:14:40,005 --> 00:14:43,040
+abbastanza semplice,
+addirittura c'è la funzione
+
+245
+00:14:43,040 --> 00:14:49,040
+di cosiddetta discovery, cioè di trovare
+altri computer a cui ti puoi collegare,
+
+246
+00:14:49,920 --> 00:14:54,003
+altrimenti devi quando
+apri l'applicazione,
+
+247
+00:14:54,003 --> 00:14:58,560
+l'applicazione adesso
+quella di cui ho fatto io
+
+248
+00:14:58,560 --> 00:15:03,600
+lo screenshot, come si vede, o meglio,
+come vede Roberto, e come eventualmente
+
+249
+00:15:03,600 --> 00:15:08,000
+vedranno gli ascoltatori se vanno nelle
+note dell'episodio e se riesco a metterci
+
+250
+00:15:08,000 --> 00:15:11,440
+il tutto, ci sono una quantità
+di Mac che fa paura. — Che fa
+
+251
+00:15:11,440 --> 00:15:14,400
+paura. — Esatto, che fa paura.
+
+252
+00:15:14,400 --> 00:15:20,160
+Tuttavia, anche lì, per esempio, una cosa
+che segnalo: sono spesso e volentieri
+
+253
+00:15:20,160 --> 00:15:24,000
+i nomi doppi, cioè nel senso c'è
+un collegamento per Tailscale e un
+
+254
+00:15:24,000 --> 00:15:26,538
+collegamento invece
+per la mia rete domestica,
+
+255
+00:15:26,538 --> 00:15:28,800
+diciamo, quindi anche lì sembrano tanti,
+
+256
+00:15:28,800 --> 00:15:31,840
+ma sono meno di quelli che sembrano
+più o meno raddoppiano.
+
+257
+00:15:31,840 --> 00:15:36,320
+Più o ogni tanto faccio assistenza
+al mio collega d'ufficio, quindi ho anche
+
+258
+00:15:36,320 --> 00:15:40,000
+il suo computer già pronto,
+collegato con le password e tutto.
+
+259
+00:15:40,240 --> 00:15:44,640
+Insomma, diciamo che sono
+un utente non abituale.
+
+260
+00:15:44,880 --> 00:15:46,400
+Mettiamoli in questi termini.
+
+261
+00:15:46,400 --> 00:15:48,400
+Abitualmente non troverai niente.
+
+262
+00:15:48,640 --> 00:15:53,120
+A questo punto puoi cliccare sul tasto
+«+» e dare un nome, ovviamente,
+
+263
+00:15:53,280 --> 00:15:58,160
+al collegamento, di modo che tu
+possa decidere, diciamo, qual è.
+
+264
+00:15:58,400 --> 00:16:03,400
+Serve l'indirizzo del server che può
+essere o l'indirizzo IP della macchina o
+
+265
+00:16:03,400 --> 00:16:06,520
+l'indirizzo, lo vedremo
+dopo nella prossima puntata,
+
+266
+00:16:06,680 --> 00:16:09,400
+che Tailscale dà alla specifica macchina.
+
+267
+00:16:09,400 --> 00:16:13,640
+Diciamo, oppure il nome che abbiamo detto
+prima, il nome di dominio, chiamiamolo
+
+268
+00:16:13,640 --> 00:16:18,040
+così, che abbiamo detto prima, quindi
+il local host, non so, per esempio.
+
+269
+00:16:18,600 --> 00:16:19,560
+Esatto.
+
+270
+00:16:19,720 --> 00:16:25,160
+Ovviamente serve il nome dell'utente
+con cui ci si vuole collegare, non chiede
+
+271
+00:16:25,160 --> 00:16:28,200
+la password, la chiede la prima
+volta che si fa il collegamento.
+
+272
+00:16:28,200 --> 00:16:30,040
+E qui lo segnalo.
+
+273
+00:16:30,600 --> 00:16:36,040
+Ci sono due opzioni: cioè c'è un'opzione
+normale, mettiamola così: che di fatto
+
+274
+00:16:36,040 --> 00:16:41,400
+è quella VNC standard, chiamiamola
+in questi termini, e poi invece ci sono
+
+275
+00:16:41,960 --> 00:16:47,000
+delle opzioni più avanzate, che è
+una cosa solo degli Apple Silicon e
+
+276
+00:16:47,000 --> 00:16:50,200
+che permette in pratica di collegare…
+
+277
+00:16:50,360 --> 00:16:52,708
+Step uno, devi avere
+comunque un buon collegamento
+
+278
+00:16:52,708 --> 00:16:54,680
+internet perché senza quello praticamente
+
+279
+00:16:54,680 --> 00:16:55,320
+non funziona.
+
+280
+00:16:55,960 --> 00:16:59,480
+Io ci ho provato, per esempio,
+in alcune situazioni
+
+281
+00:17:00,680 --> 00:17:05,080
+quando ero un po' in difficoltà,
+anch'io, cioè in un posto dove il
+
+282
+00:17:05,080 --> 00:17:07,461
+cellulare non prendeva
+bene o roba del genere,
+
+283
+00:17:07,461 --> 00:17:09,480
+il sistema funzionava abbastanza male.
+
+284
+00:17:09,480 --> 00:17:11,656
+Tuttavia, il collegamento
+normale che richiede
+
+285
+00:17:11,656 --> 00:17:13,880
+anche meno dati,
+mettiamoli in questi termini.
+
+286
+00:17:13,880 --> 00:17:16,418
+Il collegamento prestazioni
+elevate, invece,
+
+287
+00:17:16,418 --> 00:17:18,840
+ha il vantaggio che praticamente se tu ti
+
+288
+00:17:18,840 --> 00:17:25,160
+colleghi, per esempio, da un MacBook
+Air a un computer fisso dove casomai hai
+
+289
+00:17:25,160 --> 00:17:28,040
+un 27 pollici, qual è il problema grosso?
+
+290
+00:17:28,040 --> 00:17:31,800
+È che tu su uno schermo
+da 14 devi vedere un 27, che
+
+291
+00:17:31,800 --> 00:17:36,040
+non è proprio comodissimo, mettiamola
+così. — Certo, direi proprio di no.
+
+292
+00:17:36,040 --> 00:17:38,120
+Con le prestazioni avanzate e
+
+293
+00:17:39,240 --> 00:17:41,480
+impostando determinate opzioni.
+
+294
+00:17:41,480 --> 00:17:47,600
+Praticamente lo schermo del 27 pollici
+del tuo Mac remoto si adegua alla
+
+295
+00:17:47,680 --> 00:17:51,920
+risoluzione dello schermo del tuo computer
+da cui ti stai collegando da remoto.
+
+296
+00:17:52,800 --> 00:17:55,360
+— È molto comodo. — Esatto, esatto.
+
+297
+00:17:55,920 --> 00:17:58,720
+Ovviamente hai meno spazio
+da un certo punto di vista, però
+
+298
+00:18:00,240 --> 00:18:05,680
+ti permette poi di utilizzare meglio
+gli spazi che hai a disposizione.
+
+299
+00:18:05,680 --> 00:18:06,000
+Quindi,
+
+300
+00:18:06,960 --> 00:18:09,840
+il discorso in rete non
+è un grosso problema.
+
+301
+00:18:09,840 --> 00:18:12,960
+Anche se, per esempio, anche nella
+rete di casa ci sono punti nella
+
+302
+00:18:13,040 --> 00:18:17,440
+mia rete di casa dove il Wi-Fi
+prende un po' peggio e lì
+
+303
+00:18:17,440 --> 00:18:19,760
+ogni tanto puoi strabuzzare.
+
+304
+00:18:20,480 --> 00:18:26,080
+Se hai problemi di banda, abitualmente è
+meglio la configurazione base, se invece
+
+305
+00:18:26,080 --> 00:18:32,160
+ricevente e computer remoto hanno un buon
+collegamento a internet, allora io lo
+
+306
+00:18:32,160 --> 00:18:36,320
+consiglio, soprattutto se… È ovvio
+che se devi collegarti al computer remoto
+
+307
+00:18:36,320 --> 00:18:41,920
+perché vuoi spegnerlo o vuoi fare
+una cosa molto semplice, allora non ha
+
+308
+00:18:41,920 --> 00:18:44,640
+molto senso, non c'è problema.
+
+309
+00:18:44,640 --> 00:18:49,760
+Se invece vuoi lavorare su computer remoto
+per mille motivi, quello diventa molto
+
+310
+00:18:49,760 --> 00:18:50,480
+comodo.
+
+311
+00:18:50,480 --> 00:18:51,360
+Assolutamente sì.
+
+312
+00:18:51,360 --> 00:18:54,880
+E devo dirti la verità, io
+l'ho fatto tante volte, ecco.
+
+313
+00:18:55,120 --> 00:18:59,360
+Per esempio, quando vado in ufficio
+adesso, io mi collego da remoto al
+
+314
+00:18:59,360 --> 00:19:02,365
+computer fisso, spesso
+e volentieri, soprattutto
+
+315
+00:19:02,365 --> 00:19:05,120
+per i lavori di intelligenza
+artificiale, e
+
+316
+00:19:05,120 --> 00:19:09,040
+lì mi cambia la vita perché
+ovviamente riesco a gestire tutto.
+
+317
+00:19:09,200 --> 00:19:14,480
+Altra cosa che si può gestire, ma
+diciamo che è molto particolare: è
+
+318
+00:19:14,480 --> 00:19:18,400
+che se, per esempio, il tuo computer
+remoto ha più schermi, puoi decidere
+
+319
+00:19:18,400 --> 00:19:21,760
+o di vedere uno schermo solo,
+uno dei due schermi o tre schermi
+
+320
+00:19:21,840 --> 00:19:27,600
+o quello che è, diciamo uno schermo
+specifico, oppure alcuni schermi, cioè puoi
+
+321
+00:19:27,600 --> 00:19:29,680
+addirittura vedere i due
+schermi contemporanei.
+
+322
+00:19:29,680 --> 00:19:33,160
+È ovvio che, soprattutto se ti
+colleghi da un portatile che con uno
+
+323
+00:19:33,160 --> 00:19:37,000
+schermo piccolo e vuoi vedere due schermi
+grossi, ecco quello un po' scomodo,
+
+324
+00:19:38,440 --> 00:19:42,760
+però volendo appunto il vantaggio
+grosso è che non so, hai doppio schermo.
+
+325
+00:19:42,760 --> 00:19:47,160
+A te interessa lavorare su uno schermo
+dei due, lo puoi fare scegliendo
+
+326
+00:19:47,160 --> 00:19:53,160
+ovviamente quale schermo avere,
+quello più adatto, diciamo. — Esatto.
+
+327
+00:19:53,400 --> 00:19:56,440
+L'altra opzione che si può avere
+che è un po' più da smanettoni,
+
+328
+00:19:56,440 --> 00:19:57,480
+ma devo dirti la verità.
+
+329
+00:19:57,480 --> 00:20:00,040
+Io è quella che uso di più
+perché poi ti permette di fare
+
+330
+00:20:00,040 --> 00:20:01,800
+più cose sostanzialmente.
+
+331
+00:20:02,040 --> 00:20:04,280
+È la connessione al server.
+
+332
+00:20:04,280 --> 00:20:07,640
+La connessione al server,
+io di fatto, l'unico modo
+
+333
+00:20:08,600 --> 00:20:13,720
+per collegarmi è il Command K nel
+Finder. Se tu clicchi Command K,
+
+334
+00:20:13,720 --> 00:20:20,200
+si apre, diciamo, una finestra dove,
+nella sostanza, se non ti sei mai collegato
+
+335
+00:20:20,200 --> 00:20:23,428
+a niente, è abbastanza
+inquietante. — Perché…
+
+336
+00:20:23,428 --> 00:20:26,440
+— Esatto, è completamente vuota e non sai
+
+337
+00:20:26,440 --> 00:20:29,160
+neanche cosa inserire direttamente
+
+338
+00:20:30,120 --> 00:20:32,440
+nella parte alta della finestra.
+
+339
+00:20:32,440 --> 00:20:38,040
+Nella sostanza, appunto, è un sistema
+per collegarsi in VNC, ma non solo,
+
+340
+00:20:38,040 --> 00:20:40,200
+ad altri dispositivi di rete.
+
+341
+00:20:41,000 --> 00:20:43,880
+Quindi nel nostro caso
+specifico, cosa si deve fare?
+
+342
+00:20:43,880 --> 00:20:49,240
+Si deve scrivere «vnc://», quindi
+come se fosse un collegamento
+
+343
+00:20:49,240 --> 00:20:52,760
+HTTPS per intenderci,
+ma è una cosa diversa.
+
+344
+00:20:52,760 --> 00:20:56,520
+E poi o l'indirizzo IP della macchina
+o il nome di dominio della
+
+345
+00:20:56,520 --> 00:20:57,400
+macchina.
+
+346
+00:20:57,400 --> 00:21:00,680
+Nel mio caso, per esempio, ho Mac
+Studio perché era collegato al Mac
+
+347
+00:21:00,840 --> 00:21:01,720
+Studio.
+
+348
+00:21:01,720 --> 00:21:06,920
+Questo sistema, tra l'altro, ha il vantaggio
+ulteriore che ti permette, per esempio,
+
+349
+00:21:06,920 --> 00:21:12,440
+di collegarti non solo al computer,
+ma se condividi appunto da un Mac
+
+350
+00:21:12,760 --> 00:21:16,080
+delle risorse di hardware,
+cioè non hardware, scusami.
+
+351
+00:21:16,080 --> 00:21:20,240
+Del dispositivo, quindi del disco, ti
+permette di collegarti al disco fisso di
+
+352
+00:21:20,240 --> 00:21:20,800
+un altro Mac.
+
+353
+00:21:21,600 --> 00:21:25,440
+Quindi per esempio un Mac ha tutta
+la documentazione, ma tu sul tuo
+
+354
+00:21:25,440 --> 00:21:28,400
+Mac portatile non sei collegato, ci puoi…
+
+355
+00:21:28,400 --> 00:21:31,360
+Oppure, per esempio, se hai
+un NAS o roba del genere, o anche
+
+356
+00:21:31,360 --> 00:21:35,680
+un PC Windows ti ci puoi collegare
+via Samba, che è il protocollo
+
+357
+00:21:35,680 --> 00:21:39,840
+di condivisione dei file in rete Windows.
+
+358
+00:21:40,480 --> 00:21:42,800
+Ok, tutto chiaro, fin
+qua ho usato anch'io.
+
+359
+00:21:42,800 --> 00:21:47,600
+La connessione al server in remoto,
+devo dire che forse, secondo me, questa
+
+360
+00:21:47,600 --> 00:21:48,880
+era abbastanza funzionale.
+
+361
+00:21:48,880 --> 00:21:52,640
+Nel mio caso, che, nonostante la linea
+scarsa che ho, sono riuscito a
+
+362
+00:21:52,640 --> 00:21:56,720
+fare qualcosa, ma con tempi biblici,
+cioè, per spostare dei file ci mettevo
+
+363
+00:21:56,720 --> 00:21:57,840
+veramente una vita.
+
+364
+00:21:58,320 --> 00:22:02,160
+È ovvio che se hai un file
+di Word che pesa qualche K,
+
+365
+00:22:02,160 --> 00:22:06,720
+Ok, è ovvio che se devi spostare
+dei gigabyte o hai una buona
+
+366
+00:22:06,720 --> 00:22:07,280
+linea…
+
+367
+00:22:07,280 --> 00:22:10,880
+— No, ma nel mio caso anche
+i megabyte si facevano sentire.
+
+368
+00:22:12,160 --> 00:22:13,440
+— Dipende molto da…
+
+369
+00:22:16,640 --> 00:22:19,280
+Una precisazione perché è importante.
+
+370
+00:22:19,280 --> 00:22:24,400
+Se ti colleghi da remoto, quello
+che ti interessa sul computer remoto, o
+
+371
+00:22:24,400 --> 00:22:30,240
+meglio, sul collegamento internet del computer
+remoto, è la capacità di upload, non
+
+372
+00:22:30,240 --> 00:22:31,120
+il download.
+
+373
+00:22:31,280 --> 00:22:36,800
+Quindi, casomai, dove tu sei,
+diciamo: «Ma a me internet va da Dio».
+
+374
+00:22:37,040 --> 00:22:37,840
+Fermo!
+
+375
+00:22:37,840 --> 00:22:41,200
+Se tu casomai, riesci a vedere
+i video su YouTube senza problemi, è
+
+376
+00:22:41,200 --> 00:22:42,480
+questo è il download.
+
+377
+00:22:42,480 --> 00:22:44,160
+Un discorso diverso è l'upload.
+
+378
+00:22:44,160 --> 00:22:46,991
+Ovviamente il computer remoto deve mandare
+
+379
+00:22:46,991 --> 00:22:50,160
+nell'etere, diciamo,
+i dati il più velocemente
+
+380
+00:22:50,160 --> 00:22:50,800
+possibile.
+
+381
+00:22:50,800 --> 00:22:56,960
+Quindi è ovvio che se hai un ottimo
+download, ma uno scarso upload,
+
+382
+00:22:56,960 --> 00:22:59,360
+il collegamento remoto è complicato.
+
+383
+00:22:59,360 --> 00:23:03,000
+Poi non so se lo facciamo questa
+puntata o la prossima, c'è un
+
+384
+00:23:03,000 --> 00:23:06,501
+barbatrucco, tra virgolette,
+anche se relativo,
+
+385
+00:23:06,501 --> 00:23:09,480
+diciamo e non per tutti, per collegarsi
+
+386
+00:23:09,480 --> 00:23:11,400
+in remoto ai Mac anche
+
+387
+00:23:13,320 --> 00:23:16,440
+senza schermo, sostanzialmente,
+perché ovviamente cosa succede?
+
+388
+00:23:16,440 --> 00:23:23,400
+Non l'ho detto, lo davo per scontato,
+ma come io devo spostare i
+
+389
+00:23:23,400 --> 00:23:28,920
+file da un computer all'altro dal
+remoto al principale, stesso vale per lo
+
+390
+00:23:28,920 --> 00:23:33,640
+schermo, nel senso per poter pilotare
+il computer da remoto, il computer da
+
+391
+00:23:33,640 --> 00:23:38,520
+remoto manda l'immagine dello
+schermo sul computer principale.
+
+392
+00:23:38,520 --> 00:23:43,640
+Ed è ovvio che se ho poca
+banda di upload, lo schermo non
+
+393
+00:23:43,640 --> 00:23:47,320
+ha un refresh idoneo per poi
+permettermi di fare le operazioni.
+
+394
+00:23:47,320 --> 00:23:52,120
+Casomai le operazioni le fa a volte
+in situazioni drammatiche, diciamo, quando avevo
+
+395
+00:23:52,120 --> 00:23:57,080
+necessità o urgenza, clicchi e poi
+aspetti due o tre secondi, perché si
+
+396
+00:23:57,080 --> 00:23:59,160
+apra la finestra o faccia qualcosa.
+
+397
+00:23:59,160 --> 00:24:06,200
+È ovvio che, però, essendo tutto,
+diciamo con il tempo dilatato, il problema
+
+398
+00:24:06,200 --> 00:24:09,800
+grosso è che casomai non clicchi
+la cosa giusta, o nel mentre tu
+
+399
+00:24:09,800 --> 00:24:14,200
+speravi di fare quella cosa,
+si è aperta un'altra finestra.
+
+400
+00:24:14,200 --> 00:24:16,200
+Insomma, ci sono tutta
+una serie di problematiche.
+
+401
+00:24:16,680 --> 00:24:19,560
+Tutto molto gommoso,
+diciamo, molto gommoso.
+
+402
+00:24:20,680 --> 00:24:27,480
+Comunque, se utilizzate Connessione
+al server o Condivisione schermo,
+
+403
+00:24:27,720 --> 00:24:31,480
+una volta che avete inserito l'indirizzo
+IP della macchina o comunque il nome
+
+404
+00:24:31,480 --> 00:24:34,920
+della macchina, vi si
+aprirà una nuova finestra.
+
+405
+00:24:35,000 --> 00:24:39,800
+Diciamo, che vi chiederà appunto se volete
+collegarvi a quel computer e soprattutto
+
+406
+00:24:39,960 --> 00:24:41,400
+vi chiederà la password.
+
+407
+00:24:41,400 --> 00:24:47,280
+La password è doppiamente necessaria,
+cioè fino ai vecchi sistemi di Apple, con
+
+408
+00:24:47,280 --> 00:24:49,840
+la password tu entravi a schermo aperto.
+
+409
+00:24:49,920 --> 00:24:52,591
+Diciamo, sostanzialmente
+ormai dagli ultimi
+
+410
+00:24:52,591 --> 00:24:55,200
+almeno quattro, cinque sistemi operativi,
+
+411
+00:24:55,680 --> 00:25:00,160
+Una volta che hai inserito la prima
+volta la password, dopo ti si
+
+412
+00:25:00,160 --> 00:25:02,480
+aprirà la finestra
+
+413
+00:25:03,760 --> 00:25:08,400
+del Mac e abitualmente, se il Mac
+è protetto da password, ti verrà
+
+414
+00:25:08,400 --> 00:25:10,909
+richiesto di inserire
+nuovamente la password
+
+415
+00:25:10,909 --> 00:25:13,360
+per entrare, diciamo, nello schermo vero e
+
+416
+00:25:13,360 --> 00:25:13,680
+proprio.
+
+417
+00:25:13,680 --> 00:25:16,480
+Non so come definirlo diversamente.
+
+418
+00:25:16,800 --> 00:25:19,440
+Segnalo che almeno
+
+419
+00:25:20,720 --> 00:25:25,520
+se, diciamo, è un computer a cui ti
+colleghi abitualmente, è opportuno flaggare
+
+420
+00:25:25,520 --> 00:25:30,240
+il «Ricorda password» in questa schermata,
+perché in questa maniera sì, eviti di
+
+421
+00:25:30,240 --> 00:25:33,280
+inserirla tutte le volte, se no,
+siamo di nuovo lì da capo tutte
+
+422
+00:25:33,280 --> 00:25:34,000
+le volte.
+
+423
+00:25:34,000 --> 00:25:36,960
+Esatto, diventi abbastanza di gomma…
+
+424
+00:25:38,960 --> 00:25:43,440
+Appunto sui nuovi Mac, cioè sui Mac
+con chip ARM, abitualmente a questo
+
+425
+00:25:43,440 --> 00:25:47,815
+punto compare, o meglio, compare
+nella connessione al server.
+
+426
+00:25:47,815 --> 00:25:51,760
+Nell'app Condivisione schermo,
+invece, sostanzialmente
+
+427
+00:25:51,760 --> 00:25:54,480
+è una scelta che fai già prima,
+o meglio, fai la prima volta
+
+428
+00:25:54,480 --> 00:25:58,160
+che ti colleghi, se ti ricolleghi
+a quel computer, dopo la scelta è
+
+429
+00:25:58,160 --> 00:26:01,040
+per sempre, mettiamola così,
+la devi andare a cambiare.
+
+430
+00:26:01,040 --> 00:26:05,840
+Quindi qui puoi scegliere tra Standard
+e Prestazioni elevate. Come tutto il discorso
+
+431
+00:26:05,840 --> 00:26:09,283
+che ho fatto prima sulle
+prestazioni elevate
+
+432
+00:26:09,283 --> 00:26:12,960
+standard, non lo ripeto,
+segnalo semplicemente
+
+433
+00:26:12,960 --> 00:26:20,400
+che col normale VNC sostanzialmente ci
+sono certi comandi che vengono bloccati.
+
+434
+00:26:20,960 --> 00:26:23,292
+La condivisione a schermo,
+sostanzialmente,
+
+435
+00:26:23,292 --> 00:26:25,840
+si apre una finestra
+di Mac, è un'applicazione
+
+436
+00:26:25,840 --> 00:26:31,960
+Mac normale, mettiamola così, con nella barra,
+diciamo, dove ci sono le informazioni
+
+437
+00:26:31,960 --> 00:26:34,840
+di base, hai tutta una serie di icone.
+
+438
+00:26:35,080 --> 00:26:39,104
+Alcune icone sono grigie
+nella condivisione normale,
+
+439
+00:26:39,104 --> 00:26:42,200
+mettiamola così nella standard, e altre
+
+440
+00:26:42,200 --> 00:26:43,400
+possono essere abilitate.
+
+441
+00:26:43,640 --> 00:26:46,040
+La prima, quella più
+importante, è il controllo.
+
+442
+00:26:46,040 --> 00:26:49,000
+L'icona del controllo che è
+la freccia di un mouse.
+
+443
+00:26:49,000 --> 00:26:55,640
+Sostanzialmente questa serve per abilitare
+o meno il controllo del Mac remoto.
+
+444
+00:26:55,640 --> 00:26:57,766
+Come dicevo, appunto può essere comodo,
+
+445
+00:26:57,766 --> 00:27:00,600
+per esempio, supervisionare
+l'attività di un altro,
+
+446
+00:27:00,600 --> 00:27:04,760
+e quindi in quel caso lì se
+non è attivo il controllo, tu
+
+447
+00:27:04,760 --> 00:27:07,400
+semplicemente vedi cosa sta
+facendo l'altro sul computer.
+
+448
+00:27:07,400 --> 00:27:11,800
+Tuttavia, a questo punto non ti deve
+descrivere a voce cosa sta facendo.
+
+449
+00:27:11,800 --> 00:27:13,720
+Non so se mi spiego.
+
+450
+00:27:14,920 --> 00:27:20,040
+C'è la possibilità ovviamente di zoomare
+lo schermo, c'è la possibilità appunto di
+
+451
+00:27:20,040 --> 00:27:21,160
+fare i vari schermi.
+
+452
+00:27:21,160 --> 00:27:26,680
+Una cosa che segnalo perché può diventare
+comodo, è che sostanzialmente ci sono
+
+453
+00:27:26,680 --> 00:27:33,080
+anche i pulsanti per aprire
+il Launchpad, credo che sia, cioè il
+
+454
+00:27:33,080 --> 00:27:37,960
+sistema per cercare le app e lanciare
+le app, il Mission Control e
+
+455
+00:27:37,960 --> 00:27:38,920
+la scrivania.
+
+456
+00:27:38,920 --> 00:27:43,960
+Se, per esempio, come faccio
+io, la Dock, non so se è
+
+457
+00:27:43,960 --> 00:27:47,880
+maschile o femminile, la ritraggo,
+diciamo, nel computer,
+
+458
+00:27:47,880 --> 00:27:52,600
+non è così semplice farlo su computer
+remoto spesso e volentieri, soprattutto se
+
+459
+00:27:53,080 --> 00:27:57,960
+la Dock ce l'hai nello stesso posto
+in tutti i computer, quindi si
+
+460
+00:27:57,960 --> 00:28:03,000
+sovrappongono andando, per esempio,
+non so, in basso. — Esatto, esatto.
+
+461
+00:28:03,000 --> 00:28:07,120
+Cioè, rischi di attivare la Dock del tuo
+computer o di quello remoto o il contrario,
+
+462
+00:28:07,120 --> 00:28:11,000
+insomma, quindi in questo caso ci
+sono i pulsanti per mandare il comando
+
+463
+00:28:11,080 --> 00:28:11,960
+sostanzialmente.
+
+464
+00:28:11,960 --> 00:28:13,960
+Altre cose, le Prestazioni elevate.
+
+465
+00:28:13,960 --> 00:28:14,920
+Ecco, la cosa.
+
+466
+00:28:14,920 --> 00:28:20,880
+La cosa interessante è appunto che se
+clicchi sulla «Dinamica», nella sostanza, ti
+
+467
+00:28:20,880 --> 00:28:28,240
+permette di appunto adattare lo schermo
+del computer remoto a quello dello schermo
+
+468
+00:28:28,880 --> 00:28:33,760
+del tuo sistema, e questo,
+secondo me, è abbastanza comodo.
+
+469
+00:28:34,240 --> 00:28:37,200
+Mi sono scordato quindi lo segnalo.
+
+470
+00:28:37,200 --> 00:28:41,040
+Che se invece andiamo in… Cerchiamo
+di dare i nomi giusti. Nel Finder,
+
+471
+00:28:41,040 --> 00:28:43,680
+Connessione al server,
+quello che fai con Command K,
+
+472
+00:28:44,720 --> 00:28:45,840
+c'è un pulsante…
+
+473
+00:28:47,520 --> 00:28:51,520
+C'è un pulsante in fondo di fianco
+a Connetti, sostanzialmente,
+
+474
+00:28:51,520 --> 00:28:56,640
+che se ci clicchi sopra si chiama
+Sfoglia, appunto, e in pratica fa
+
+475
+00:28:56,640 --> 00:29:01,600
+la stessa cosa che fa in Condivisione
+schermo, Rete, cioè ti fa
+
+476
+00:29:01,600 --> 00:29:06,400
+vedere i Mac condivisi in rete nella
+tua rete, ovviamente deve essere lo
+
+477
+00:29:06,400 --> 00:29:11,600
+stesso Wi-Fi o lo stesso collegamento
+cavo di rete sostanzialmente.
+
+478
+00:29:11,600 --> 00:29:14,460
+In questa maniera poi,
+cliccando sullo specifico
+
+479
+00:29:14,460 --> 00:29:17,440
+computer… Adesso nell'immagine
+che faccio vedere,
+
+480
+00:29:17,440 --> 00:29:19,680
+che c'è nelle slide,
+
+481
+00:29:19,920 --> 00:29:22,080
+nella mappa mentale ci sono vari Mac.
+
+482
+00:29:22,160 --> 00:29:26,800
+Se io clicco sul Mac mini M4,
+per esempio, mi si aprirà una
+
+483
+00:29:26,800 --> 00:29:31,040
+finestra di collegamento per poi inserire
+la password e l'ID per accedere al
+
+484
+00:29:31,040 --> 00:29:33,520
+mio Mac mini M4 da remoto.
+
+485
+00:29:33,760 --> 00:29:37,040
+Io, per esempio, sto facendo un esempio
+adesso: che, nonostante ci sia un
+
+486
+00:29:37,040 --> 00:29:40,080
+collegamento di diretta attiva, io
+non ho niente di attivo, ma giusto che
+
+487
+00:29:40,080 --> 00:29:43,200
+sia così, anche perché in questo momento
+mia moglie non sta condividendo una
+
+488
+00:29:43,200 --> 00:29:43,840
+ceppa.
+
+489
+00:29:43,840 --> 00:29:46,560
+E conseguentemente sono
+da solo sulla mia rete.
+
+490
+00:29:46,560 --> 00:29:47,520
+Esatto.
+
+491
+00:29:48,080 --> 00:29:54,240
+Altra considerazione da fare per gli
+utenti ibridi, diciamo, Apple e Windows, su
+
+492
+00:29:54,240 --> 00:29:57,545
+Windows c'è un'applicazione
+diversa, un protocollo
+
+493
+00:29:57,545 --> 00:30:00,520
+diverso di condivisione
+dello schermo, ma si
+
+494
+00:30:00,520 --> 00:30:06,920
+può condividere un server cioè si può
+installare un server VNC su Windows,
+
+495
+00:30:06,920 --> 00:30:11,240
+e a questo punto ci puoi collegare
+da Mac a Windows utilizzando il
+
+496
+00:30:11,240 --> 00:30:11,960
+VNC,
+
+497
+00:30:13,160 --> 00:30:18,280
+che è poi il protocollo che di fatto
+con alcune modifiche utilizza Apple,
+
+498
+00:30:18,280 --> 00:30:22,520
+perché poi il VNC è open source,
+mentre il protocollo di Apple ovviamente
+
+499
+00:30:22,520 --> 00:30:26,920
+ha il mumbo jumbo Apple e tutta
+una serie di funzionalità che sono
+
+500
+00:30:27,240 --> 00:30:33,880
+legate direttamente a software proprietario
+Apple. A questo punto si collega e si
+
+501
+00:30:33,880 --> 00:30:36,120
+gestisce da remoto tutto.
+
+502
+00:30:36,120 --> 00:30:37,720
+Piccola segnalazione.
+
+503
+00:30:38,120 --> 00:30:42,360
+Questo è veramente un po' tecnico,
+ma in certi casi, devo dire la
+
+504
+00:30:42,360 --> 00:30:46,360
+verità, per me è stato
+necessario e diventa utile.
+
+505
+00:30:46,360 --> 00:30:49,480
+Cioè a riavviare il Mac da remoto.
+
+506
+00:30:49,480 --> 00:30:53,880
+Allora, step 1: se per caso ti
+sbagli e spegni il computer da
+
+507
+00:30:53,880 --> 00:30:58,200
+remoto, segnalo che il Mac non ha
+la funzione per riavviarsi da solo.
+
+508
+00:30:58,520 --> 00:31:01,638
+Quindi, mentre alcuni
+computer Windows, diciamo,
+
+509
+00:31:01,638 --> 00:31:05,080
+tu puoi addirittura accenderli
+da remoto, mettiamola
+
+510
+00:31:05,080 --> 00:31:07,960
+in questi termini,
+il Mac non riesce a farlo.
+
+511
+00:31:07,960 --> 00:31:10,440
+C'è un barbatrucco di…
+
+512
+00:31:10,440 --> 00:31:12,920
+Sostanzialmente puoi abilitare
+
+513
+00:31:13,880 --> 00:31:19,400
+una funzione specifica del Mac che riavvia
+il Mac quando torna la corrente
+
+514
+00:31:19,400 --> 00:31:22,440
+internet, sì, la corrente
+internet, la corrente elettrica.
+
+515
+00:31:22,920 --> 00:31:26,280
+Quindi, se per esempio, hai
+avuto un contatore saltato
+
+516
+00:31:27,480 --> 00:31:32,280
+si reattiva la connessione
+elettrica, il Mac riparte da zero.
+
+517
+00:31:34,280 --> 00:31:35,720
+— Che torna la corrente e si riattiva.
+
+518
+00:31:35,720 --> 00:31:38,040
+Esatto, c'è proprio un'opzione specifica.
+
+519
+00:31:39,160 --> 00:31:44,520
+Sostanzialmente, se tu metti una presa
+Smart a monte, diciamo della presa elettrica
+
+520
+00:31:44,520 --> 00:31:47,540
+del Mac, puoi attaccare,
+avendo la domotica
+
+521
+00:31:47,540 --> 00:31:50,560
+ovviamente, attaccare e spegnere la presa.
+
+522
+00:31:50,720 --> 00:31:55,440
+A questo punto, avendo abilitato questo
+sistema, puoi far ripartire il Mac in
+
+523
+00:31:55,440 --> 00:31:56,320
+questa maniera.
+
+524
+00:31:56,320 --> 00:31:58,320
+Tuttavia, diciamo, è un barbatrucco.
+
+525
+00:31:59,280 --> 00:32:01,800
+Deve avere la necessità,
+diciamo, per avere
+
+526
+00:32:01,800 --> 00:32:04,320
+questo problema per avere questa necessità
+
+527
+00:32:04,480 --> 00:32:06,480
+e quindi per risolvere il problema.
+
+528
+00:32:06,800 --> 00:32:10,320
+Il problema più grosso attuale
+dei Mac è se a un certo punto
+
+529
+00:32:10,320 --> 00:32:15,520
+è un Mac non presidiato, chiamiamolo
+in questi termini, e lo vuoi riavviare
+
+530
+00:32:15,520 --> 00:32:18,686
+perché anche qui è
+buona abitudine, è vero,
+
+531
+00:32:18,686 --> 00:32:22,000
+computer Apple
+tendenzialmente possono stare
+
+532
+00:32:22,000 --> 00:32:26,640
+accesi n giorni senza problemi rispetto
+invece al Windows, che se dopo due
+
+533
+00:32:26,640 --> 00:32:29,520
+o tre giorni lo tiene acceso,
+praticamente va in banana.
+
+534
+00:32:29,840 --> 00:32:36,800
+Ma soprattutto negli ultimi sistemi operativi
+è buona prassi fare un riavvio almeno
+
+535
+00:32:36,800 --> 00:32:40,240
+ogni 30 giorni perché, se no, ci
+sono tutta una serie di problemi.
+
+536
+00:32:41,040 --> 00:32:44,720
+Il problema grosso qual è,
+è che la maggior parte anzi, di default,
+
+537
+00:32:44,720 --> 00:32:50,560
+adesso tutti i nuovi Mac hanno FileVault
+attivo. Cos'è? Il sistema di cifratura
+
+538
+00:32:50,560 --> 00:32:55,120
+del disco che va benissimo, anzi, io non
+consiglio minimamente di disabilitarlo.
+
+539
+00:32:55,120 --> 00:32:57,920
+Di disabilitarlo, esatto.
+
+540
+00:32:58,160 --> 00:32:59,280
+Il problema qual è?
+
+541
+00:32:59,280 --> 00:33:04,560
+È che FileVault richiede l'immissione
+della password prima per sbloccare il disco,
+
+542
+00:33:04,560 --> 00:33:06,400
+giustamente, perché se
+no, è il disco cifrato.
+
+543
+00:33:07,120 --> 00:33:10,240
+Tanto vale, come lo decifri, ok.
+
+544
+00:33:10,480 --> 00:33:15,920
+Questo fino a macOS Tahoe era un problema
+enorme perché quando tu riavviavi
+
+545
+00:33:16,000 --> 00:33:20,400
+il Mac, sostanzialmente da remoto e non
+eri lì fisicamente, o addirittura come
+
+546
+00:33:20,400 --> 00:33:21,120
+facevo io.
+
+547
+00:33:21,120 --> 00:33:25,440
+Cioè, fisicamente io non avevo né lo schermo
+né la tastiera né il mouse attaccati
+
+548
+00:33:25,440 --> 00:33:26,480
+al computer.
+
+549
+00:33:26,480 --> 00:33:30,680
+Come cacchio digitavo
+la password? Era un problema.
+
+550
+00:33:30,920 --> 00:33:32,280
+Oggi non è più un problema.
+
+551
+00:33:32,840 --> 00:33:37,720
+Tra virgolette, nel senso che,
+sostanzialmente, da Tahoe in poi, quindi negli
+
+552
+00:33:37,720 --> 00:33:39,720
+ultimi due sistemi operativi.
+
+553
+00:33:39,720 --> 00:33:44,280
+Quando si riavvia il Mac, la prima
+cosa che si avvia è un sistema
+
+554
+00:33:44,280 --> 00:33:49,560
+operativo ridotto, chiamiamolo
+così, che apre un server SSH.
+
+555
+00:33:49,560 --> 00:33:54,280
+Ne parleremo più in dettaglio nella
+prossima puntata quindi non entro troppo nel
+
+556
+00:33:54,280 --> 00:33:58,840
+merito, ma sostanzialmente ci si può
+collegare in remoto via Terminale in
+
+557
+00:33:58,840 --> 00:34:03,000
+questa maniera, digitare le credenziali
+per accedere, e a questo punto il Mac
+
+558
+00:34:03,320 --> 00:34:06,280
+parte, cioè o meglio,
+FileVault viene sbloccato.
+
+559
+00:34:06,280 --> 00:34:12,360
+Parte il Mac e a quel punto lì posso
+anche collegarmi, cioè collegarmi
+
+560
+00:34:12,360 --> 00:34:15,560
+con la Condivisione schermo
+e a questo punto sbloccare tutto.
+
+561
+00:34:15,560 --> 00:34:21,240
+Una volta, quando non si riusciva
+a fare questa cosa qua, c'era tutto
+
+562
+00:34:21,240 --> 00:34:26,520
+un sistema che segnalo giusto solo
+perché a livello pratico per me è
+
+563
+00:34:26,520 --> 00:34:30,520
+più comodo ormai, non è per tutti,
+mettiamola in questi termini.
+
+564
+00:34:30,520 --> 00:34:33,248
+Un comando a terminale
+da mettere nel computer
+
+565
+00:34:33,248 --> 00:34:35,560
+remoto che sostanzialmente permette di
+
+566
+00:34:35,560 --> 00:34:38,520
+riavviare il Mac mantenendo il FileVault
+
+567
+00:34:39,480 --> 00:34:40,680
+sbloccato.
+
+568
+00:34:41,480 --> 00:34:48,280
+Il comando è «sudo fdesetup
+authrestart». È una cosa che io
+
+569
+00:34:48,280 --> 00:34:51,720
+mi sono segnato ogni volta che devo
+fare il riavvio, non mi ricordo
+
+570
+00:34:51,720 --> 00:34:53,400
+mai il comando, lo dichiaro.
+
+571
+00:34:53,400 --> 00:34:59,240
+Me lo vado a cercare nel mio
+cofanetto di Obsidian e lo copio
+
+572
+00:34:59,240 --> 00:35:01,320
+e incollo nel Terminale
+per fare questa cosa.
+
+573
+00:35:01,320 --> 00:35:06,200
+L'unico difetto grosso di questo sistema,
+ma anche comunque il collegamento via SSH,
+
+574
+00:35:06,200 --> 00:35:09,560
+è che bisogna fare tutto da terminale.
+
+575
+00:35:09,560 --> 00:35:13,160
+Quindi, quindi non ci sono pulsanti
+che tengano, mettiamola così.
+
+576
+00:35:13,160 --> 00:35:18,000
+— Ma c'è qualcuno che apprezza molto
+il Terminale. — Non è detto, io lo
+
+577
+00:35:18,000 --> 00:35:22,320
+apprezzo molto, infatti.
+— Non era a caso. — Immaginavo.
+
+578
+00:35:24,560 --> 00:35:29,440
+Ok, questo diciamo è per chi vuole
+collegarsi da remoto in maniera seriale,
+
+579
+00:35:29,440 --> 00:35:34,880
+mettiamola in questi termini: cioè,
+lo vuoi fare spesso, questo è proprio per
+
+580
+00:35:34,880 --> 00:35:40,480
+il pro user, ma comunque per l'utente
+che effettivamente ha questa necessità non
+
+581
+00:35:40,480 --> 00:35:42,720
+saltuaria, ma sempre.
+
+582
+00:35:42,960 --> 00:35:46,720
+Come raccontavo, c'è anche
+un'ulteriore opzione.
+
+583
+00:35:46,720 --> 00:35:50,880
+che, diciamo, anche qui non mi
+ricordo, perché non sono stato
+
+584
+00:35:50,880 --> 00:35:55,760
+mica tanto bravo, non mi ricordo
+da quale sistema operativo è attivo.
+
+585
+00:35:55,760 --> 00:36:00,800
+Ma ormai, secondo me, non dico che sia
+una decina d'anni, ma sicuramente
+
+586
+00:36:00,800 --> 00:36:04,880
+più di cinque anni che c'è questa
+funzione, che molti non conoscono, è
+
+587
+00:36:04,880 --> 00:36:06,720
+per quello che io la segnalo.
+
+588
+00:36:07,280 --> 00:36:15,280
+Nella sostanza permette di collegarsi
+sia a macOS sia a iOS in remoto
+
+589
+00:36:15,440 --> 00:36:21,520
+e quindi addirittura se un parente ha
+problemi col telefono, riuscite a collegarvi
+
+590
+00:36:21,840 --> 00:36:25,840
+anche da Mac o da un altro telefono,
+e vedere il loro telefono
+
+591
+00:36:25,840 --> 00:36:27,360
+mentre fanno le cose.
+
+592
+00:36:27,760 --> 00:36:29,440
+Piccola precisazione.
+
+593
+00:36:30,080 --> 00:36:36,560
+Sul telefono e iPad, noi europei siamo
+sempre abbastanza malmessi, nel senso
+
+594
+00:36:36,560 --> 00:36:40,720
+che anche questa è una delle funzioni,
+cioè il controllo del telefono altrui
+
+595
+00:36:40,720 --> 00:36:46,720
+o il controllo dell'iPad altrui
+non è possibile in Europa.
+
+596
+00:36:46,720 --> 00:36:51,440
+Ma è possibile farlo invece, è tutta
+una questione di non mi ricordo
+
+597
+00:36:51,440 --> 00:36:57,280
+più la legge, ma sostanzialmente Apple
+è poi considerata per iPhone e iPad,
+
+598
+00:36:57,280 --> 00:36:59,960
+è lo stesso discorso
+dell'intelligenza artificiale.
+
+599
+00:36:59,960 --> 00:37:01,480
+Sostanzialmente aspetta un po' di fare
+
+600
+00:37:02,760 --> 00:37:03,960
+di intelligenza artificiale…
+
+601
+00:37:05,320 --> 00:37:06,520
+Ho fatto una ricerca.
+
+602
+00:37:06,520 --> 00:37:07,160
+È interessante.
+
+603
+00:37:07,320 --> 00:37:10,520
+Ti interrompo solo per questo, perché
+gli ho chiesto da quanto tempo era
+
+604
+00:37:10,520 --> 00:37:13,880
+presente su macOS la Condivisione
+schermo con Messaggi.
+
+605
+00:37:13,880 --> 00:37:17,640
+Da quello che risulta, qui
+pare che sia da oltre 12 anni.
+
+606
+00:37:17,640 --> 00:37:18,440
+Era stato…
+
+607
+00:37:19,400 --> 00:37:19,960
+Da tanto tempo!
+
+608
+00:37:19,960 --> 00:37:25,400
+Io mi ricordo… È stata introdotta con
+Yosemite, rilasciato in ottobre 2014.
+
+609
+00:37:25,400 --> 00:37:29,640
+Ma la cosa interessante è che la
+funzione è ancora più vecchia, perché
+
+610
+00:37:29,800 --> 00:37:35,000
+la condivisione schermo da chat
+era già nata nel Mac nel 2007,
+
+611
+00:37:35,320 --> 00:37:38,040
+con OS X Leopard all'interno di iChat.
+
+612
+00:37:38,040 --> 00:37:41,240
+Pensate, quanto tempo è
+che è lì questa funzione?
+
+613
+00:37:41,240 --> 00:37:42,200
+È incredibile.
+
+614
+00:37:42,200 --> 00:37:45,342
+Questa funzione è
+interessante perché oggi non
+
+615
+00:37:45,342 --> 00:37:48,280
+abbiamo minimamente parlato di come faccio
+
+616
+00:37:48,280 --> 00:37:53,160
+io a collegarmi da remoto: cioè come
+faccio a fare il collegamento: diciamo,
+
+617
+00:37:53,160 --> 00:37:56,920
+il vero collegamento finché sono dentro
+la mia rete non ci sono problemi.
+
+618
+00:37:56,920 --> 00:38:02,600
+Ma come entro nella mia rete da remoto,
+questo punto lo esamineremo più
+
+619
+00:38:02,600 --> 00:38:05,539
+in dettaglio nella
+prossima puntata, appunto
+
+620
+00:38:05,539 --> 00:38:09,080
+parleremo poi prevalentemente
+di Tailscale, anche se
+
+621
+00:38:09,080 --> 00:38:15,080
+c'è un altro servizio che più o
+meno funziona nella stessa maniera.
+
+622
+00:38:15,080 --> 00:38:21,160
+Il vantaggio di quello che raccontiamo
+adesso è proprio questo: non c'è il
+
+623
+00:38:21,160 --> 00:38:26,840
+problema di creare una connessione punto
+a punto, diciamo, sicura tra un dispositivo
+
+624
+00:38:26,840 --> 00:38:33,000
+e l'altro, ma nella sostanza,
+grazie a FaceTime e ai messaggi viene
+
+625
+00:38:33,000 --> 00:38:34,360
+fatta in automatico.
+
+626
+00:38:34,360 --> 00:38:40,520
+Quindi, anche qui, indipendentemente da come
+è configurata la tua rete, il sistema
+
+627
+00:38:40,600 --> 00:38:45,280
+permette di collegarsi in maniera
+sicura senza nessun tipo di problema.
+
+628
+00:38:45,280 --> 00:38:48,320
+Quindi, questa è una funzione molto
+interessante, proprio per quel motivo lì.
+
+629
+00:38:48,560 --> 00:38:51,760
+Nella sostanza, perché poi
+ho visto che ho fatto quella
+
+630
+00:38:53,040 --> 00:39:00,080
+per iOS e iPadOS, ma non ho
+fatto invece quella per macOS,
+
+631
+00:39:00,080 --> 00:39:06,720
+basta andare in Messaggi e nel menu Conversazione,
+scendendo nel menu c'è «Condividi
+
+632
+00:39:06,800 --> 00:39:09,440
+il mio schermo» e «Chiedi
+di condividere lo schermo».
+
+633
+00:39:09,440 --> 00:39:13,040
+Ovviamente bisogna entrare
+io adesso, per esempio,
+
+634
+00:39:14,720 --> 00:39:17,120
+non lo faccio perché
+sennò Roberto impazzisce.
+
+635
+00:39:17,120 --> 00:39:21,600
+Ma nella sostanza, se volessi
+collegarmi, più che io e la mia linea
+
+636
+00:39:22,160 --> 00:39:27,520
+— No, ma perché poi tendenzialmente fa
+una chiamata FaceTime, quindi ti inizia a
+
+637
+00:39:27,600 --> 00:39:30,960
+suonare, insomma, in diretta non va
+bene, mettiamola in questi termini.
+
+638
+00:39:30,960 --> 00:39:35,680
+C'è la doppia opzione: cioè se io volessi
+collegarmi, per esempio, al MacBook
+
+639
+00:39:36,000 --> 00:39:41,520
+di Roberto, ovviamente devo avere
+il contatto dentro la mia rubrica.
+
+640
+00:39:41,520 --> 00:39:48,560
+Certo, seleziono il contatto di Roberto
+e poi faccio chiedi di condividere lo
+
+641
+00:39:48,560 --> 00:39:49,040
+schermo.
+
+642
+00:39:49,040 --> 00:39:51,824
+— Esatto, questo all'interno
+della conversazione,
+
+643
+00:39:51,824 --> 00:39:55,120
+stiamo parlando di Messaggi
+o FaceTime. — Esatto, esatto,
+
+644
+00:39:55,120 --> 00:39:56,080
+esatto, esatto.
+
+645
+00:39:56,800 --> 00:39:59,979
+Oppure discorso opposto,
+inverso, «Condividi lo
+
+646
+00:39:59,979 --> 00:40:03,360
+schermo», quindi io potrei
+condividere lo schermo
+
+647
+00:40:03,600 --> 00:40:04,560
+con Roberto,
+
+648
+00:40:06,160 --> 00:40:11,200
+A questo punto, se ho chiesto
+di condividere lo schermo, il ricevente
+
+649
+00:40:12,400 --> 00:40:14,400
+riceverà appunto un messaggio: «Tizio
+
+650
+00:40:15,440 --> 00:40:18,720
+vuole che tu condivida
+lo schermo con lui. Accetti?»
+
+651
+00:40:19,600 --> 00:40:25,040
+Solitamente se è già in contatto
+telefonico, a quel punto lì si accetta.
+
+652
+00:40:25,040 --> 00:40:29,040
+La cosa carina, tra l'altro,
+che se il Mac ha i microfoni montati
+
+653
+00:40:29,040 --> 00:40:34,120
+sopra, quindi è un portatile, tendenzialmente,
+vi potete parlare normalmente?
+
+654
+00:40:34,120 --> 00:40:40,040
+Sì, esatto, esatto, è molto easy
+e molto comodo da fare, unico difetto
+
+655
+00:40:40,040 --> 00:40:43,880
+della vicenda, perché è
+già capitato, diciamo.
+
+656
+00:40:44,120 --> 00:40:50,360
+È che a volte se è configurato male
+Messaggi sul Mac sostanzialmente o
+
+657
+00:40:50,360 --> 00:40:54,200
+sul dispositivo a cui ci si vuole
+collegare, lì dà dei problemi.
+
+658
+00:40:54,200 --> 00:40:56,760
+Perché mi è già capitato due volte.
+
+659
+00:40:56,760 --> 00:41:01,160
+Se l'ID iCloud non è ben messo,
+mettiamola così, a volte può
+
+660
+00:41:01,160 --> 00:41:03,000
+capitare, mettiamola in questi termini.
+
+661
+00:41:03,000 --> 00:41:04,200
+Sì, non è ben configurato.
+
+662
+00:41:04,600 --> 00:41:04,920
+Esatto.
+
+663
+00:41:04,920 --> 00:41:09,800
+Perché a volte capita che, per esempio,
+soprattutto se hai cambiato il cellulare,
+
+664
+00:41:10,440 --> 00:41:11,880
+faccia dei magheggi strani.
+
+665
+00:41:11,880 --> 00:41:13,896
+Quindi comunque deve essere preconfigurato
+
+666
+00:41:13,896 --> 00:41:15,960
+sul tuo computer, hai Messaggi e FaceTime,
+
+667
+00:41:16,200 --> 00:41:17,960
+perché se no, non funziona proprio.
+
+668
+00:41:18,200 --> 00:41:24,360
+Quindi, se non hai configurato la possibilità,
+e sostanzialmente i Messaggi che vedi
+
+669
+00:41:24,360 --> 00:41:26,920
+sul telefono, devi poterli
+vedere anche sul computer.
+
+670
+00:41:27,160 --> 00:41:31,160
+Abitualmente, in quel caso
+lì diciamo tutto funziona.
+
+671
+00:41:31,160 --> 00:41:36,680
+Se invece non è così, allora
+a volte può avere dei problemi.
+
+672
+00:41:37,000 --> 00:41:39,640
+E lì di fatto c'è poco da fare.
+
+673
+00:41:39,960 --> 00:41:43,720
+Dopo bisogna intervenire con soluzioni
+differenti, mettiamola così.
+
+674
+00:41:43,720 --> 00:41:47,400
+Mi è capitato recentemente
+due volte, presumo
+
+675
+00:41:47,400 --> 00:41:51,080
+persone che comunque
+non utilizzano Messaggi
+
+676
+00:41:51,080 --> 00:41:57,320
+e quindi, perché in Italia praticamente
+si usa solo WhatsApp, e quindi io,
+
+677
+00:41:57,320 --> 00:41:59,240
+invece, per esempio lo uso molto.
+
+678
+00:41:59,880 --> 00:42:03,000
+Questi problemi non li ho quasi mai
+avuti, mettiamoli in questi termini.
+
+679
+00:42:03,000 --> 00:42:05,560
+Tuttavia segnalo perché
+quello è l'unico problema.
+
+680
+00:42:05,560 --> 00:42:07,771
+Ovviamente erano tutte situazioni dove mi
+
+681
+00:42:07,771 --> 00:42:10,360
+avrebbe fatto mille volte
+più comodo collegarmi
+
+682
+00:42:10,360 --> 00:42:15,280
+al computer e non potevo abilitare
+le cose, quindi ho dovuto fare una
+
+683
+00:42:15,280 --> 00:42:20,240
+videochiamata spiegando: no, su, giù,
+a destra, a sinistra o un po' più
+
+684
+00:42:20,240 --> 00:42:20,560
+in basso.
+
+685
+00:42:20,720 --> 00:42:23,120
+Che è una di quelle cose tremende.
+
+686
+00:42:23,200 --> 00:42:26,153
+Soprattutto quando sai
+fare la cosa, diciamo,
+
+687
+00:42:26,153 --> 00:42:29,040
+l'assistenza remota
+fatta così è delirante,
+
+688
+00:42:29,040 --> 00:42:30,400
+mettiamola in questi termini.
+
+689
+00:42:30,400 --> 00:42:33,200
+Tutto capita.
+
+690
+00:42:34,240 --> 00:42:38,800
+Ti faccio una domanda così, a bruciapelo.
+Secondo te potrebbe essere utilizzata per
+
+691
+00:42:38,800 --> 00:42:44,320
+in qualche modo riuscire a vedere
+il proprio Mac in situazioni di emergenza,
+
+692
+00:42:44,320 --> 00:42:46,800
+diciamo nella stessa casa?
+
+693
+00:42:47,360 --> 00:42:48,640
+No, no, perché
+
+694
+00:42:49,600 --> 00:42:55,120
+nella stessa casa sì, ok,
+però tendenzialmente, comunque
+
+695
+00:42:56,240 --> 00:43:00,560
+la funzione di Apple, diciamo, è sicura
+anche perché praticamente richiede che sia
+
+696
+00:43:00,720 --> 00:43:03,920
+presidiata. Mentre io
+
+697
+00:43:05,280 --> 00:43:09,440
+con la condivisione dello schermo
+che ho raccontato prima, anche se al Mac
+
+698
+00:43:09,680 --> 00:43:13,520
+non c'è nessuno davanti, io mi ci
+collego senza nessun tipo di problema.
+
+699
+00:43:14,640 --> 00:43:20,560
+Qui questa funzione richiede che i due
+interlocutori siano tutti e due davanti
+
+700
+00:43:20,560 --> 00:43:21,520
+allo schermo, se no…
+
+701
+00:43:22,640 --> 00:43:24,720
+— Abbiano accesso al computer, esatto.
+
+702
+00:43:24,720 --> 00:43:29,600
+Perché tu comunque devi autorizzare
+e non puoi farlo in autonomia.
+
+703
+00:43:29,600 --> 00:43:33,600
+Cioè, anche se tu sei lo stesso
+soggetto, diciamo, a quel punto lì
+
+704
+00:43:33,600 --> 00:43:35,280
+non riesci ad autorizzare.
+
+705
+00:43:35,280 --> 00:43:39,600
+Infatti, ti dico, è un bel sistema
+e funziona anche su iPhone e
+
+706
+00:43:39,600 --> 00:43:43,760
+iPad. L'unica cosa, funziona nella
+stessa maniera sostanzialmente.
+
+707
+00:43:43,760 --> 00:43:48,640
+Il problema qual è che da noi,
+cioè per gli europei.
+
+708
+00:43:48,640 --> 00:43:52,560
+Mentre sul Mac, che non è gatekeeper,
+e quindi, perché praticamente nessuno usa
+
+709
+00:43:52,560 --> 00:43:59,200
+Apple, come i PC di Apple, mentre
+invece iPhone e iPad li usano,
+
+710
+00:43:59,360 --> 00:44:04,360
+sostanzialmente per non dare l'accesso
+anche ad altri, Apple perché è questo il
+
+711
+00:44:04,360 --> 00:44:08,436
+gatekeeper sostanzialmente
+i gatekeeper devono garantire
+
+712
+00:44:08,436 --> 00:44:12,440
+interoperabilità anche con
+i concorrenti siccome Apple
+
+713
+00:44:12,520 --> 00:44:16,200
+questo non lo vuole fare,
+e quindi è tutta la stessa cosa per
+
+714
+00:44:16,200 --> 00:44:20,600
+l'intelligenza artificiale,
+Siri e tutte quelle cose lì.
+
+715
+00:44:20,600 --> 00:44:21,960
+Anche queste funzioni.
+
+716
+00:44:21,960 --> 00:44:27,320
+Anche la funzione per avere il mirroring
+sul Mac dell'iPhone, per esempio, e
+
+717
+00:44:27,320 --> 00:44:31,480
+quindi gestire l'iPhone dal Mac, in Europa
+
+718
+00:44:32,440 --> 00:44:33,720
+non c'è questa funzione.
+
+719
+00:44:33,720 --> 00:44:39,320
+Addirittura c'è l'applicazione, ma quando
+tu la apri dice che non funziona, quindi
+
+720
+00:44:39,320 --> 00:44:44,840
+te la installano pure, i bastardi,
+ma praticamente non puoi utilizzarla.
+
+721
+00:44:44,840 --> 00:44:50,120
+Che vabbè, è un controsenso enorme,
+ma questa è la politica aziendale di
+
+722
+00:44:50,120 --> 00:44:52,360
+Apple su questi fronti, mettiamola così.
+
+723
+00:44:52,360 --> 00:44:59,560
+Eh, certo, purtroppo come si dice:
+la sicurezza ha comunque un costo in
+
+724
+00:44:59,560 --> 00:45:00,360
+qualche modo.
+
+725
+00:45:00,600 --> 00:45:01,720
+C'è chi la vede.
+
+726
+00:45:02,120 --> 00:45:04,200
+Ma qui non è la sicurezza.
+
+727
+00:45:04,200 --> 00:45:08,440
+Qui Apple che vuole fare i fatti
+suoi, non vuole dare ai concorrenti
+
+728
+00:45:08,440 --> 00:45:10,520
+la possibilità di essere
+
+729
+00:45:11,720 --> 00:45:13,480
+o interoperare.
+
+730
+00:45:13,640 --> 00:45:18,840
+Appunto, se tu ti vuoi collegare
+da Windows a Mac, devi abilitare un
+
+731
+00:45:18,840 --> 00:45:22,093
+sistema meno sicuro perché
+Apple sostanzialmente
+
+732
+00:45:22,093 --> 00:45:24,600
+non ti permette di collegarsi con il
+
+733
+00:45:24,600 --> 00:45:25,880
+suo sistema,
+
+734
+00:45:26,920 --> 00:45:28,920
+c'è poco da dire da fare.
+
+735
+00:45:29,160 --> 00:45:32,040
+Lo sappiamo bene che tipo
+di giochi fa Apple.
+
+736
+00:45:32,040 --> 00:45:37,160
+Insomma, lo vediamo anche che gli si
+stanno ritorcendo contro in qualche modo
+
+737
+00:45:37,480 --> 00:45:38,920
+anche con l'intelligenza artificiale.
+
+738
+00:45:38,960 --> 00:45:42,162
+No, infatti, anche quello tendenzialmente,
+
+739
+00:45:42,162 --> 00:45:45,440
+adesso, considera che gli iPhone e gliPad,
+
+740
+00:45:45,520 --> 00:45:49,520
+ormai li vendono come… Ma poi
+usare Apple Intelligence è sì e no.
+
+741
+00:45:51,760 --> 00:45:53,040
+In Europa così non è.
+
+742
+00:45:53,040 --> 00:45:57,200
+Tuttavia, insomma, questo adesso è
+poi c'è anche l'Europa che si mette di
+
+743
+00:45:57,200 --> 00:45:59,680
+traverso in questo caso,
+e mette anche delle
+
+744
+00:46:01,360 --> 00:46:02,080
+normative,
+
+745
+00:46:03,840 --> 00:46:07,520
+detto da un avvocato, ma
+in generale la normativa è sensata.
+
+746
+00:46:07,520 --> 00:46:11,920
+Cioè voglio dire, non mi devi bloccare
+nel tuo ecosistema ed è questo
+
+747
+00:46:11,920 --> 00:46:13,440
+il concetto della normativa.
+
+748
+00:46:14,000 --> 00:46:18,000
+Poi Apple dice: eh sì, ma poi
+dopo entrano tutti, quindi la mia
+
+749
+00:46:18,000 --> 00:46:19,840
+piattaforma è meno sicura.
+
+750
+00:46:20,080 --> 00:46:24,880
+Tuttavia, su questo fronte, credo che
+con Lucio ne abbiamo discusso e avevamo
+
+751
+00:46:24,960 --> 00:46:26,640
+tesi differenti.
+
+752
+00:46:26,640 --> 00:46:29,969
+Io tendenzialmente dico
+che effettivamente la
+
+753
+00:46:29,969 --> 00:46:33,520
+scusa della sicurezza,
+per dire che così nessun
+
+754
+00:46:33,520 --> 00:46:38,640
+altro può toccare la mia piattaforma,
+è una bella scusa, in questi termini.
+
+755
+00:46:40,080 --> 00:46:46,640
+Sì, certo, è una situazione un po'
+particolare, adesso, che praticamente
+
+756
+00:46:47,760 --> 00:46:53,840
+non dico che si sta ritorcendo contro,
+però, d'altra parte sta svelando un
+
+757
+00:46:53,840 --> 00:46:59,440
+po' i limiti di una scusa di questo
+genere in molti ambiti, tra
+
+758
+00:46:59,440 --> 00:47:00,080
+l'altro.
+
+759
+00:47:00,080 --> 00:47:03,760
+Bene, Roberto, direi che a questo punto
+abbiamo fatto la nostra solita oretta
+
+760
+00:47:04,000 --> 00:47:07,440
+e quindi potremmo anche chiudere,
+anche, perché poi è la prossima puntata.
+
+761
+00:47:07,760 --> 00:47:11,280
+Siamo a 55 minuti, siamo a 55 minuti.
+
+762
+00:47:11,280 --> 00:47:12,240
+Siamo già un'ora.
+
+763
+00:47:12,240 --> 00:47:14,480
+Non me ne sono nemmeno accorto, perché.
+
+764
+00:47:16,480 --> 00:47:19,920
+Abbiamo ancora del tempo a disposizione.
+
+765
+00:47:19,920 --> 00:47:21,600
+Sì, stavo ragionando.
+
+766
+00:47:21,600 --> 00:47:25,280
+Se a caso di aggiungere qualcosa sulla
+politica di Apple, ma insomma, siamo
+
+767
+00:47:25,280 --> 00:47:30,040
+qua su un podcast che parla di come
+sfruttare la propria tecnologia, Apple,
+
+768
+00:47:30,040 --> 00:47:33,640
+quindi in qualche modo
+siamo scesi a compromessi.
+
+769
+00:47:34,040 --> 00:47:38,520
+O ci piacciono i dispositivi,
+o ci piace la politica di Apple o
+
+770
+00:47:38,520 --> 00:47:43,000
+entrambi, ce la dobbiamo fare andare bene
+perché comunque sono loro che comandano.
+
+771
+00:47:43,000 --> 00:47:46,840
+Bisogna vedere un po' come si mette
+sotto questo punto di vista il
+
+772
+00:47:46,840 --> 00:47:50,840
+nostro nuovo CEO come
+ragiona, se sarà sempre
+
+773
+00:47:51,960 --> 00:47:53,320
+diciamo ligio
+
+774
+00:47:54,280 --> 00:47:57,480
+al diktat di Steve Jobs.
+
+775
+00:47:57,480 --> 00:48:02,200
+Chi lo sa, staremo a vedere anche
+lui si sta muovendo in molti
+
+776
+00:48:02,200 --> 00:48:06,760
+modi diversi, come abbiamo potuto vedere
+anche con lo sviluppo hardware che c'è
+
+777
+00:48:06,760 --> 00:48:12,680
+stato, diciamo con le sue uscite,
+i nuovi keynote che si fanno live,
+
+778
+00:48:12,680 --> 00:48:13,960
+sono diversi.
+
+779
+00:48:14,280 --> 00:48:18,840
+Vediamo un po' come si muovono,
+le cose se migliorano, peggiorano o chi
+
+780
+00:48:18,840 --> 00:48:19,240
+lo sa.
+
+781
+00:48:19,400 --> 00:48:25,800
+D'altra parte abbiamo l'Unione Europea
+che comunque dice la sua, giustamente.
+
+782
+00:48:26,120 --> 00:48:32,200
+Ribadisco che per essere preda, diciamo
+di quello che possono essere i nostri
+
+783
+00:48:32,200 --> 00:48:38,840
+dati dati così, neanche come merce di scambio,
+ma diciamo proprio come raccolta
+
+784
+00:48:38,840 --> 00:48:41,338
+infinita senza chiedere
+neanche il permesso,
+
+785
+00:48:41,338 --> 00:48:44,120
+come è stato per l'intelligenza
+artificiale, che
+
+786
+00:48:44,120 --> 00:48:46,840
+ha preso non solo i nostri dati,
+ma tutto ciò che abbiamo scritto,
+
+787
+00:48:46,840 --> 00:48:51,960
+fatto e distribuito su internet senza
+chiedere niente, senza problemi di copyright o
+
+788
+00:48:51,960 --> 00:48:54,088
+via discorrendo, mentre noi comuni mortali
+
+789
+00:48:54,088 --> 00:48:56,520
+siamo finiti probabilmente
+in galera o dobbiamo
+
+790
+00:48:57,080 --> 00:49:02,760
+spendere un sacco di soldi
+in avvocati, nella fattispecie.
+
+791
+00:49:03,000 --> 00:49:07,355
+Anche qua c'è una questione
+ovviamente geopolitica,
+
+792
+00:49:07,355 --> 00:49:10,600
+perché sono appunto sistemi che vanno
+
+793
+00:49:10,600 --> 00:49:16,960
+a livello mondiale ed è difficile dare
+una risposta univoca, ma soprattutto non
+
+794
+00:49:16,960 --> 00:49:21,680
+possiamo neanche fare molto se non
+cercare di tutelarci in qualche modo per
+
+795
+00:49:21,680 --> 00:49:27,280
+la sicurezza informatica nel bene
+e nel male, cercando di trovare un buon
+
+796
+00:49:27,280 --> 00:49:30,960
+compromesso tra quello che può essere
+l'intrusione nei nostri sistemi,
+
+797
+00:49:32,240 --> 00:49:33,200
+oppure no.
+
+798
+00:49:33,200 --> 00:49:36,720
+Un esempio tra tutti: quello che è
+uscito recentemente nel momento in cui
+
+799
+00:49:36,720 --> 00:49:39,191
+stiamo registrando,
+è Skydive, che è praticamente
+
+800
+00:49:39,191 --> 00:49:41,360
+un'intelligenza artificiale che lavora sul
+
+801
+00:49:41,360 --> 00:49:45,840
+tuo computer, che permette
+praticamente di comandarlo con la voce.
+
+802
+00:49:45,840 --> 00:49:50,240
+Certamente questo qui è come avere
+un'altra persona in mezzo tra te e
+
+803
+00:49:50,240 --> 00:49:54,000
+il tuo computer. Nel computer c'è
+tutta la tua vita, come nel mio
+
+804
+00:49:54,000 --> 00:49:57,760
+caso, ma penso anche per chi sta
+ascoltando in questo momento.
+
+805
+00:49:57,760 --> 00:50:01,920
+Bisogna anche in questo caso scegliere
+cosa fare, cosa è meglio fare e
+
+806
+00:50:02,240 --> 00:50:04,320
+valutare i pro e i contro.
+
+807
+00:50:04,480 --> 00:50:10,080
+Ma io direi che alla luce di queste, diciamo,
+informazioni, di questi ragionamenti,
+
+808
+00:50:10,080 --> 00:50:13,120
+direi che siamo veramente
+alla fine di questa puntata.
+
+809
+00:50:13,120 --> 00:50:17,109
+Ricordo, come sempre,
+che ci potete trovare
+
+810
+00:50:17,109 --> 00:50:21,840
+seguendo il link www.a2podcast.it,
+numero puntata,
+
+811
+00:50:21,840 --> 00:50:22,960
+la numero 88.
+
+812
+00:50:23,120 --> 00:50:28,320
+Chiaramente se vuoi seguire la prossima
+puntata, c'è diciamo il proseguo di questo
+
+813
+00:50:28,320 --> 00:50:28,720
+tema.
+
+814
+00:50:28,720 --> 00:50:31,691
+Quindi rimani sintonizzato,
+iscriviti sulle
+
+815
+00:50:31,691 --> 00:50:34,800
+piattaforme che usi
+per ascoltare i podcast.
+
+816
+00:50:34,800 --> 00:50:35,520
+Noi siamo lì.
+
+817
+00:50:35,520 --> 00:50:39,280
+Ti iscrivi e così non ti devi
+neanche ricordare di andare a cercare
+
+818
+00:50:39,280 --> 00:50:42,080
+la puntata perché tanto è tutto
+gratuito e quindi ti arriva una bella
+
+819
+00:50:42,080 --> 00:50:44,400
+notifica e riesci
+a seguirci senza problemi.
+
+820
+00:50:44,400 --> 00:50:50,400
+Se ti vengono in mente cose da dirci,
+chiaramente puoi farlo scrivendo le
+
+821
+00:50:50,400 --> 00:50:55,440
+vecchie mail, seguendo il link,
+seguendo l'indirizzo.
+
+822
+00:50:55,520 --> 00:50:58,720
+Scusate, scrivi@a2podcast.it.
+
+823
+00:50:58,720 --> 00:51:00,920
+Chi lo sa se si può
+arrivare a un form sul sito?
+
+824
+00:51:00,920 --> 00:51:04,840
+Non lo so, staremo a vedere,
+siamo tutti e due un po' presi
+
+825
+00:51:04,840 --> 00:51:05,400
+in questo periodo.
+
+826
+00:51:05,560 --> 00:51:08,472
+Tra l'altro, stiamo
+registrando sotto Natale,
+
+827
+00:51:08,472 --> 00:51:11,320
+quindi facciamo gli
+auguri di Natale, anche
+
+828
+00:51:11,320 --> 00:51:16,120
+se siamo un po' diciamo in differita
+quando ascoltate il podcast, mentre per
+
+829
+00:51:16,120 --> 00:51:20,040
+chi è in diretta, perché ricordo
+che siamo sempre in diretta sul canale
+
+830
+00:51:20,040 --> 00:51:23,800
+YouTube di A2 Podcast, così
+potete trovare le notifiche.
+
+831
+00:51:23,800 --> 00:51:26,641
+Potete chattare direttamente
+con noi nella chat
+
+832
+00:51:26,641 --> 00:51:29,240
+live, ma soprattutto potete anche beccarvi
+
+833
+00:51:29,240 --> 00:51:33,240
+gli auguri nel momento in cui devono
+essere detti e non in ritardo,
+
+834
+00:51:33,240 --> 00:51:35,400
+come nel caso, in questa puntata.
+
+835
+00:51:35,400 --> 00:51:38,360
+In ogni caso, penso che questa
+puntata arriverà nel nuovo anno.
+
+836
+00:51:38,360 --> 00:51:41,640
+Allora mettiamo invece: fine anno,
+nuovo anno, non mi ricordo più.
+
+837
+00:51:41,800 --> 00:51:45,800
+Quindi siamo più o meno a cavallo
+e io e anche Filippo facciamo
+
+838
+00:51:45,800 --> 00:51:47,960
+gli auguri di buon anno in qualche modo.
+
+839
+00:51:47,960 --> 00:51:49,000
+Siamo in quella zona.
+
+840
+00:51:49,000 --> 00:51:52,680
+Quindi, dobbiamo uscire per fare
+almeno gli auguri in differita.
+
+841
+00:51:52,680 --> 00:51:54,760
+Sì, sì, buon anno, buon anno!
+
+842
+00:51:54,760 --> 00:51:59,560
+Perché se tutto va bene, vi verrà
+pubblicata il 4 di gennaio questa
+
+843
+00:51:59,560 --> 00:52:00,200
+puntata.
+
+844
+00:52:00,200 --> 00:52:06,840
+Quindi siamo nell'anno
+nuovo, perfetto, esatto.
+
+845
+00:52:06,840 --> 00:52:11,320
+Quindi, se vuoi iniziare l'anno nuovo
+nei milioni di modi, lascia anche una
+
+846
+00:52:11,320 --> 00:52:13,800
+bella recensione che ci
+fa un sacco di piacere.
+
+847
+00:52:13,800 --> 00:52:15,480
+Fatti sentire in qualche modo.
+
+848
+00:52:15,480 --> 00:52:16,920
+Distribuisci il verbo.
+
+849
+00:52:16,920 --> 00:52:20,840
+Che ad A2 Podcast piace tanto quando
+ci sono persone nuove che ascoltano
+
+850
+00:52:20,840 --> 00:52:24,920
+e ci fanno tante belle domande
+o propongono nuovi argomenti.
+
+851
+00:52:24,920 --> 00:52:26,840
+Io direi che per questa puntata è tutto.
+
+852
+00:52:26,840 --> 00:52:28,440
+Non ci rimane che salutarvi.
+
+853
+00:52:28,440 --> 00:52:29,160
+Alla prossima!
+
+854
+00:52:29,160 --> 00:52:29,960
+Alla prossima!
